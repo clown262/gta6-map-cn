@@ -1,0 +1,18 @@
+{
+  "name": "GTA 6 雷奥尼达中文互动地图",
+  "short_name": "GTA6 地图",
+  "description": "全中文零漂移 GTA 6 雷奥尼达州互动地图：保险箱密码速查、557辆车性能与追踪器筛选、255款车型刷新点与彩蛋。",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#181526",
+  "theme_color": "#181526",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "./assets/icons/app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

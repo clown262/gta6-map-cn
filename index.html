@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#181526">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>GTA 6 雷奥尼达州 · 全离线中文地图</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/app-icon.svg">
+  <link rel="stylesheet" href="./assets/vendor/ol.css">
+  <link rel="stylesheet" href="./assets/css/app.css">
+</head>
+<body>
+  <div id="map"></div>
+
+  <!-- Top-Left Minimal Floating Bar: Toggle + Search + Active Layer Pills -->
+  <div id="top-float">
+    <div class="float-search-group">
+      <button id="drawer-toggle" class="icon-sq" title="展开 / 收起面板 (快捷键 H)" aria-label="展开或收起面板">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+      </button>
+      <div class="search-box">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+          <circle cx="11" cy="11" r="7"></circle>
+          <path d="M20 20l-3.5-3.5"></path>
+        </svg>
+        <input id="search-input" type="text" autocomplete="off" placeholder="搜索点位 / 密码 / 车名 / 地名...">
+        <button id="search-clear" title="清除">&times;</button>
+        <span class="kbd-hint">/</span>
+        <div id="search-results"></div>
+      </div>
+    </div>
+    <!-- Floating Active Layer Pills (only shown when >= 1 category/spawn is enabled) -->
+    <div id="active-pills"></div>
+  </div>
+
+  <!-- Backdrop for Mobile Bottom Sheets -->
+  <div id="sheet-backdrop"></div>
+
+  <!-- Left Collapsible Dual-Pane Drawer (Bottom Sheet on Mobile) -->
+  <aside id="drawer" aria-label="地图导航面板">
+    <div class="sheet-handle" id="drawer-handle"><span></span></div>
+    <!-- Clean 3-Tab Switcher -->
+    <nav class="drawer-tabs">
+      <button class="dtab active" data-tab="layers">图层</button>
+      <button class="dtab" data-tab="tools">功能</button>
+      <button class="dtab" data-tab="favs">收藏 <span class="tab-badge" id="fav-tab-count"></span></button>
+    </nav>
+
+    <!-- Tab 1: Master-Detail Layers (8 Fixed Left Groups + 2-Col Icon Grid Right) -->
+    <section class="tab-pane active" id="pane-layers">
+      <div class="dual-pane">
+        <div class="group-rail" id="group-rail"></div>
+        <div class="sub-pane" id="sub-pane"></div>
+      </div>
+    </section>
+
+    <!-- Tab 2: Dedicated Tools & Presets Subpage -->
+    <section class="tab-pane" id="pane-tools">
+      <div class="tools-scroll">
+        <div class="tools-sec-title">实用工具</div>
+        <button class="tool-card" id="btn-open-vehicles">
+          <span class="tool-ic">🏎️</span>
+          <div class="tool-txt">
+            <div class="tool-name">性能选车神器 <span class="mini-kbd">V</span></div>
+            <div class="tool-desc">557 辆车 · 普通版/追踪器/32车型/5维面板 &amp; 4车对比</div>
+          </div>
+          <span class="tool-arrow">›</span>
+        </button>
+        <button class="tool-card" id="btn-open-safes">
+          <span class="tool-ic">🔑</span>
+          <div class="tool-txt">
+            <div class="tool-name">保险箱密码速查 <span class="mini-kbd">P</span></div>
+            <div class="tool-desc">317 个保险箱 · 固定密码一键复制 &amp; 动态便签位置</div>
+          </div>
+          <span class="tool-arrow">›</span>
+        </button>
+        <button class="tool-card" id="btn-open-spawns">
+          <span class="tool-ic">🚘</span>
+          <div class="tool-txt">
+            <div class="tool-name">全车型刷新点（255 款） <span class="mini-kbd">S</span></div>
+            <div class="tool-desc">按游戏本体细分（超跑/肌肉/越野/摩托/自行车/直升机/飞机/船只）</div>
+          </div>
+          <span class="tool-arrow">›</span>
+        </button>
+
+        <div class="tools-sec-title" style="margin-top:16px;">专题图层快捷切换</div>
+        <div class="preset-list" id="preset-list"></div>
+      </div>
+    </section>
+
+    <!-- Tab 3: Favorites -->
+    <section class="tab-pane" id="pane-favs">
+      <div class="favs-scroll" id="favs-list"></div>
+    </section>
+  </aside>
+
+  <!-- Top-Right Minimal Controls + Tiny Square Gear Button (Icon Only) -->
+  <div id="map-hud">
+    <div class="hud-stack">
+      <button class="hud-btn" id="btn-zoom-in" title="放大">+</button>
+      <button class="hud-btn" id="btn-zoom-out" title="缩小">&minus;</button>
+      <button class="hud-btn" id="btn-fit-map" title="重置全图视野">⌖</button>
+    </div>
+    <button class="gear-sq" id="btn-gear" title="地图设置" aria-label="地图设置">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="3"></circle>
+        <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+      </svg>
+    </button>
+
+    <!-- Compact Floating Gear Popover -->
+    <div id="gear-popover">
+      <div class="gp-row">
+        <span class="gp-lbl">图标大小</span>
+        <div class="seg-group" id="seg-icon-size">
+          <button data-scale="0.82">小</button>
+          <button data-scale="1" class="on">中</button>
+          <button data-scale="1.22">大</button>
+        </div>
+      </div>
+      <label class="gp-toggle">
+        <span>暗夜护眼底图</span>
+        <input type="checkbox" id="opt-night">
+      </label>
+      <label class="gp-toggle">
+        <span>隐藏终极版点位</span>
+        <input type="checkbox" id="opt-hide-ult" checked>
+      </label>
+      <label class="gp-toggle">
+        <span>显示中文地名</span>
+        <input type="checkbox" id="opt-places" checked>
+      </label>
+      <label class="gp-toggle">
+        <span>显示郡县疆界</span>
+        <input type="checkbox" id="opt-counties">
+      </label>
+      <div class="gp-divider"></div>
+      <button class="gp-action" id="opt-clear-all">清空地图上全部点位</button>
+      <div class="gp-hint">右键/长按地图设当前位置测距<br>快捷键：<code>/</code> 搜索 · <code>V</code> 选车 · <code>S</code> 刷新点 · <code>P</code> 查密码 · <code>H</code> 侧栏<br>底图数据：GTADB.org (CC BY 4.0)</div>
+    </div>
+  </div>
+
+  <!-- Minimal Bottom-Right Coords -->
+  <div id="coords-bar">
+    <span class="county-tag" id="hud-county">维斯-戴尔郡</span>
+    <span class="xy-val" id="hud-xy">0, 0</span>
+    <span class="z-val" id="hud-zoom">Z1.4</span>
+  </div>
+
+  <!-- Hover Tooltip -->
+  <div id="hover-tip">
+    <div class="ht-cat" id="ht-cat"></div>
+    <div class="ht-title" id="ht-title"></div>
+    <div class="ht-meta" id="ht-meta"></div>
+  </div>
+
+  <!-- Mobile Minimal Single Floating Button (Bottom-Left, Hidden on Desktop) -->
+  <button id="mobile-fab" aria-label="打开图层与功能" title="图层与功能">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+      <polyline points="2 12 12 17 22 12"></polyline>
+      <polyline points="2 17 12 22 22 17"></polyline>
+    </svg>
+    <span class="mfab-badge" id="mfab-badge"></span>
+  </button>
+
+  <!-- Right Detail Inspector Drawer (Bottom Sheet on Mobile) -->
+  <aside id="inspector" aria-label="点位详情">
+    <div class="sheet-handle" id="inspector-handle"><span></span></div>
+    <div class="ins-head">
+      <div class="ins-cat-row" id="ins-cat-row"></div>
+      <div class="ins-head-acts">
+        <button class="ins-star" id="ins-star-btn" title="收藏 / 取消收藏">☆</button>
+        <button class="ins-close" id="ins-close" title="关闭 (Esc)">&times;</button>
+      </div>
+    </div>
+    <div class="ins-body" id="ins-body"></div>
+  </aside>
+
+  <!-- ========================================================= -->
+  <!-- MODAL 1: 性能选车神器 + 4车同屏对比 (Shortcut V)            -->
+  <!-- ========================================================= -->
+  <div class="modal-mask" id="vehicle-modal">
+    <div class="modal-box modal-xl">
+      <div class="modal-head">
+        <div class="modal-title">
+          🏎️ 性能选车神器
+          <span class="modal-sub" id="vf-count-label"></span>
+        </div>
+        <button class="ins-close" data-close="vehicle-modal">&times;</button>
+      </div>
+      <button class="vf-mobile-bar" id="vf-mobile-toggle" type="button">
+        <span id="vf-mobile-summary">筛选条件（普通版 · 可登记 · 第3章）</span>
+        <span id="vf-mobile-arrow">▾ 展开筛选</span>
+      </button>
+      <div class="vf-filters" id="vf-filters-panel">
+        <div class="vf-row">
+          <input class="vf-input" id="vf-search" type="text" placeholder="搜中文/英文车名、现实原型（如 Ferrari / Lamborghini / Charger）、特色组别...">
+          <label class="vf-toggle highlight" title="已默认开启：排除终极版/豪华版(17辆)与预购版(1辆)独占车辆">
+            <input type="checkbox" id="vf-std-only" checked> 仅普通版可获取（排除终极/预购版）
+          </label>
+          <label class="vf-toggle">
+            <input type="checkbox" id="vf-reg-only" checked> 仅看可登记占为己有
+          </label>
+          <label class="vf-toggle">
+            <input type="checkbox" id="vf-nolock"> 无需 Key Cloner
+          </label>
+        </div>
+        <div class="vf-row">
+          <span class="vf-lbl">阶段预设：</span>
+          <button class="vf-stage-btn" id="vf-stage-ch2">第2章（仅无追踪器）</button>
+          <button class="vf-stage-btn" id="vf-stage-ch3">第3章（无+普通追踪器）</button>
+          <button class="vf-stage-btn" id="vf-stage-all">查看全追踪器</button>
+          <span class="vf-lbl" style="margin-left:6px;">追踪器：</span>
+          <button class="vf-pill on" data-tr="none">🟢 无追踪器</button>
+          <button class="vf-pill on" data-tr="standard">🔵 普通追踪器</button>
+          <button class="vf-pill" data-tr="advanced">🟠 高级追踪器</button>
+          <button class="vf-pill" data-tr="unknown">⚪ 待确认</button>
+          <button class="vf-pill" data-tr="military">🔴 军用</button>
+        </div>
+        <div class="vf-row">
+          <select class="vf-select" id="vf-kind">
+            <option value="all">全部载具（特色+常规）</option>
+            <option value="s">仅特色改装车（281）</option>
+            <option value="m">仅常规车型（276）</option>
+          </select>
+          <select class="vf-select" id="vf-class"></select>
+          <select class="vf-select" id="vf-drive">
+            <option value="all">全部驱动方式</option>
+            <option value="AWD">AWD 全时四驱</option>
+            <option value="RWD">RWD 后轮驱动</option>
+            <option value="FWD">FWD 前轮驱动</option>
+          </select>
+          <select class="vf-select" id="vf-sort">
+            <option value="street">排序：柏油路评分 ↓</option>
+            <option value="offroad">排序：越野路评分 ↓</option>
+            <option value="dist">排序：离我最近 ↑</option>
+            <option value="speed">排序：速度 ↓</option>
+            <option value="accel">排序：加速 ↓</option>
+            <option value="handling">排序：公路操控 ↓</option>
+            <option value="strength">排序：耐久 ↓</option>
+            <option value="cost">排序：登记费 ↑</option>
+          </select>
+          <label class="vf-toggle">
+            <input type="checkbox" id="vf-has-map"> 仅看地图有坐标
+          </label>
+        </div>
+      </div>
+      <div class="vf-grid-wrap">
+        <div class="vf-grid" id="vf-grid"></div>
+      </div>
+      <div class="compare-dock" id="compare-dock">
+        <div class="cmp-chips" id="cmp-chips"></div>
+        <div style="display:flex;gap:8px;">
+          <button class="btn-secondary" id="btn-cmp-clear">清空对比</button>
+          <button class="btn-primary" id="btn-cmp-open">📊 打开同屏对比</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 1B: 4-Car Comparison -->
+  <div class="modal-mask" id="compare-modal">
+    <div class="modal-box modal-lg">
+      <div class="modal-head">
+        <div class="modal-title">📊 车辆同屏属性对比（最多 4 辆）</div>
+        <button class="ins-close" data-close="compare-modal">&times;</button>
+      </div>
+      <div style="flex:1;overflow:auto;padding:14px 18px;" id="compare-body"></div>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- MODAL 2: 保险箱密码速查表 (Shortcut P)                     -->
+  <!-- ========================================================= -->
+  <div class="modal-mask" id="safe-modal">
+    <div class="modal-box modal-lg">
+      <div class="modal-head">
+        <div class="modal-title">
+          🔑 保险箱与密码门速查
+          <span class="modal-sub" id="safe-count-label"></span>
+        </div>
+        <button class="ins-close" data-close="safe-modal">&times;</button>
+      </div>
+      <div class="vf-filters">
+        <div class="vf-row">
+          <input class="vf-input" id="safe-search" type="text" placeholder="暂停游戏秒搜：输入店名、地名、帮派或密码（如：船厂 / 全福 / 汽车旅馆 / 6823 / 1982）...">
+          <select class="vf-select" id="safe-type">
+            <option value="coded">全部含密码 / 便签提示</option>
+            <option value="fixed">仅看固定数字密码</option>
+            <option value="dynamic">仅看动态便签密码</option>
+            <option value="all">显示全图全部 317 个保险箱</option>
+          </select>
+          <select class="vf-select" id="safe-sort">
+            <option value="default">排序：密码优先</option>
+            <option value="dist">排序：离我最近 ↑</option>
+          </select>
+        </div>
+      </div>
+      <div class="safe-list-wrap" id="safe-list"></div>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- MODAL 3: 全车型刷新点浏览器（255 款 · 游戏本体细分，Shortcut S） -->
+  <!-- ========================================================= -->
+  <div class="modal-mask" id="spawn-modal">
+    <div class="modal-box modal-xl">
+      <div class="modal-head">
+        <div class="modal-title">
+          🚘 全车型刷新点
+          <span class="modal-sub" id="sm-count-label"></span>
+        </div>
+        <button class="ins-close" data-close="spawn-modal">&times;</button>
+      </div>
+      <div class="vf-filters">
+        <div class="vf-row">
+          <input class="vf-input" id="sm-search" type="text" placeholder="搜具体车型名（如 猎豹 / 猛牛 / 警车 / 摩托车 / 直升机 / 喷气机）...">
+          <select class="vf-select" id="sm-tracker">
+            <option value="all">追踪器：全部</option>
+            <option value="none">🟢 仅无追踪器 (第2章)</option>
+            <option value="ch3">🔵 无+普通追踪器 (第3章)</option>
+            <option value="standard">🔵 仅普通追踪器</option>
+            <option value="advanced">🟠 仅高级追踪器</option>
+          </select>
+          <label class="vf-toggle highlight">
+            <input type="checkbox" id="sm-std-only" checked> 仅普通版可获取
+          </label>
+          <label class="vf-toggle">
+            <input type="checkbox" id="sm-picked-only"> 仅看已勾选
+          </label>
+        </div>
+      </div>
+      <div class="sm-body">
+        <nav class="sm-nav" id="sm-nav"></nav>
+        <div class="sm-grid-wrap">
+          <div class="sm-grid" id="sm-grid"></div>
+        </div>
+      </div>
+      <div class="compare-dock" id="sm-dock">
+        <div class="cmp-chips" id="sm-chips"></div>
+        <div style="display:flex;gap:8px;">
+          <button class="btn-secondary" id="btn-sm-clear">清空已选</button>
+          <button class="btn-primary" id="btn-sm-view">🗺️ 回到地图查看刷车点</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast"></div>
+
+  <script src="./assets/vendor/ol.js"></script>
+  <script src="./assets/data/schema_cn.js"></script>
+  <script src="./assets/data/vehicles_cn.js"></script>
+  <script src="./assets/data/spawns_places_cn.js"></script>
+  <script src="./assets/data/markers_cn.js"></script>
+  <script src="./assets/js/app.js"></script>
+</body>
+</html>
