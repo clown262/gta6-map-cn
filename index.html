@@ -160,6 +160,34 @@
     <div class="ht-meta" id="ht-meta"></div>
   </div>
 
+  <!-- Minimal Floating Plan / Check-In Bar (ONLY shown when opened via ?pins= or ?route=) -->
+  <div id="plan-dock" aria-label="路线与标点导览">
+    <div id="plan-list"></div>
+    <div class="plan-bar">
+      <div class="plan-head-row">
+        <button class="plan-title-btn" id="plan-toggle-list" type="button" title="展开 / 收起站点列表">
+          <span class="plan-mode-tag" id="plan-mode-tag">路线</span>
+          <span class="plan-title-txt" id="plan-title-txt"></span>
+          <span class="plan-prog" id="plan-prog"></span>
+          <span class="plan-caret">▾</span>
+        </button>
+        <div class="plan-top-acts">
+          <button class="plan-mini-btn" id="plan-line-toggle" type="button" title="显示 / 隐藏连接虚线">虚线</button>
+          <button class="plan-mini-btn plan-exit" id="plan-exit" type="button" title="退出并恢复自由地图">&times;</button>
+        </div>
+      </div>
+      <div class="plan-ctrl-row">
+        <button class="plan-step-btn" id="plan-prev" type="button" title="上一站">‹</button>
+        <button class="plan-cur-btn" id="plan-cur-btn" type="button">
+          <span class="plan-cur-idx" id="plan-cur-idx">1</span>
+          <span class="plan-cur-name" id="plan-cur-name"></span>
+        </button>
+        <button class="plan-check-btn" id="plan-check-btn" type="button">✓ 打卡</button>
+        <button class="plan-step-btn" id="plan-next" type="button" title="下一站">›</button>
+      </div>
+    </div>
+  </div>
+
   <!-- Mobile Minimal Single Floating Button (Bottom-Left, Hidden on Desktop) -->
   <button id="mobile-fab" aria-label="打开图层与功能" title="图层与功能">
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">

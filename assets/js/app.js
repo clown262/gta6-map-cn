@@ -409,6 +409,122 @@
     }),
   });
 
+  // Plan / Check-In Route Layers (Delicate Non-Obstructive Lines BELOW Markers + Numbered/Checkable Stops!)
+  const PLAN_LS_KEY = "gta6_plan_done_v1";
+  const planState = {
+    active: false,
+    mode: "route", // "route" (ordered + delicate line) | "pins" (unordered collection, no line)
+    key: "",
+    title: "",
+    items: [],     // [{ rawId, kind: "marker"|"spawn", marker?, spawn?, coord: [x,y], name, sub }]
+    curIdx: 0,
+    doneSet: new Set(),
+    showLines: true,
+    listOpen: false,
+  };
+
+  const planLineSource = new ol.source.Vector();
+  const planLineLayer = new ol.layer.Vector({
+    source: planLineSource,
+    zIndex: 28,
+    style(feature) {
+      const done = feature.get("segDone");
+      return new ol.style.Style({
+        stroke: new ol.style.Stroke({
+          color: done ? "rgba(255, 255, 255, 0.22)" : "rgba(229, 110, 183, 0.56)",
+          width: done ? 1.6 : 2.0,
+          lineDash: done ? [4, 7] : [6, 7],
+          lineCap: "round",
+        }),
+      });
+    },
+  });
+
+  const planMarkerSource = new ol.source.Vector();
+  const planMarkerLayer = new ol.layer.Vector({
+    source: planMarkerSource,
+    zIndex: 40,
+    style(feature) {
+      const idx = feature.get("planIdx");
+      const item = planState.items[idx];
+      if (!item) return null;
+      const isCur = idx === planState.curIdx;
+      const isDone = planState.doneSet.has(idx);
+      const scale = state.iconScale * (isCur ? 1.18 : 1.0);
+      const styles = [];
+
+      if (isCur) {
+        styles.push(new ol.style.Style({
+          image: new ol.style.Circle({
+            radius: 20 * scale,
+            fill: new ol.style.Fill({ color: "rgba(229, 110, 183, 0.22)" }),
+            stroke: new ol.style.Stroke({ color: "#f4f4f8", width: 2.4 }),
+          }),
+          zIndex: 950,
+        }));
+      } else if (!isDone) {
+        styles.push(new ol.style.Style({
+          image: new ol.style.Circle({
+            radius: 16 * scale,
+            fill: new ol.style.Fill({ color: "rgba(23, 20, 36, 0.42)" }),
+            stroke: new ol.style.Stroke({ color: planState.mode === "route" ? "rgba(229, 110, 183, 0.78)" : "rgba(231, 217, 139, 0.78)", width: 1.8 }),
+          }),
+          zIndex: 400,
+        }));
+      }
+
+      if (item.kind === "marker" && item.marker) {
+        const cat = catById.get(item.marker.c) || { color: "#d8b24c", icon: "", emoji: "📍" };
+        if (cat.icon) {
+          styles.push(new ol.style.Style({
+            image: new ol.style.Icon({
+              src: cat.icon,
+              width: Math.round(28 * scale),
+              opacity: isDone ? 0.46 : 1,
+              crossOrigin: null,
+            }),
+            zIndex: isCur ? 960 : 500,
+          }));
+        } else {
+          const cvs = getEmojiBadgeCanvas(cat.color || "#d8b24c", cat.emoji || "📍");
+          styles.push(new ol.style.Style({
+            image: new ol.style.Icon({ img: cvs, imgSize: [48, 48], width: Math.round(26 * scale), opacity: isDone ? 0.46 : 1 }),
+            zIndex: isCur ? 960 : 500,
+          }));
+        }
+      } else {
+        styles.push(new ol.style.Style({
+          image: new ol.style.RegularShape({
+            points: 4, radius: 10 * scale,
+            fill: new ol.style.Fill({ color: isDone ? "rgba(229,110,183,0.42)" : "#e56eb7" }),
+            stroke: new ol.style.Stroke({ color: "#181526", width: 2 }),
+          }),
+          zIndex: isCur ? 960 : 500,
+        }));
+      }
+
+      if (planState.mode === "route" || isDone) {
+        styles.push(new ol.style.Style({
+          image: new ol.style.Circle({
+            radius: 8.5,
+            displacement: [11 * scale, 11 * scale],
+            fill: new ol.style.Fill({ color: isDone ? "#4ade80" : (isCur ? "#e56eb7" : "#f4f4f8") }),
+            stroke: new ol.style.Stroke({ color: "#181526", width: 1.6 }),
+          }),
+          text: new ol.style.Text({
+            text: isDone ? "✓" : String(idx + 1),
+            offsetX: 11 * scale,
+            offsetY: -11 * scale + 0.5,
+            font: '800 10px "Bahnschrift","Segoe UI",sans-serif',
+            fill: new ol.style.Fill({ color: isDone ? "#052e16" : "#14121d" }),
+          }),
+          zIndex: isCur ? 970 : 600,
+        }));
+      }
+      return styles;
+    },
+  });
+
   // Player Current Position ("我在这里") + Distance Guide Line Layer
   const playerSource = new ol.source.Vector();
   let selectedCoord = null;
@@ -534,7 +650,7 @@
 
   const map = new ol.Map({
     target: "map",
-    layers: [tileLayer, countyLayer, placeLayer, markerLayer, spawnLayer, playerLayer],
+    layers: [tileLayer, countyLayer, placeLayer, planLineLayer, markerLayer, spawnLayer, planMarkerLayer, playerLayer],
     view,
     controls: [],
     interactions: ol.interaction.defaults.defaults({
@@ -683,7 +799,7 @@
   function hitTestFeature(pixel, coord) {
     try {
       const hit = map.forEachFeatureAtPixel(pixel, (f, layer) => {
-        if (layer === markerLayer || layer === spawnLayer) return f;
+        if (layer === planMarkerLayer || layer === markerLayer || layer === spawnLayer) return f;
       }, { hitTolerance: 8 });
       if (hit) return hit;
     } catch {}
@@ -700,6 +816,7 @@
         if (d2 < bestD2) { bestD2 = d2; best = f; }
       });
     };
+    scan(planMarkerSource);
     scan(spawnSource);
     scan(markerSource);
     return best;
@@ -752,6 +869,20 @@
         const meta = $("#ht-meta");
         if (v) { meta.textContent = `${v.cls} · ${TR_SHORT[v.tr]} · 柏油 ${v.rt[1] || "—"}`; meta.style.display = "block"; }
         else meta.style.display = "none";
+      } else if (k === "plan") {
+        const idx = hit.get("planIdx");
+        const item = planState.items[idx];
+        if (item) {
+          const d = calcDist(item.coord[0], item.coord[1]);
+          hoverTip.style.setProperty("--tip-accent", planState.mode === "route" ? "#e56eb7" : "#e7d98b");
+          const prefix = planState.mode === "route" ? `第 ${idx + 1}/${planState.items.length} 站` : `精选标点`;
+          $("#ht-cat").textContent = prefix + (planState.doneSet.has(idx) ? " · ✓ 已打卡" : "") + (d != null ? ` · ${fmtDist(d)}` : "");
+          $("#ht-title").textContent = item.name;
+          const meta = $("#ht-meta");
+          if (item.marker && item.marker.cd) { meta.textContent = `🔑 ${item.marker.cd}`; meta.style.display = "block"; }
+          else if (item.sub) { meta.textContent = item.sub; meta.style.display = "block"; }
+          else meta.style.display = "none";
+        }
       }
 
       const oe = evt.originalEvent;
@@ -806,8 +937,10 @@
     closeGearPopover();
     const hit = hitTestFeature(evt.pixel, evt.coordinate);
     if (!hit) return;
-    if (hit.get("kind") === "marker") selectMarker(hit.get("marker").id, false);
-    else if (hit.get("kind") === "spawn") openSpawnInspector(hit.get("spawn"), hit.getGeometry().getCoordinates(), hit.get("spawnIdx"));
+    const k = hit.get("kind");
+    if (k === "plan") focusPlanStop(hit.get("planIdx"), false, true);
+    else if (k === "marker") selectMarker(hit.get("marker").id, false);
+    else if (k === "spawn") openSpawnInspector(hit.get("spawn"), hit.getGeometry().getCoordinates(), hit.get("spawnIdx"));
   });
 
   view.on("change:resolution", () => {
@@ -2064,7 +2197,384 @@
   });
 
   // =========================================================
-  // 11. BOOTSTRAP & SAFE PWA SERVICE WORKER REGISTRATION
+  // 11. STATELESS AI URL PROTOCOL (?focus / ?pins / ?route / ?compare / ?cats / ?spawns)
+  // =========================================================
+  function loadPlanDoneMap() {
+    try { return JSON.parse(localStorage.getItem(PLAN_LS_KEY) || "{}"); } catch { return {}; }
+  }
+  function savePlanDone() {
+    if (!planState.key) return;
+    try {
+      const all = loadPlanDoneMap();
+      all[planState.key] = [...planState.doneSet];
+      localStorage.setItem(PLAN_LS_KEY, JSON.stringify(all));
+    } catch {}
+  }
+
+  function resolveVehicleId(raw) {
+    if (!raw) return null;
+    const q = raw.trim();
+    if (vehById.has(q)) return q;
+    const ql = q.toLowerCase();
+    for (const v of VEHICLES) {
+      if ((v.ne && v.ne.toLowerCase() === ql) || (v.sk && v.sk.toLowerCase() === ql) || v.n === q) return v.id;
+    }
+    for (const v of VEHICLES) {
+      if ((v.ne && v.ne.toLowerCase().includes(ql)) || v.n.includes(q)) return v.id;
+    }
+    return null;
+  }
+
+  function resolvePlanItem(rawId) {
+    const id = (rawId || "").trim();
+    if (!id) return null;
+    if (markerById.has(id)) {
+      const m = markerById.get(id);
+      const cat = catById.get(m.c);
+      const co = countyById.get(m.co);
+      return {
+        rawId: id,
+        kind: "marker",
+        marker: m,
+        coord: [m.x, m.y],
+        name: m.n,
+        sub: [cat ? cat.name : "", co ? co.name : "", m.cd ? `🔑 ${m.cd}` : ""].filter(Boolean).join(" · "),
+      };
+    }
+    const vid = resolveVehicleId(id);
+    if (vid && vehById.has(vid)) {
+      const v = vehById.get(vid);
+      if (v.mks && v.mks.length && markerById.has(v.mks[0])) {
+        return resolvePlanItem(v.mks[0]);
+      }
+      if (v.sk && spawnByKey.has(v.sk)) {
+        const sp = spawnByKey.get(v.sk);
+        return {
+          rawId: id,
+          kind: "spawn",
+          spawn: sp,
+          coord: [sp.pts[0], sp.pts[1]],
+          name: sp.n,
+          sub: `${v.cls} · ${TR_SHORT[v.tr]} · ${sp.pts.length / 2} 处刷新`,
+        };
+      }
+    }
+    if (spawnByKey.has(id)) {
+      const sp = spawnByKey.get(id);
+      return {
+        rawId: id,
+        kind: "spawn",
+        spawn: sp,
+        coord: [sp.pts[0], sp.pts[1]],
+        name: sp.n,
+        sub: `${sp.cls} · ${sp.pts.length / 2} 处刷新`,
+      };
+    }
+    return null;
+  }
+
+  function rebuildPlanCanvas() {
+    planMarkerSource.clear(true);
+    planLineSource.clear(true);
+    if (!planState.active || !planState.items.length) return;
+
+    const mFeats = planState.items.map((it, idx) => new ol.Feature({
+      geometry: new ol.geom.Point(it.coord),
+      kind: "plan",
+      planIdx: idx,
+    }));
+    planMarkerSource.addFeatures(mFeats);
+
+    if (planState.mode === "route" && planState.showLines && planState.items.length > 1) {
+      const lFeats = [];
+      for (let i = 0; i < planState.items.length - 1; i++) {
+        lFeats.push(new ol.Feature({
+          geometry: new ol.geom.LineString([planState.items[i].coord, planState.items[i + 1].coord]),
+          segDone: planState.doneSet.has(i) && planState.doneSet.has(i + 1),
+        }));
+      }
+      planLineSource.addFeatures(lFeats);
+    }
+  }
+
+  function renderPlanDock() {
+    const dock = $("#plan-dock");
+    document.body.classList.toggle("plan-active", planState.active);
+    if (!planState.active || !planState.items.length) {
+      dock.classList.remove("show");
+      return;
+    }
+    dock.classList.add("show");
+    const isRoute = planState.mode === "route";
+    const tag = $("#plan-mode-tag");
+    tag.textContent = isRoute ? "打卡路线" : "精选标点";
+    tag.classList.toggle("pins", !isRoute);
+
+    $("#plan-title-txt").textContent = planState.title || (isRoute ? "定制打卡路线" : "精选点位合集");
+    $("#plan-prog").textContent = `${planState.doneSet.size}/${planState.items.length}`;
+
+    const lineBtn = $("#plan-line-toggle");
+    lineBtn.style.display = isRoute ? "flex" : "none";
+    lineBtn.classList.toggle("on", planState.showLines);
+    lineBtn.textContent = planState.showLines ? "连线开" : "连线关";
+
+    const cur = planState.items[planState.curIdx] || planState.items[0];
+    const curDone = planState.doneSet.has(planState.curIdx);
+    const idxEl = $("#plan-cur-idx");
+    idxEl.textContent = curDone ? "✓" : (isRoute ? String(planState.curIdx + 1) : "•");
+    idxEl.classList.toggle("done", curDone);
+    $("#plan-cur-name").textContent = cur.name;
+
+    const chkBtn = $("#plan-check-btn");
+    chkBtn.classList.toggle("done", curDone);
+    chkBtn.textContent = curDone ? "✓ 已打卡" : "✓ 打卡";
+
+    const listEl = $("#plan-list");
+    listEl.classList.toggle("open", planState.listOpen);
+    listEl.innerHTML = planState.items.map((it, idx) => {
+      const done = planState.doneSet.has(idx);
+      const isCur = idx === planState.curIdx;
+      return `
+        <div class="pl-row ${isCur ? "cur" : ""} ${done ? "done" : ""}" data-pidx="${idx}">
+          <span class="pl-num">${done ? "✓" : (isRoute ? idx + 1 : "•")}</span>
+          <div class="pl-info">
+            <div class="pl-name">${esc(it.name)}</div>
+            ${it.sub ? `<div class="pl-sub">${esc(it.sub)}</div>` : ""}
+          </div>
+          <button class="pl-chk ${done ? "on" : ""}" data-pchk="${idx}" type="button">${done ? "已打卡" : "打卡"}</button>
+        </div>`;
+    }).join("");
+
+    listEl.querySelectorAll(".pl-row").forEach((row) => {
+      row.addEventListener("click", (e) => {
+        if (e.target.closest("[data-pchk]")) return;
+        planState.listOpen = false;
+        focusPlanStop(Number(row.dataset.pidx), true, true);
+      });
+    });
+    listEl.querySelectorAll("[data-pchk]").forEach((b) => {
+      b.addEventListener("click", (e) => {
+        e.stopPropagation();
+        togglePlanDone(Number(b.dataset.pchk));
+      });
+    });
+  }
+
+  function focusPlanStop(idx, shouldFly, openDetail) {
+    if (!planState.items.length) return;
+    const n = planState.items.length;
+    planState.curIdx = ((idx % n) + n) % n;
+    const item = planState.items[planState.curIdx];
+    rebuildPlanCanvas();
+    renderPlanDock();
+    if (shouldFly) flyToCoord(item.coord[0], item.coord[1], 4.8);
+    if (openDetail) {
+      if (item.kind === "marker" && item.marker) selectMarker(item.marker.id, false);
+      else if (item.kind === "spawn" && item.spawn) openSpawnInspector(item.spawn, item.coord, 1);
+    }
+  }
+
+  function togglePlanDone(idx) {
+    if (planState.doneSet.has(idx)) {
+      planState.doneSet.delete(idx);
+    } else {
+      planState.doneSet.add(idx);
+      // Auto-advance to the next unchecked stop in route mode!
+      if (planState.mode === "route" && idx === planState.curIdx) {
+        const nextUnchecked = planState.items.findIndex((_, i) => i > idx && !planState.doneSet.has(i));
+        if (nextUnchecked !== -1) {
+          planState.curIdx = nextUnchecked;
+          const nxt = planState.items[nextUnchecked];
+          flyToCoord(nxt.coord[0], nxt.coord[1], 4.6);
+        }
+      }
+    }
+    savePlanDone();
+    rebuildPlanCanvas();
+    renderPlanDock();
+    if (planState.doneSet.size === planState.items.length) {
+      showToast(`🎉 全部 ${planState.items.length} 站已打卡完成！`);
+    }
+  }
+
+  function startPlanMode(mode, rawIds, title) {
+    const items = rawIds.map(resolvePlanItem).filter(Boolean);
+    if (!items.length) return false;
+    planState.active = true;
+    planState.mode = mode;
+    planState.items = items;
+    planState.title = title || (mode === "route" ? "定制打卡路线" : "精选点位合集");
+    planState.key = mode + ":" + items.map((x) => x.rawId).join(",");
+    planState.showLines = mode === "route";
+    planState.listOpen = false;
+
+    const saved = loadPlanDoneMap()[planState.key];
+    planState.doneSet = new Set(Array.isArray(saved) ? saved.filter((i) => i >= 0 && i < items.length) : []);
+    const firstTodo = items.findIndex((_, i) => !planState.doneSet.has(i));
+    planState.curIdx = firstTodo !== -1 ? firstTodo : 0;
+
+    // Clean background clutter temporarily (do NOT wipe saved user state!)
+    markerSource.clear(true);
+    spawnSource.clear(true);
+    if (state.drawerOpen) { state.drawerOpen = false; syncDrawerOpen(); }
+
+    rebuildPlanCanvas();
+    renderPlanDock();
+
+    const ext = planMarkerSource.getExtent();
+    if (ext && isFinite(ext[0])) {
+      if (items.length === 1) {
+        flyToCoord(items[0].coord[0], items[0].coord[1], 5.0);
+      } else {
+        const pad = isMobile() ? [95, 36, 130, 36] : [80, 90, 125, 90];
+        view.fit(ext, { padding: pad, maxZoom: 4.5, duration: 480 });
+      }
+    }
+    showToast(`${mode === "route" ? "🗺️ 已载入打卡路线" : "📍 已载入精选标点"}：${planState.title}（${items.length} 处）`);
+    return true;
+  }
+
+  function exitPlanMode() {
+    planState.active = false;
+    planState.items = [];
+    planState.listOpen = false;
+    planLineSource.clear(true);
+    planMarkerSource.clear(true);
+    renderPlanDock();
+    rebuildMarkersOnMap();
+    rebuildSpawnsOnMap();
+    try { history.replaceState(null, "", location.pathname); } catch {}
+    showToast("已退出路线模式，恢复自由地图");
+  }
+
+  $("#plan-toggle-list").addEventListener("click", () => { planState.listOpen = !planState.listOpen; renderPlanDock(); });
+  $("#plan-line-toggle").addEventListener("click", () => { planState.showLines = !planState.showLines; rebuildPlanCanvas(); renderPlanDock(); });
+  $("#plan-exit").addEventListener("click", exitPlanMode);
+  $("#plan-prev").addEventListener("click", () => focusPlanStop(planState.curIdx - 1, true, true));
+  $("#plan-next").addEventListener("click", () => focusPlanStop(planState.curIdx + 1, true, true));
+  $("#plan-cur-btn").addEventListener("click", () => focusPlanStop(planState.curIdx, true, true));
+  $("#plan-check-btn").addEventListener("click", () => togglePlanDone(planState.curIdx));
+
+  function fitCountyById(cid) {
+    const co = countyById.get(cid);
+    if (!co || !co.polys || !co.polys.length) return false;
+    let minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity;
+    co.polys.forEach((poly) => poly.forEach(([x, y]) => {
+      if (x < minX) minX = x; if (x > maxX) maxX = x;
+      if (y < minY) minY = y; if (y > maxY) maxY = y;
+    }));
+    if (!isFinite(minX)) return false;
+    const pad = isMobile() ? [95, 24, 95, 24] : [70, 70, 70, 420];
+    view.fit([minX, minY, maxX, maxY], { padding: pad, maxZoom: 3.6, duration: 480 });
+    return true;
+  }
+
+  function applyUrlProtocol() {
+    const sp = new URLSearchParams(location.search);
+    if (![...sp.keys()].length) return;
+
+    // Modifiers: ?night=1 & ?me=x,y
+    if (sp.get("night") === "1") {
+      state.nightMap = true;
+      syncNightMap();
+      syncGearUI();
+    }
+    const meParam = sp.get("me");
+    if (meParam && meParam.includes(",")) {
+      const [mx, my] = meParam.split(",").map(Number);
+      if (isFinite(mx) && isFinite(my)) setUserPos([mx, my], true);
+    }
+
+    const title = sp.get("title") || sp.get("t") || "";
+
+    // Mode 1: ?route=id1,id2,id3 (Ordered Check-in Route + Delicate Line)
+    const routeParam = sp.get("route");
+    if (routeParam) {
+      const ids = routeParam.split(",").map((s) => s.trim()).filter(Boolean);
+      if (startPlanMode("route", ids, title)) return;
+    }
+
+    // Mode 2: ?pins=id1,id2,id3 (Unordered Pin Collection, NO Line)
+    const pinsParam = sp.get("pins");
+    if (pinsParam) {
+      const ids = pinsParam.split(",").map((s) => s.trim()).filter(Boolean);
+      if (startPlanMode("pins", ids, title)) return;
+    }
+
+    // Mode 3: ?compare=vid1,vid2,vid3 (4-Car Side-by-Side Comparison)
+    const cmpParam = sp.get("compare");
+    if (cmpParam) {
+      const vids = cmpParam.split(",").map(resolveVehicleId).filter(Boolean).slice(0, 4);
+      if (vids.length) {
+        compareIds = [...new Set(vids)];
+        renderCompareDock();
+        openCompareModal();
+        return;
+      }
+    }
+
+    // Mode 4: ?focus=id (Single Spot Direct Focus + Auto Inspector)
+    const focusParam = sp.get("focus");
+    if (focusParam) {
+      const item = resolvePlanItem(focusParam);
+      if (item) {
+        if (state.drawerOpen && isMobile()) { state.drawerOpen = false; syncDrawerOpen(); }
+        if (item.kind === "marker" && item.marker) {
+          selectMarker(item.marker.id, true);
+        } else if (item.kind === "spawn" && item.spawn) {
+          enabledSpawns.add(item.spawn.k);
+          rebuildSpawnsOnMap();
+          flyToCoord(item.coord[0], item.coord[1], 4.5);
+          openSpawnInspector(item.spawn, item.coord, 1);
+        }
+        return;
+      }
+    }
+
+    // Mode 5: ?cats=c1,c2 & ?spawns=sk1,sk2 & ?county=cid
+    const catsParam = sp.get("cats");
+    const spawnsParam = sp.get("spawns");
+    const countyParam = sp.get("county");
+    let touched = false;
+    if (catsParam) {
+      enabledCats.clear();
+      catsParam.split(",").map((s) => s.trim()).filter((c) => catById.has(c)).forEach((c) => enabledCats.add(c));
+      state.activePreset = null;
+      state.onlyCoded = sp.get("coded") === "1";
+      rebuildMarkersOnMap();
+      renderRail();
+      renderSubPane();
+      touched = true;
+    }
+    if (spawnsParam) {
+      enabledSpawns.clear();
+      spawnsParam.split(",").map((s) => s.trim().toLowerCase()).forEach((k) => {
+        if (spawnByKey.has(k)) enabledSpawns.add(k);
+        else {
+          const vid = resolveVehicleId(k);
+          const v = vid ? vehById.get(vid) : null;
+          if (v && v.sk && spawnByKey.has(v.sk)) enabledSpawns.add(v.sk);
+        }
+      });
+      rebuildSpawnsOnMap();
+      renderRail();
+      renderSubPane();
+      touched = true;
+    }
+    if (countyParam && fitCountyById(countyParam.trim())) {
+      const co = countyById.get(countyParam.trim());
+      if (co) showToast(`已定位区域：${co.name}`);
+    } else if (touched && enabledSpawns.size && !enabledCats.size) {
+      const ext = spawnSource.getExtent();
+      if (ext && isFinite(ext[0])) {
+        const pad = isMobile() ? [95, 28, 95, 28] : [80, 80, 80, 420];
+        view.fit(ext, { padding: pad, maxZoom: 4.0, duration: 480 });
+      }
+    }
+  }
+
+  // =========================================================
+  // 12. BOOTSTRAP & SAFE PWA SERVICE WORKER REGISTRATION
   // =========================================================
   syncDrawerOpen();
   syncNightMap();
@@ -2077,6 +2587,7 @@
   rebuildPlayerOverlay();
   rebuildMarkersOnMap();
   rebuildSpawnsOnMap();
+  applyUrlProtocol();
   $("#hud-zoom").textContent = "Z" + view.getZoom().toFixed(1);
 
   if ("serviceWorker" in navigator && (location.protocol === "http:" || location.protocol === "https:")) {

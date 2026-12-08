@@ -1,4 +1,4 @@
-const CACHE_NAME = "gta6-map-cn-v7";
+const CACHE_NAME = "gta6-map-cn-v8";
 const CORE_ASSETS = [
   "./",
   "./index.html",
