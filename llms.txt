@@ -8,7 +8,7 @@
 
 ## 1. Progressive Data Index (Fetch ONLY what the user's question needs!)
 - HTML pages (best for HTML-only web fetchers):
-  - `https://gta6map.top/ai/` (One-Hop Main Entry: rules + 89 top Standard vehicles & ALL street bikes with acquisition guides + all 131 coded safes + featured unique weapons & banks + deep links)
+  - `https://gta6map.top/ai/` (One-Hop Main Entry: rules + 61 top Standard vehicles & ALL street bikes with acquisition guides + all 131 coded safes + featured unique weapons & banks + deep links)
   - `https://gta6map.top/ai/vehicles.html` (all 557 vehicles with acquisition guides)
   - `https://gta6map.top/ai/safes.html` (all 131 coded/sticky-note safes)
   - `https://gta6map.top/ai/robbery.html` (banks, gang ops, smash & grab, labs, fences)

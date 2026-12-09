@@ -2556,6 +2556,23 @@
         sub: `${sp.cls} · ${sp.pts.length / 2} 处刷新`,
       };
     }
+    // Smart fallback: if an AI guessed an English slug or place name (e.g. "brooks-boatworks", "kingpin-bowling")
+    const toks = id.toLowerCase().replace(/[^a-z0-9\u4e00-\u9fa5]+/g, " ").trim().split(/\s+/).filter((t) => t.length >= 2);
+    if (toks.length) {
+      let bestM = null, bestScore = 0;
+      for (const m of MARKERS) {
+        const hay = `${m.ne || ""} ${m.n || ""}`.toLowerCase();
+        if (!toks.every((t) => hay.includes(t))) continue;
+        let sc = toks.length * 10;
+        if (m.cd && !m.dyn) sc += 30;
+        else if (m.cd) sc += 20;
+        if (m.c === "safe" || m.c === "standout-vehicle" || m.c === "unique-weapon") sc += 15;
+        else if (m.c === "big-bank" || m.c === "bank" || m.c === "gang-operation") sc += 10;
+        if (!m.ult) sc += 5;
+        if (sc > bestScore) { bestScore = sc; bestM = m; }
+      }
+      if (bestM) return resolvePlanItem(bestM.id);
+    }
     return null;
   }
 
