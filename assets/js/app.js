@@ -1200,7 +1200,7 @@
       const picked = enabledSpawns.size;
       extraHtml += `
         <button class="spawn-jump-btn" id="btn-jump-spawns">
-          <span>🚘 按 255 款车型找刷新点${picked ? `（已选 ${picked}）` : ""}</span>
+          <span>🚘 街头刷车点标记（255 款）${picked ? `（已选 ${picked}）` : ""}</span>
           <span>›</span>
         </button>`;
     }
