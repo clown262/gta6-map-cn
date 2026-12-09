@@ -2515,9 +2515,13 @@
     } catch {}
   }
 
+  function normRawId(raw) {
+    return (raw || "").replace(/[\u2010-\u2015\u2212\uFE58\uFE63\uFF0D]/g, "-").trim();
+  }
+
   function resolveVehicleId(raw) {
-    if (!raw) return null;
-    const q = raw.trim();
+    const q = normRawId(raw);
+    if (!q) return null;
     if (vehById.has(q)) return q;
     if (markerById.has(q) && markerById.get(q).vid && vehById.has(markerById.get(q).vid)) {
       return markerById.get(q).vid;
@@ -2533,7 +2537,7 @@
   }
 
   function resolvePlanItem(rawId) {
-    const id = (rawId || "").trim();
+    const id = normRawId(rawId);
     if (!id) return null;
     if (markerById.has(id)) {
       const m = markerById.get(id);
@@ -2857,8 +2861,8 @@
       }
     }
 
-    // Mode 4: ?focus=id (or ?pin=id alias) — Single Spot Direct Focus + Auto Inspector
-    const focusParam = sp.get("focus") || sp.get("pin");
+    // Mode 4: ?focus=id (or ?pin= / ?marker= aliases) — Single Spot Direct Focus + Auto Inspector
+    const focusParam = sp.get("focus") || sp.get("pin") || sp.get("marker");
     if (focusParam) {
       const item = resolvePlanItem(focusParam);
       if (item) {
