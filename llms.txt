@@ -1,21 +1,22 @@
 # GTA 6 Leonida Chinese Map — Agent Data & URL Protocol
 
 > Pure structured data source and stateless URL rendering protocol for Grand Theft Auto VI (Leonida).
-> Live Map Base URL: https://clown262.github.io/gta6-map-cn/
+> Live Map Base URL: https://gta6map.top/
+> Mirror URL: https://clown262.github.io/gta6-map-cn/
 > Data attribution: Base map & selected coordinates derived from GTADB.org (CC BY 4.0).
 
 ## 1. Progressive Data Index (Fetch ONLY what the user's question needs!)
-- `https://clown262.github.io/gta6-map-cn/ai/meta.tsv` (5 KB): County IDs/centers + all category IDs & counts.
-- `https://clown262.github.io/gta6-map-cn/ai/vehicles.tsv` (85 KB): All 557 vehicles (`vid`, Chinese/English names, class, `edition`, `tracker`, `reg`, `reg_cost`, `lock`, `drive`, asphalt/offroad OVR, 5 stats, real-life model, `map_pin_or_spawn`).
-- `https://clown262.github.io/gta6-map-cn/ai/safes_coded.tsv` (40 KB): 131 coded/sticky-note safes (`id`, `name`, `county`, `xy`, `code_type`, `code`, `edition`, `tip`).
-- `https://clown262.github.io/gta6-map-cn/ai/robbery_core.tsv` (24 KB): High-value banks, 40 gang operations, smash & grab, payday loans, labs, fences.
-- `https://clown262.github.io/gta6-map-cn/ai/easter_weapons.tsv` (91 KB): 185 easter eggs, 14 Vice City Portal steps, 134 unique weapons, Wyman cars, dive sites.
+- `https://gta6map.top/ai/meta.tsv` (5 KB): County IDs/centers + all category IDs & counts.
+- `https://gta6map.top/ai/vehicles.tsv` (85 KB): All 557 vehicles (`vid`, Chinese/English names, class, `edition`, `tracker`, `reg`, `reg_cost`, `lock`, `drive`, asphalt/offroad OVR, 5 stats, real-life model, `map_pin_or_spawn`).
+- `https://gta6map.top/ai/safes_coded.tsv` (40 KB): 131 coded/sticky-note safes (`id`, `name`, `county`, `xy`, `code_type`, `code`, `edition`, `tip`).
+- `https://gta6map.top/ai/robbery_core.tsv` (24 KB): High-value banks, 40 gang operations, smash & grab, payday loans, labs, fences.
+- `https://gta6map.top/ai/easter_weapons.tsv` (91 KB): 185 easter eggs, 14 Vice City Portal steps, 134 unique weapons, Wyman cars, dive sites.
 - County-scoped slices (high-value POIs per county):
-  - `https://clown262.github.io/gta6-map-cn/ai/counties/vice-dale.tsv` (维斯-戴尔郡 / Vice City)
-  - `https://clown262.github.io/gta6-map-cn/ai/counties/kelly.tsv` (凯利郡 / Port Gellhorn)
-  - `https://clown262.github.io/gta6-map-cn/ai/counties/leonard.tsv` (伦纳德郡)
-  - `https://clown262.github.io/gta6-map-cn/ai/counties/mariana.tsv` (马里亚纳郡)
-  - `https://clown262.github.io/gta6-map-cn/ai/counties/lummox.tsv` (拉莫克斯郡)
+  - `https://gta6map.top/ai/counties/vice-dale.tsv` (维斯-戴尔郡 / Vice City)
+  - `https://gta6map.top/ai/counties/kelly.tsv` (凯利郡 / Port Gellhorn)
+  - `https://gta6map.top/ai/counties/leonard.tsv` (伦纳德郡)
+  - `https://gta6map.top/ai/counties/mariana.tsv` (马里亚纳郡)
+  - `https://gta6map.top/ai/counties/lummox.tsv` (拉莫克斯郡)
 
 ## 2. Ground-Truth Game Rules (NEVER Hallucinate!)
 1. **Standard Edition Default**: Unless the user says they own Ultimate/Deluxe Edition, EXCLUDE rows where `edition` is `ultimate`, `preorder`, or `ult`.
@@ -27,19 +28,19 @@
 4. **Coordinates & Distance**: Map coordinates `x,y` use 1 unit ≈ 1 in-game meter. Sort route stops by spatial proximity (nearest-neighbor path) so the player avoids backtracking.
 
 ## 3. Stateless Map URL Rendering Protocol (Invoke the Live Interactive Map!)
-Combine any of these plain-text query parameters on `https://clown262.github.io/gta6-map-cn/` to generate a personalized, zero-server interactive map link for the user (NEVER Base64-encode; use raw IDs from the TSVs):
+Combine any of these plain-text query parameters on `https://gta6map.top/` to generate a personalized, zero-server interactive map link for the user (NEVER Base64-encode; use raw IDs from the TSVs):
 
 - **Single Spot Focus** (fly to pin & auto-open detail card):
-  `https://clown262.github.io/gta6-map-cn/?focus=<marker_id_or_vid>`
+  `https://gta6map.top/?focus=<marker_id_or_vid>`
 - **Unordered Pin Collection** (highlight selected spots cleanly with check-off support, NO connecting lines):
-  `https://clown262.github.io/gta6-map-cn/?pins=<id1>,<id2>,<id3>&title=<short_chinese_title>`
+  `https://gta6map.top/?pins=<id1>,<id2>,<id3>&title=<short_chinese_title>`
 - **Ordered Check-in Route** (numbered `1,2,3...` badges + subtle Vice-Pink dashed path + step-by-step check-in bar):
-  `https://clown262.github.io/gta6-map-cn/?route=<id1>,<id2>,<id3>,<id4>&title=<short_chinese_title>`
+  `https://gta6map.top/?route=<id1>,<id2>,<id3>,<id4>&title=<short_chinese_title>`
 - **Side-by-Side Vehicle Comparison** (auto-opens the 2–4 car visual stat comparison table):
-  `https://clown262.github.io/gta6-map-cn/?compare=<vid1>,<vid2>,<vid3>`
+  `https://gta6map.top/?compare=<vid1>,<vid2>,<vid3>`
 - **Layer / Spawn / County Preset**:
-  `https://clown262.github.io/gta6-map-cn/?cats=<cat1>,<cat2>&county=<county_id>`
-  `https://clown262.github.io/gta6-map-cn/?spawns=<spawn_key1>,<spawn_key2>`
+  `https://gta6map.top/?cats=<cat1>,<cat2>&county=<county_id>`
+  `https://gta6map.top/?spawns=<spawn_key1>,<spawn_key2>`
 - **Optional Modifiers** (combinable with any mode above):
   - `&me=<x>,<y>` sets the user's current position pin for live distance display
   - `&night=1` enables the eye-care dark basemap

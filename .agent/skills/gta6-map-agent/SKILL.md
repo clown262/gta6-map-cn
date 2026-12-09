@@ -7,4 +7,4 @@ description: Query ground-truth GTA 6 (Leonida) Chinese map data (4,988 POIs, 55
 
 1. 先读取本仓库根目录的 `llms.txt` 了解数据切片与游戏硬规则（普通版默认过滤 `ultimate`/`ult`、追踪器分第 2/3/4 章、动态便签禁编密码）。
 2. 按用户问题精准读取 `ai/` 下对应的 `.tsv` 轻量文件（优先局部文件，禁止整库盲读）。
-3. 规划多点打卡时，按 `x,y`（1 单位 ≈ 1 米）做顺路排序，并在回复结尾附上一条 `https://clown262.github.io/gta6-map-cn/` 明文参数链接（`?route=` / `?pins=` / `?focus=` / `?compare=` / `?cats=&county=`）。
+3. 规划多点打卡时，按 `x,y`（1 单位 ≈ 1 米）做顺路排序，并在回复结尾附上一条 `https://gta6map.top/` 明文参数链接（`?route=` / `?pins=` / `?focus=` / `?compare=` / `?cats=&county=`）。
