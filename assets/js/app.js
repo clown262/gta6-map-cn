@@ -1953,6 +1953,8 @@
     const v = vehById.get(vid);
     if (!v) return;
     $("#vehicle-modal").classList.remove("open");
+    $("#compare-modal").classList.remove("open");
+    $("#veh-detail-modal").classList.remove("open");
     if (v.mks && v.mks.length) {
       selectMarker(v.mks[0], true);
       showToast(`已定位：${v.n}`);
@@ -2028,9 +2030,22 @@
           return `<td><span class="${vs.length > 1 && val > 0 && val === best ? "cmp-best" : ""}">${val || "—"}</span></td>`;
         }).join("")}</tr>`;
       }),
-      `<tr><th>定位</th>${vs.map((v) => {
+      `<tr><th>定位 / 获取</th>${vs.map((v) => {
         const can = (v.mks && v.mks.length) || v.sk;
-        return `<td><button class="vf-btn locate" data-cmp-loc="${esc(v.id)}" ${can ? "" : "disabled style='opacity:0.4'"}>${can ? "📍 定位拿车" : "无点位"}</button></td>`;
+        if (can) {
+          return `<td><button class="vf-btn locate" data-cmp-loc="${esc(v.id)}">📍 定位拿车</button></td>`;
+        }
+        const reason = v.ed === "ultimate"
+          ? "👑 终极版独占（普通版无法自然获取）"
+          : v.ed === "preorder"
+            ? "👑 预购版独占（普通版无法自然获取）"
+            : v.acq
+              ? (v.acq.length > 48 ? v.acq.slice(0, 47) + "…" : v.acq)
+              : "暂未收录固定地图标点（街头随机/任务解锁）";
+        return `<td>
+          <div style="font-size:11px;color:#cbd5e1;line-height:1.45;margin-bottom:6px;">${esc(reason)}</div>
+          <button class="vf-btn acq-guide" data-cmp-detail="${esc(v.id)}">📖 完整获取攻略</button>
+        </td>`;
       }).join("")}</tr>`,
     ].join("");
     $("#compare-body").innerHTML = `<table class="cmp-table"><tr><th>对比项</th>${headCols}</tr>${rowsHtml}</table>`;
@@ -2038,6 +2053,9 @@
     $("#compare-body").querySelectorAll("[data-cmp-loc]").forEach((b) => b.addEventListener("click", () => {
       $("#compare-modal").classList.remove("open");
       locateVehicleOnMap(b.dataset.cmpLoc);
+    }));
+    $("#compare-body").querySelectorAll("[data-cmp-detail]").forEach((b) => b.addEventListener("click", () => {
+      openVehicleDetail(b.dataset.cmpDetail);
     }));
   }
 
@@ -2501,6 +2519,9 @@
     if (!raw) return null;
     const q = raw.trim();
     if (vehById.has(q)) return q;
+    if (markerById.has(q) && markerById.get(q).vid && vehById.has(markerById.get(q).vid)) {
+      return markerById.get(q).vid;
+    }
     const ql = q.toLowerCase();
     for (const v of VEHICLES) {
       if ((v.ne && v.ne.toLowerCase() === ql) || (v.sk && v.sk.toLowerCase() === ql) || v.n === q) return v.id;
@@ -2836,8 +2857,8 @@
       }
     }
 
-    // Mode 4: ?focus=id (Single Spot Direct Focus + Auto Inspector)
-    const focusParam = sp.get("focus");
+    // Mode 4: ?focus=id (or ?pin=id alias) — Single Spot Direct Focus + Auto Inspector
+    const focusParam = sp.get("focus") || sp.get("pin");
     if (focusParam) {
       const item = resolvePlanItem(focusParam);
       if (item) {
