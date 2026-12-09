@@ -2,21 +2,26 @@
 
 > Pure structured data source and stateless URL rendering protocol for Grand Theft Auto VI (Leonida).
 > Live Map Base URL: https://gta6map.top/
+> HTML AI Index (for web/mobile AI HTML scrapers like DeepSeek / Doubao): https://gta6map.top/ai/
+> One-Hop HTML Digest (Top 100 Standard vehicles + all 131 coded safes in 1 page): https://gta6map.top/ai/guide.html
 > Mirror URL: https://clown262.github.io/gta6-map-cn/
 > Data attribution: Base map & selected coordinates derived from GTADB.org (CC BY 4.0).
 
 ## 1. Progressive Data Index (Fetch ONLY what the user's question needs!)
-- `https://gta6map.top/ai/meta.tsv` (5 KB): County IDs/centers + all category IDs & counts.
-- `https://gta6map.top/ai/vehicles.tsv` (85 KB): All 557 vehicles (`vid`, Chinese/English names, class, `edition`, `tracker`, `reg`, `reg_cost`, `lock`, `drive`, asphalt/offroad OVR, 5 stats, real-life model, `map_pin_or_spawn`).
-- `https://gta6map.top/ai/safes_coded.tsv` (40 KB): 131 coded/sticky-note safes (`id`, `name`, `county`, `xy`, `code_type`, `code`, `edition`, `tip`).
-- `https://gta6map.top/ai/robbery_core.tsv` (24 KB): High-value banks, 40 gang operations, smash & grab, payday loans, labs, fences.
-- `https://gta6map.top/ai/easter_weapons.tsv` (91 KB): 185 easter eggs, 14 Vice City Portal steps, 134 unique weapons, Wyman cars, dive sites.
-- County-scoped slices (high-value POIs per county):
-  - `https://gta6map.top/ai/counties/vice-dale.tsv` (维斯-戴尔郡 / Vice City)
-  - `https://gta6map.top/ai/counties/kelly.tsv` (凯利郡 / Port Gellhorn)
-  - `https://gta6map.top/ai/counties/leonard.tsv` (伦纳德郡)
-  - `https://gta6map.top/ai/counties/mariana.tsv` (马里亚纳郡)
-  - `https://gta6map.top/ai/counties/lummox.tsv` (拉莫克斯郡)
+- HTML pages (best for HTML-only web fetchers):
+  - `https://gta6map.top/ai/` (master index & rules)
+  - `https://gta6map.top/ai/guide.html` (one-hop digest: rules + Top 100 Standard vehicles + all 131 coded safes)
+  - `https://gta6map.top/ai/vehicles.html` (all 557 vehicles)
+  - `https://gta6map.top/ai/safes.html` (all 131 coded/sticky-note safes)
+  - `https://gta6map.top/ai/robbery.html` (banks, 40 gang ops, smash & grab, labs, fences)
+  - `https://gta6map.top/ai/easter.html` (185 easter eggs, 14 portal steps, 134 unique weapons)
+- Ultra-compact TSV files (best for coding agents / CLI / MCP):
+  - `https://gta6map.top/ai/meta.tsv` (5 KB)
+  - `https://gta6map.top/ai/vehicles.tsv` (85 KB)
+  - `https://gta6map.top/ai/safes_coded.tsv` (40 KB)
+  - `https://gta6map.top/ai/robbery_core.tsv` (24 KB)
+  - `https://gta6map.top/ai/easter_weapons.tsv` (91 KB)
+  - `https://gta6map.top/ai/counties/<vice-dale|kelly|leonard|mariana|lummox>.tsv`
 
 ## 2. Ground-Truth Game Rules (NEVER Hallucinate!)
 1. **Standard Edition Default**: Unless the user says they own Ultimate/Deluxe Edition, EXCLUDE rows where `edition` is `ultimate`, `preorder`, or `ult`.
@@ -28,7 +33,7 @@
 4. **Coordinates & Distance**: Map coordinates `x,y` use 1 unit ≈ 1 in-game meter. Sort route stops by spatial proximity (nearest-neighbor path) so the player avoids backtracking.
 
 ## 3. Stateless Map URL Rendering Protocol (Invoke the Live Interactive Map!)
-Combine any of these plain-text query parameters on `https://gta6map.top/` to generate a personalized, zero-server interactive map link for the user (NEVER Base64-encode; use raw IDs from the TSVs):
+Combine any of these plain-text query parameters on `https://gta6map.top/` to generate a personalized, zero-server interactive map link for the user (NEVER Base64-encode; use raw IDs from the tables):
 
 - **Single Spot Focus** (fly to pin & auto-open detail card):
   `https://gta6map.top/?focus=<marker_id_or_vid>`
