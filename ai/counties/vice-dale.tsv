@@ -1443,7 +1443,7 @@ gb_standout-vehicle-212	standout-vehicle	诗津 台风思夸罗 (Shitzu Typhoon 
 gb_standout-vehicle-223	standout-vehicle	爱尼仕 文图拉斯大道挽歌 (Annis Venturas BLVD Elegy)	-670,1383	std		所属系列：街头飙车；GTA+ 专属特别奖励，附带于 GTA+ 专属车库“喀里多尼亚大道车库（Caledonia Boulevard Garage）”并停放在内。
 gb_standout-vehicle-238	standout-vehicle	猛牛 樱桃波普厢村 (Brute Cherry Popper Boxville)	-429,835	std		所属系列：车顶看板；草河沼泽一家甜品店用来送货的猛牛厢村货车。
 gb_standout-vehicle-254	standout-vehicle	麦霸子 极速Boomazoom (Maibatsu Speedy Boomazoom)	-24,-10	std		所属系列：雷奥尼达奇人；强力改装提速的麦霸子 Boomazoom，具备压倒性的速度优势。在小古巴的一间车库内发现。
-gb_standout-vehicle-268	standout-vehicle	古罗帝 珍贵猎豹 (Grotti Preziosa Cheetah)	-55,-946	ult		所属系列：极致奢华；带有时尚复古设计的独一无二古罗帝猎豹，位于乔治奥顶层公寓（Giorgio's penthouse）下方的停车库。终极版奖励。
+gb_standout-vehicle-268	standout-vehicle	珍贵的猎豹	-55,-946	ult		所属系列：极致奢华；带有时尚复古设计的独一无二古罗帝猎豹，位于乔治奥顶层公寓（Giorgio's penthouse）下方的停车库。终极版奖励。
 gb_safe-091	safe	办公室保险箱	-1245,71	std		从后方停车场靠近垃圾堆（原文 trash lawyer）的位置破门潜入，再从左侧进入。屋顶上还有一个战利品箱。
 gb_easter-egg-003	easter-egg	彩蛋：戴克斯特的公寓	1431,2203	std		致敬美剧《嗜血法医》（Dexter）中的公寓，室内摆满了致敬该剧的物品。
 gb_easter-egg-007	easter-egg	彩蛋：虎鲸	84,-1621	std		
@@ -1454,15 +1454,15 @@ gb_easter-egg-013	easter-egg	彩蛋：二维码（真实网站）	389,408	std		�
 gb_waink-curiosity-059	easter-egg	沙井盖涂鸦：总部	1342,508	std	动态密码（查看附近便签）	NoFlusher 涂鸦线索的终点：输入密码 8554013（写在密码键盘旁便签的背面），拍下电脑屏幕上的地址并检查屋内的所有物品。
 gb_safe-106	safe	保险箱（极速变现当铺）	-1269,208	std	3476 / 4330	密码：3476。有玩家报告密码为 4330。
 gb_easter-egg-026	easter-egg	家用机器人（Domestobot）	-1733,339	std		打开从高速公路下方就能看到的那扇门。
-gb_standout-vehicle-295	standout-vehicle	威皮 美利坚公路霸者 (Vapid Murica Dominator)	499,-727	std		所属系列：房车赛；美利坚公路霸者的额外刷新点，位于一只 SCOOP 集装箱内。
+gb_standout-vehicle-295	standout-vehicle	老美公路霸者	499,-727	std		老美公路霸者是罪恶城罪恶城港的特色载具。放在罪恶城港的一个黄色 SCOOP 集装箱里。要用切割工具打开，这个工具在完成第3章的再会赫德任务后获得。属于竞速改装原厂车组。
 gb_easter-egg-037	easter-egg	#NoFlushers 二维码传单	1409,1741	std		在 Ajax 健身房男厕/更衣室的其中一个隔间里：用 WAiNK 扫描传单即可开启这条隐藏任务线。
 gb_easter-egg-038	easter-egg	神秘紫色药水	-621,733	std		乘电梯上到仓储单元楼层：其中一间仓库里的饮料会触发一段特殊剧情动画。
-gb_unique-weapon-082	unique-weapon	坎迪·萨克斯球棒（Candy Suxxx Bat）	-1052,-2674	std		位于车库内，汽车后方。
+gb_unique-weapon-082	unique-weapon	蜜糖·吸宝球棒	-1052,-2674	std		蜜糖·吸宝球棒（Candy Suxxx Bat）是一根独特球棒，位于孔雀湾孔雀家苑。放在车库里、汽车后面。
 gb_easter-egg-039	easter-egg	《疤面煞星》彩蛋	1931,398	std		经典电影《疤面煞星》（Scarface）的名场面会在这里上演：三名男子驾车逃走；酒店房间里还摆着一把椅子。
 gb_easter-egg-046	easter-egg	但丁的地下室（穿墙卡 BUG 进法）	590,389	std		把你的车尽量紧贴并平行停在前门处，爬上车顶再掉进车与门之间的缝隙；蹲下并掏出手机即可穿模进入屋内，随后乘电梯下到地下室。
 gb_vehicle-spawn-098	standout-vehicle	古罗帝 甜蜜生活 RSX (Grotti Dolce Vita RSX)	-1170,-2501	std		所属系列：极致奢华；甜蜜生活 RSX 的额外刷新点，即带有红、白、绿三色赛车条纹的古罗帝义塔力 RSX。
-gb_standout-vehicle-299	standout-vehicle	亚班尼 日出帝王 (Albany Sunrise Emperor)	-394,2245	std		所属系列：低底盘车；日出帝王的额外刷新点，由 85 款亚班尼帝王改装而成的橙色金属漆低底盘车。停放在室内。
-gb_unique-weapon-083	unique-weapon	低谷 Nipper .38	-1311,442	std		露西娅在序章中使用的手枪。位于小古巴发薪日贷款店（Payday Loans）对面的屋顶通风井内。仅露西娅可拾取。
+gb_standout-vehicle-299	standout-vehicle	日出皇霸天	-394,2245	std		日出皇霸天是罪恶城珠光区的特色载具。停在珠光区东侧一间上锁的车库里。这是一辆以亚班尼皇霸天 '85 改装的橙色亮片低底盘车，属于低底盘组。类别：轿车。年代：1980 年…
+gb_unique-weapon-083	unique-weapon	低点尼珀.38	-1311,442	std		低点尼珀.38（Low Point Nipper .38）是露西娅在序幕中用的独特枪械。在小古巴发薪日贷款店对面的屋顶上，一个通风管道里。只有露西娅能捡起来。
 gb_easter-egg-055	easter-egg	格罗夫街（《圣安地列斯》致敬）	-2899,-3345	std		致敬《GTA：圣安地列斯》中的经典地点格罗夫街（Grove Street）。
 gb_easter-egg-065	easter-egg	弹奏前作 GTA 主题曲的钢琴	553,1400	std		破门进入这栋房子的车库，里面摆着一架钢琴。弹奏钢琴会依次播放《罪恶都市（2002）》和《GTA 4（2008）》的主题曲，然后循环播放。
 gb_easter-egg-067	easter-egg	假肢	-2848,-3720	std		一只套在洞洞鞋（Croc）里的假脚。
@@ -1595,21 +1595,21 @@ gb_safe-299	safe	保险箱：罪恶都市港 #4	1084,10	std		无需密码。
 gb_safe-300	safe	保险箱：加泰罗尼亚岛 #2	-250,-2548	std		无需密码。
 gb_safe-301	safe	保险箱：小古巴 #9	-1290,448	std		无需密码。
 gb_easter-egg-112	easter-egg	Megamundo 电视台摄影棚	-468,-308	std		游戏内电视频道 Megamundo 的制片厂与总部大楼。
-gb_unique-weapon-088	unique-weapon	毛绒 DW-9	750,559	std		独特冲锋枪，隐藏任务《无爪条款（No Paws Clause）》的奖励：任务在此处结束并获得这把枪（请选枪而非现金）。救下被警察追捕的狐狸蔡斯即可触发该任务。
+gb_unique-weapon-088	unique-weapon	兽迷DW-9	750,559	std		兽迷DW-9（Furry DW-9）是一把独特冲锋枪，是秘密任务禁爪条款的奖励。从警察手中救下狐狸 Chase 后任务开始，并在这里结束，这时可以选这把枪而不选现金。
 gb_easter-egg-120	easter-egg	“拒绝冲水运动”据点建筑	-2974,-3056	std		墙面上有些涂鸦，屋里摆着几个马桶。
 gb_safe-308	safe	现金箱（锁门后方）	-616,1278	std		上锁房门后面有一个未上锁的现金箱。
 gb_safe-309	safe	保险箱（无密码）	-968,1150	std		破门而入即可进入。无需密码。
-gb_unique-weapon-086	unique-weapon	劳尔的 1922	-336,1673	std		独特手枪，位于斯托克亚德劳尔抢劫策划车库楼上他办公室的桌子上。主线剧情结束后仍然在那里。；解锁条件：第 5 章
+gb_unique-weapon-086	unique-weapon	拉乌尔的1922	-336,1673	std		拉乌尔的1922（Raul's 1922）是一把独特手枪，放在拉乌尔办公室的桌子上，办公室在他位于大围栏的抢劫策划车库楼上。从第5章起就在这里，主线结束后也还在。
 gb_unique-weapon-089	unique-weapon	垃圾箱 K17 MCD	-1384,-1199	std		独特武器，住在垃圾箱里的“垃圾箱律师”赠送的礼物。第三次遇到他时，给他毒品，他就会把这把枪送给你。
 gb_safe-311	safe	保险箱（房屋内）	-1126,1362	std		位于房屋内部。
 gb_easter-egg-143	easter-egg	戴婴儿帽的猫	-1130,237	std		位于小古巴（Little Cuba）这栋公寓楼的其中一间公寓内（与泰隆 Tyrone 在“制酸劫案”中指出的公寓楼同一栋，但门牌号不同）。
-gb_unique-weapon-091	unique-weapon	蒙蒂的 1922	421,1437	std		来自主线任务《缺失的一环（The Missing Link）》的独特手枪。如果任务中漏掉了，之后还可以回来拿：它就在后院泳池台阶旁边。
+gb_unique-weapon-091	unique-weapon	蒙提的1922	421,1437	std		蒙提的1922（Monty's 1922）是一把独特手枪，来自主线任务缺失的一环。任务中漏拿的话，之后可以再回来：它在后院泳池的台阶旁。
 gb_easter-egg-147	easter-egg	情趣机器人（集装箱）	-4140,442	std		驾驶推土机把挡路的集装箱推开即可看到。
 gb_easter-egg-149	easter-egg	鲁索总统的地堡：何塞·贝穆德斯的公寓	-1163,-220	std		该隐藏任务线的第2步。与何塞·贝穆德斯（Jose Bermudez）交谈后，来到这家汽车旅馆：走右侧楼梯上去并打开第二扇门，搜查房间寻找通往地堡的线索。
 gb_easter-egg-161	easter-egg	海怪袭击飞机水下雕塑	1616,-2323	std		海底的一座大型雕塑，描绘了巨型章鱼怪克拉肯（Kraken）袭击客机的场景。
 gb_safe-316	safe	保险箱（未上锁）	1639,-187	std	动态密码（查看附近便签）	乘电梯上楼：左侧第一间房的抽屉上，未上锁。
 gb_unique-weapon-092	unique-weapon	DWNPLY 的 K17	1976,1166	std		独特手枪：与 DWNPLY 打斗后，选择你想留在 VYB 俱乐部，穿过 DJ 台进入楼梯左侧的储藏室，再穿过下一扇门。枪就在地板上。；易错过提示：任务《主角登场（Hea…
-gb_unique-weapon-094	unique-weapon	泰隆的 W-10	-818,1431	std		独特武器，清理“猫咪砂（Kitty Litter）”行动后泰隆赠送的礼物。完成《以此旋转（Spin On This）》后，杰森可前往拉佩尔泰隆的公寓领取（支线任务《领取…
+gb_unique-weapon-094	unique-weapon	泰龙的W-10	-818,1431	std		独特武器，清理“猫咪砂（Kitty Litter）”行动后泰隆赠送的礼物。完成《以此旋转（Spin On This）》后，杰森可前往拉佩尔泰隆的公寓领取（支线任务《领取…
 gb_vice-city-portal-002	vice-city-portal	LPL 变电站 01（L）	-940,-652	std		位于罪恶都市市中心高架桥立交枢纽下方。按下标有“D”的按钮。
 gb_vice-city-portal-003	vice-city-portal	LPL 变电站 02（iF）	-2710,973	std		位于巴尔塞罗（Balsero），靠近南凯利郡（South Kelly County）边界的 Ron 加油站旁。按下标有“D”的按钮。
 gb_vice-city-portal-005	vice-city-portal	LPL 变电站 04（S）	1044,2263	std		位于彭马奇岛（Penmarch Isle）北侧的小型建筑内。按下标有“A”的按钮。
@@ -1638,3 +1638,98 @@ gb_rm-veh-progen-honeycomb-emerus	standout-vehicle	培罗 蜂巢艾梅鲁斯（�
 gb_rm-veh-progen-black-widow-emerus	standout-vehicle	培罗 黑寡妇艾梅鲁斯（极速 8.9 · 街头飙车）	495,-308	std		极速 8.9 | 街头飙车（SCOOP 集装箱车辆 #7）—— 封存在罪恶城港东侧集装箱堆场的黄色 SCOOP 货运集装箱内。使用第 3 章“Meet the Hede…
 gb_rm-weapon-scoop-mercenary-lmg-6	unique-weapon	雇佣兵 LMG 6（SCOOP 集装箱）	250,-216	std		位于罪恶都市港北部货运场：从北侧水道游入以绕过武装码头守卫，随后用第 3 章任务《认识海德一家（Meet the Heders）》获得的切割工具切开黄色 SCOOP 集…
 gb_rm-veh-scoop-bf-muckspreader-bandito	standout-vehicle	毕福 撒粪者班迪托 (BF Muckspreader Bandito)	-3031,-3332	std		哈姆雷特南侧、布恩赛道（Boone Speedway）附近（SCOOP 集装箱 #15）：撬开并开走挡在集装箱门前停放的叉车，随后用第 3 章切割工具切开黄色 SCOO…
+gfc8er92	magazine	Children of Wizard Wang	-385,1819	std		Children of Wizard Wang 是位于罪恶城大围栏的书。从第3章起，放在好实惠博士二手店后面房间的桌子上。第2章时则在新秀汽车旅馆。
+yj6cztab	magazine	Lights, Camera, Affirmative Action	-362,-2633	std		Lights, Camera, Affirmative Action 是位于罪恶城加泰罗尼亚礁岛的书。要闯进屋里才拿得到，书放在里面的桌子上。
+jnes52r1	magazine	Ashes of Glory	-874,1570	std		Ashes of Glory 是位于罪恶城珍珠区的书。
+mxxwk5en	magazine	Passion B.C.	648,1152	std		Passion B.C. 是位于里亚托群岛威斯普奇岛的书。放在床头柜上。
+fnasrfpj	magazine	Passion B.C.	-1126,240	std		Passion B.C. 是位于罪恶城小古巴的书。在汽车旅馆的二楼。
+hhvfdyan	magazine	Dicked Down in Deep Space: An Alien Love Saga	-1519,-642	std		Dicked Down in Deep Space: An Alien Love Saga 是位于西罪恶戴尔郡罪恶城国际机场的书。放在床上。
+a99pw2gh	cocaine-flamingo	可卡因火烈鸟：孔雀湾	-1384,-2322	std		在埃默里大街上一栋房子院子里的池塘边。
+wseyy9xs	magazine	Remote Strike: A Modern Military Memoir	-15,-962	std		Remote Strike: A Modern Military Memoir 是位于罪恶城特科斯塔度假村的书。在空中别墅健身房里，放在沙袋附近的长椅上。
+xgxttb87	magazine	Dicked Down in Deep Space: An Alien Love Saga	-1039,110	std		Dicked Down in Deep Space: An Alien Love Saga 是位于罪恶城小古巴的书。放在西北侧卧室的床头柜上。
+xhxzhck5	cocaine-flamingo	可卡因火烈鸟：南区	-1954,-1960	std		立在 SW 12th Ave 与西南9号大街之间草地上的一堆杂物旁，就在公交车站旁边。
+vjsprhgr	cocaine-flamingo	可卡因火烈鸟：特科斯塔	-729,-1169	std		立在一小片瀑布群的顶端。
+vc4hfqqm	cocaine-flamingo	可卡因火烈鸟：大洋海滩	1559,1121	std		在 Shorefront Avenue 旁一条小路上，一栋装有蓝色百叶窗的白色房子的前院。
+mtas1na6	cocaine-flamingo	可卡因火烈鸟：巴尔塞罗	-1229,1596	std		在桥下一条狭窄的木栈道上。
+c8netssv	magazine	Lethal By Design	1503,1174	std		Lethal By Design 是位于罪恶海滩大洋海滩的书。要闯进楼上的公寓才拿得到。
+pe3b2yvj	garage	迪亚布罗屋面工程公司	-1365,-378	std		迪亚布罗屋面工程公司是罪恶城萨尔顿的车库。完成所有 Ahol街头艺术后解锁。里面停着一辆独特的 Ahol旅行家。
+tpcpg7pm	garage	麦克莱恩斯车库	-2345,-3430	std		麦克莱恩斯车库是罪恶戴尔郡哈姆雷特的免费车库，可停放一辆车。主线结束后解锁。里面有一辆威皮劲牛 '70 和一把枪。
+ry1fe40j	magazine	虎鲸（A Whole Different Animal）	-9,-920	std		虎鲸（A Whole Different Animal）是位于罪恶城特科斯塔度假村的书。从第5章起，放在 Giorgio 顶层公寓的桌子上。
+qqrav2wy	magazine	Lethal By Design	1912,1579	std		Lethal By Design 是位于罪恶海滩华盛顿海滩的书。放在通往酒店健身房的楼梯底部。
+k6jjqcdh	magazine	Two Pricks In The Bush	-1419,-1956	std		Two Pricks In The Bush 是位于罪恶城孔雀湾的书。放在一楼 006 号公寓的桌子上。
+pgd0dgh6	magazine	Children of Wizard Wang	-576,1104	std		Children of Wizard Wang 是位于罪恶城穿城区的书。在二楼8号公寓的卧室里：从最左边那扇白门进去。
+yc4dfb1s	magazine	Dicked Down in Deep Space: An Alien Love Saga	1816,38	std		Dicked Down in Deep Space: An Alien Love Saga 是位于罪恶海滩大洋海滩的书。放在公寓一楼屋内的桌子上。
+k4kksrx9	magazine	Lights, Camera, Affirmative Action	-1249,-1606	std		Lights, Camera, Affirmative Action 是位于罪恶城孔雀湾的书。在特调咖啡屋里。
+yzs85x2e	bar	藏金窟酒吧	-772,473	std		
+zfjftk6m	bar	雷奥奈达高点香槟酒吧	-481,-247	std		
+mxsw3x0x	bar	九幺九酒吧	-680,496	std		
+h4wgevep	bar	特科斯塔波潮香槟酒吧	-487,-813	std		
+xrh3t6hw	bar	曙光公寓香槟酒吧	-704,-838	std		
+y1es2eah	bar	大尊爵香槟酒吧	-1031,-1238	std		
+p1kamgfg	bar	道尔顿岛会所香槟酒吧	1654,-1613	std		
+pvx26mds	bar	绿叶林克斯香槟酒吧	752,2343	std		
+cet3dncf	bar	埃斯塔克之家香槟酒吧	1738,2396	std		
+hjbn763d	bar	红棕榈香槟酒吧	1639,2565	std		
+cx4kfq02	bar	干草市场香槟酒吧	1250,513	std		
+qex82994	bar	金手指香槟酒吧	2083,1120	std		
+n55m4yxy	bar	水晶海滩会所香槟酒吧	2026,53	std		
+hfcnt6w5	bar	菲茨杰拉德	1964,65	std		
+q4p3k10f	bar	波西塔诺塔香槟酒吧	1781,-241	std		
+jpvqh28a	bar	安娜贝尔酒店香槟酒吧	1740,-227	std		
+jkv79bsj	cocaine-flamingo	可卡因火烈鸟：岩脊区	-1730,905	std		
+r481jw9z	cocaine-flamingo	可卡因火烈鸟：加泰罗尼亚礁岛	14,-1649	std		
+f5kt6m11	electronics	戈吉特·吉姆的电子产品批发店	-2843,769	std		戈吉特·吉姆的电子产品批发店是罪恶城巴尔塞罗的电子产品店。
+av3dhja9	food-and-drink	吃得饱汉堡（大洋海滩）	1599,297	std		吃得饱汉堡（大洋海滩）是罪恶海滩大洋海滩的餐厅。
+wshgxx56	food-and-drink	馋西施（大洋海滩）	1596,299	std		馋西施（大洋海滩）是罪恶海滩大洋海滩的餐厅。
+zc7nrf0f	gym	空中别墅健身房	-4,-964	std		空中别墅健身房是罪恶城特科斯塔度假村的健身房。
+ww06jxms	ahol-street-art	垃圾地理学：床垫	-1234,-700	std		在萨尔顿南部西南6号大街旁一个停车位的对面，靠在一栋红、米、黄三色建筑较短的一侧墙上，空调外机旁边。
+xn4bjyfb	ahol-street-art	垃圾地理学：床垫	-1527,-30	std		在萨尔顿 Expresso Cafe & Liquor 旁一个停车位的尽头，靠着25号州道的桥，绿色垃圾桶旁边。
+bk4j1kmk	ahol-street-art	垃圾地理学：轮胎	-899,-290	std		在市中心西南部西北4号小巷沿线，海员公路匝道桥下的一根柱子旁。
+z66rm8kn	ahol-street-art	垃圾地理学：冰箱	-1149,-1776	std		在孔雀湾南罪恶大街旁一处白色和桃色相间的公寓小区，屋檐下的墙角。冰箱被漆成了蓝色。
+m6ck68hn	ahol-street-art	垃圾地理学：椅子	1642,964	std		在大洋海滩 Shorefront Ave 上 Josefina's 和 Dream Shoes 之间穿过建筑的通道里，靠在 Josefina Perfect Image…
+q9qwfq2v	luxury-watch	保龙吉鲁方舟皇家海岸	2111,1397	std		在华盛顿海滩东南部巴洛街附近的海滩上。海滩上的一只狗会带你找到手表；这只狗只在早上出现，而且只有单人游玩时才会出现。
+j6tpw85t	ahol-street-art	垃圾地理学：电视	-467,1037	std		在傍湾区南部里亚托堤道和米里玛车道交叉口，一栋废弃建筑的外墙转角处。
+msgvabz3	ahol-street-art	垃圾地理学：桶	-1315,-965	std		在萨尔顿南部 SW 8th Ave 和西南4号街交叉口，一栋旧公寓楼前廊的折叠桌下。
+tqh8whz5	ahol-street-art	垃圾地理学：桶	1596,-32	std		在大洋海滩南部亚斯米娜大道上在建的 Palus Developments 大楼，一层开口的上方。
+qrenmcbj	ahol-street-art	垃圾地理学：扶手椅	1359,1245	std		在大洋海滩西北部临港大街旁的尽头路里，海事法院豪华公寓和一栋白蓝相间的公寓楼之间的垃圾区旁。
+pe0nrqpt	ahol-street-art	垃圾地理学：扶手椅	-348,1369	std		在傍湾区 Nelo Fino Dr 上一栋白色和青绿色相间的公寓楼旁，停车场角落垃圾区旁的围栏边。
+zwt33kjb	ahol-street-art	垃圾地理学：容器	1492,2181	std		在华盛顿海滩夹竹桃大道上 Perfect Arch Vice City 和 Leonida National Bank 之间的小巷里，梯子旁边。
+f1e8rby8	ahol-street-art	垃圾地理学：椅子	-868,-983	std		在特科斯塔傍湾车道的人行道上，靠在 Mine Sweeper 的墙边，就在招牌正下方、ATM 左侧。
+ja3f4yk8	ahol-street-art	垃圾地理学：桶	1800,580	std		在大洋海滩葡萄街旁 Ava Addair Gallery 后方的小巷里，建筑侧面和楼梯之间。
+tg7xk95p	ahol-street-art	垃圾地理学：交通锥	-851,258	std		在市中心西北4号街一处工地旁的人行道上，靠在一面未完工的墙边。
+nmmj4jvm	ahol-street-art	垃圾地理学：容器	-673,303	std		在市中心北罪恶大街旁，Opulens 停车场旁一条小巷的入口处，Opulens 招牌旁边。
+tsfp8bky	ahol-street-art	垃圾地理学：货板	1466,318	std		在大洋海滩临港大街和靛蓝街交叉口，靠在废弃的 247 侧面。
+gzr85gv1	ahol-street-art	垃圾地理学：电视	-1209,-1285	std		在特科斯塔西南部西南5号街上 Pleonex Real Estate & Brokerage 大楼侧门旁的垃圾桶边。
+pe4n58km	ahol-street-art	垃圾地理学：交通锥	-1355,-435	std		在萨尔顿西南6号大街和一条小街的交叉口，支撑铁轨的柱子底部。
+pt62gfw3	ahol-street-art	垃圾地理学：扶手椅	1686,1141	std		在大洋海滩北部 D St 上一处粉白相间的公寓小区和蓝庄之间的小巷里，四个垃圾桶旁边。
+erwjgcdd	random-event	爱偷东西的狗	527,-2173	std		循着附近的狗叫声，会找到一只叼着钱包的狗。跟着它到藏东西的地方，可以拿到一块值钱的手表或一副太阳镜；之后它会跟着你一段时间。海岸的其他地点也可能触发。
+sxa9mvj4	random-event	业余劫匪抢劫珠宝店	1774,657	std		四个骑着车的业余劫匪砸开珠宝店闯进去，触发了警报。跟着他们到附近的小巷，就能抢走他们的赃物。
+wzp4pcs2	random-event	嬉皮士前AI公司CEO	1709,-292	std		公园里有个男子在一辆黄色小车旁做瑜伽，说自己以前是一家AI公司的CEO。他不用再为钱发愁，滔滔不绝地聊起自己的过去和AI模型。
+c76q0cgw	random-event	拖吊车偷ATM	-74,1919	std		两个窃贼用拖吊车把ATM扯了出来，但他们的车抛锚了。开枪打开掉在地上的现金箱，可以拿到约 $10,000 的带标记的钞票。其他ATM也可能触发。
+x0tef39z	random-event	警察栽赃毒品陷害男子	-2629,-3348	std		商店后面，两名警察在搜一名男子的身，想把毒品栽到他身上；他说他们是因为一段视频才找上他。用手机把他们拍下来，他们就会放他走。其他地点也可能触发。
+q8qexa6h	random-event	只要奶酪	-1625,-500	std		在得来速，一个女人坚持“只要奶酪”，别的什么都不点，最后和店员打了起来。其他快餐店的得来速也可能触发。
+r80t2c9d	random-event	停车场狙击暗杀	1332,2533	std		深夜坐电梯到停车场5楼，看着一名坐在车里打电话的男子，直到狙击手开枪打死他，同时对面大楼上空会出现一架UFO。之后可以到附近三栋摩天大楼的楼顶，拿到三把狙击步枪：IAA…
+c40dc997	random-event	海滩网红拍照	2198,-497	std		一对情侣在海滩上吵架，直到男友气冲冲地走掉。接着网红会请你帮她擦乳液、给她拍照，但海鸥另有打算。海滩上的其他地点也可能触发。
+n0da4zy6	random-event	泰龙交货点的血寨抢劫	-812,1399	std		把赃物送到泰龙的交货点时，可能会有一名血寨成员拦住你，要你交出包。朝他开枪的话，会有一大群持枪的血寨成员赶来。
+m3byvtsn	standout-vehicle	1010猎豹	-1410,-1277	std		1010猎豹是罪恶城萨尔顿的特色载具。这是找齐全部五幅 1010 壁画的奖励，这项任务只能在第3章接取。壁画会给你密码 1010，可以打开这里的南区仓储车库；车和车库就…
+bse3abpd	standout-vehicle	Ahol旅行家	-1367,-383	std		Ahol旅行家是罪恶城萨尔顿的特色载具。这是找齐全部 112 件 Ahol街头艺术的奖励：会收到一条标出这个地点的短信，外加 $25,000。打开这里的迪亚布罗屋面工程…
+n5sej35f	magazine	时尚杂志：后院摔角手腰带和女斗士	-2820,-3353	std		杂志纹身 杂志在哈姆雷特格里塞特大街上一栋白绿相间房子的后院，俯瞰摔跤擂台、B.A.M. 旗子旁的沙发上。用AI爽窥扫描即可解锁这些纹身。
+r9bfzdaq	magazine	时尚杂志：虎之眼	-458,1815	std		露西娅杂志造型 杂志在大围栏西部 NE 15th St 上 Lot 6 仓库二楼、屋顶出入口旁办公室的文件柜上。一进去就会触发警报；继续往楼上走到有保险箱的房间。用AI…
+d70ghbcb	magazine	时尚杂志：人鱼海牛和魅惑人鱼	189,-1651	std		杂志纹身 杂志在加泰罗尼亚礁岛 Oceanarium 附近那座有美人鱼雕像的水岸仓库，储藏室后方椅子旁的地上。从建筑正面的一扇侧门进去。用AI爽窥扫描即可解锁这些纹身。
+f5q76146	magazine	时尚杂志：耳侧蛛网圆寸	-2804,-3327	std		露西娅杂志造型 杂志在哈姆雷特中部格里塞特大街上一栋米色红砖房子客厅的玻璃茶几上。把门撬开，白天没有人在家。用AI爽窥扫描即可为露西娅解锁这款发型。
+wm53acgx	magazine	时尚杂志：浅金波浪尖刺	-343,-2583	std		杰森杂志造型 杂志在加泰罗尼亚礁岛南部洋声路旁一栋大型水岸豪宅后方、泳池边的躺床上。用AI爽窥扫描即可为杰森解锁这款发型。
+cf9d8ppv	magazine	时尚杂志：哥特石榴红	-2628,-3472	std		露西娅杂志造型 杂志在哈姆雷特美洲蒲葵大街与蝉大街路口的红杉剧院后方，通往储藏室的走廊地上，街对面是警察局。用AI爽窥扫描即可为露西娅解锁这款妆容。
+a9fdzrqf	magazine	时尚杂志：花饰发髻&波浪修脸发	-233,2031	std		露西娅杂志造型 杂志在珠光区南部东北17号街上、高速公路下方的内居摄影棚，储藏室里一盏摄影灯下的地上。用AI爽窥扫描即可为露西娅解锁这款发型。
+ybcfnets	magazine	时尚杂志：万戴克胡	-244,2186	std		杰森杂志造型 杂志在珠光区中部 NE 18th St 上购物中心正中央的螺旋楼梯顶端，大理石台面上。用AI爽窥扫描即可为杰森解锁这款胡型。
+xj62wpyt	magazine	时尚杂志：精灵短发	1946,1829	std		露西娅杂志造型 杂志在华盛顿海滩沙滩滨海路上 Albany Hotel 最低一层屋顶露台，小型按摩浴缸旁的地上。从屋顶跳下去就到；上屋顶的一个办法是从隔壁大楼开飞行器过…
+ps46ascn	magazine	时尚杂志：伐木工胡	-2621,661	std		杰森杂志造型 杂志在巴尔塞罗西南部西北22号小街上、院子堆满垃圾的白色拖车屋里的灰色沙发上。用AI爽窥扫描即可为杰森解锁这款胡型。
+k39b9ame	magazine	时尚杂志：玫瑰圆寸	-2648,463	std		杰森杂志造型 杂志在巴尔塞罗西南部 NW 25th Pl 与 NW 26th St 路口那栋蓝色房子客厅的茶几上。先拿起桌上的两个瓶子，再用AI爽窥扫描即可为杰森解锁这…
+q9pj3stf	magazine	时尚杂志：罪恶城怪物雕塑	1293,2730	std		杂志纹身 杂志在华盛顿海滩北部 Dominoe St 上海神升起雕塑正后方、火烈鸟公园路桥下，白色破椅子与一个袋子旁的地上。用AI爽窥扫描即可解锁这款纹身。
+c8k2sv62	magazine	时尚杂志：彩虹豹纹圆寸	-289,1100	std		杰森杂志造型 杂志在傍湾区德尔菲诺环道旁的水岸公园里，绿色遮阳棚下的棋桌上。用AI爽窥扫描即可为杰森解锁这款发型。
+j0r3s61y	magazine	时尚杂志：尖丸子&修饰发丝	1746,-203	std		露西娅杂志造型 杂志在大洋海滩南部汤普森大街上 Annabelle Hotel & Suites 屋顶，靠墙的木桌上。从建筑汤普森大街那一侧的白色门进去，乘电梯上楼。用…
+r0z17xpv	magazine	时尚杂志：玫瑰高双丸子	-977,1507	std		露西娅杂志造型 杂志在珍珠区米里玛车道上那栋黄色公寓楼一楼、5 号公寓卧室的床上。小心附近的帮派成员。用AI爽窥扫描即可为露西娅解锁这款发型。
+yt8z1m8b	magazine	时尚杂志：嬉皮胡须	-1228,-1442	std		杰森杂志造型 杂志在特科斯塔南部西南5号大街上永恒公寓最低一层屋顶露台、架高木平台旁的长椅上。乘电梯上去，注意别走错楼。用AI爽窥扫描即可为杰森解锁这款胡型。
+ybsxs94n	magazine	时尚杂志：绿色&红色碎剪圆寸	-1832,-2444	std		杰森杂志造型 杂志在南区南部青年大道旁、Mrs B's 与武装国度之间的小巷尽头，维修室门外的地上。走 Mrs B's 左边的楼梯上去。用AI爽窥扫描即可为杰森解锁这款…
+sqkbzpk1	magazine	时尚杂志：金棕偏分八字刘海	1700,1045	std		杰森杂志造型 杂志在大洋海滩北部汤普森大街上 The Emerald 酒店屋顶泳池露台西端的躺椅下。从正门进去，乘电梯上屋顶。用AI爽窥扫描即可为杰森解锁这款发型。
+rf61yvb2	magazine	时尚杂志：80年代流行闪耀	-1625,456	std		露西娅杂志造型 杂志在巴尔塞罗东南部西北17号街上 Worn Out Warehouse 建筑的后方办公室，办公桌上。用AI爽窥扫描即可为露西娅解锁这款妆容。
+x4mbv6gv	magazine	时尚杂志：橙紫霓虹猫眼	1487,77	std		露西娅杂志造型 杂志在大洋海滩西南部科科大道上拉克斯·阿耳忒弥斯高地的下层屋顶，一张木桌的桌角上。从正门进去，乘右边的电梯上顶层豪华套房。用AI爽窥扫描即可为露西娅解锁…

@@ -328,7 +328,7 @@ k1zmkcfm	safe	保险箱：林地低语	-1910,7060	std	7304	保险箱：林地低
 yq60xhgy	safe	保险箱：塔拉罗科	-1926,6994	std	7304	保险箱：塔拉罗科是东鲁莫科斯郡塔拉罗科的保险箱。位于塔拉罗科湖西边那栋小木屋楼上的卧室里。需要密码，密码就在附近，而且每次不一定相同。里面有现金和一块手表。
 h74wejvh	safe	保险箱：卡拉加山国家公园	-4025,6862	std		保险箱：卡拉加山国家公园是鲁莫科斯郡卡拉加山国家公园的保险箱。位于木材厂楼上的办公室里。打开它会触发警报，但还有一点时间。一楼有几盒雪茄。
 bprxqdrp	safe	保险箱：塔拉罗科	-1983,6985	std	7304	保险箱：塔拉罗科是东鲁莫科斯郡塔拉罗科的保险箱。不需要密码。
-gb_fence-010	fence	杀手情报补给站	-2790,7375	std		完成与布雷特的第一个狩猎任务后，他们会赠予你 Killtelligence SM-69 狙击步枪。
+gb_fence-010	fence	杀戮情报补给	-2790,7375	std		杀戮情报补给是鲁莫科斯郡卡拉加山国家公园的销赃点，靠近卡拉加山。老板是杰森以前的军中好友，会收购特定动物的尸体，用来做他的食品。和布雷特完成第一次狩猎任务后，他们会给你…
 gb_standout-vehicle-143	standout-vehicle	长崎 折磨者街头烈焰 (Nagasaki Tormentor Street Blazer)	-3991,8478	std		所属系列：泥地越野 (Mudder)；带有地狱风格涂装的定制长崎 街头烈焰四轮全地形车，发现于博南扎 (Bonanza) 一间老旧渔屋棚内。
 gb_safe-072	safe	保险箱 - 海滨毒品屋	-5851,6557	std		有玩家在里面找到了 5 袋大麻。
 gb_standout-vehicle-153	standout-vehicle	威皮 剧毒马歇尔 (Vapid Venomous Marshall)	-2946,7470	std		所属系列：泥地越野 (Mudder)；带有鲜艳定制涂装的独一无二威皮 马歇尔大脚车，发现于卡拉加山国家公园 (Mount Kalaga National Park) 的…
@@ -337,7 +337,7 @@ gb_standout-vehicle-160	standout-vehicle	冒险家 传动轴游侠 (Bravado Driv
 gb_waink-curiosity-047	easter-egg	僵尸鹿纹身（WAiNK）	-5711,6786	std		在这间废弃的房地产办公室里（里面有一本可阅读的账本）：地上有一个可用 WAiNK 扫描解锁的僵尸鹿纹身图案。
 gb_easter-egg-011	easter-egg	彩蛋：莫罗瞭望塔	-3794,7781	std		森林防火瞭望塔谜团的一部分：夜晚时这里的无线电会播放毛骨悚然的音频。
 gb_easter-egg-012	easter-egg	彩蛋：矿井里的动物尸骸	-3931,7881	std		在矿井深处、一架断梯旁边：堆满了动物尸骸和浸满鲜血的水果。
-gb_weapon-spawn-105	unique-weapon	铜头蛇 W-14	-910,6906	std		带有安布罗西亚铜头蛇涂装的独特消音战术步枪，位于米尔波特港口一个装满体育用品的黄色集装箱内。使用切割工具打开。；解锁条件：第 3 章（切割工具）
+gb_weapon-spawn-105	unique-weapon	铜头蛇W-14	-910,6906	std		铜头蛇W-14（Copperheads W-14）是一把独特的消音战术步枪，枪身有安柏西亚铜头蛇的涂装。放在米尔波特港口一个装满体育用品的黄色集装箱里。用第3章取得的切…
 gb_unique-weapon-072	unique-weapon	孤岛偷猎者 FF-50	-2780,8966	std		独特武器，在海德岛（Hyde Island）狩猎游戏中存活下来后从猎人身上搜刮获得（你在岸边会被麻醉镖击晕）。
 gb_waink-curiosity-067	easter-egg	彩绘花猫	-1194,7163	std		一只被涂上了美国国旗配色的猫。
 gb_waink-curiosity-069	easter-egg	#NoFlushers 二维码	-3152,5948	std		位于公厕建筑左侧入口旁边。
@@ -352,7 +352,7 @@ gb_easter-egg-070	easter-egg	撒旦教密室（本森地产办公室）	-5702,67
 gb_easter-egg-071	easter-egg	停有两具尸体的旅居拖车	-2203,7967	std		
 gb_easter-egg-077	easter-egg	#NoFlushers 二维码（酒吧洗手间）	-1109,6499	std		位于酒吧洗手间内。
 gb_easter-egg-092	easter-egg	隐藏派对洞穴	-3555,6567	std		一个必须蹲下从岩石下方钻进去才能到达的隐蔽洞穴。
-gb_unique-weapon-085	unique-weapon	杀戮情报 SM-69	-2787,7382	std		扮演杰森完成布雷特的第一个支线任务即可获得。
+gb_unique-weapon-085	unique-weapon	杀戮情报SM-69	-2787,7382	std		杀戮情报SM-69（Killtelligence SM-69）是一把独特狙击步枪。用杰森完成布雷特的第一个支线任务就能拿到。
 gb_easter-egg-095	easter-egg	《忍者神龟》致敬彩蛋	-1315,6932	std		
 gb_easter-egg-096	easter-egg	骑水上摩托的酷狗（狗狗岛）	-6623,6796	std		夜晚在雷奥尼达湾（Gulf of Leonida）离岸海域游泳时，杰森会遇到一只驾驶着霓虹灯水上摩托的狗。它会把你带到西风群岛（Zephyr Islands）北侧的一片…
 gb_easter-egg-098	easter-egg	致幻蘑菇幻觉之旅	-1422,7052	std		舔一口蘑菇即可触发。
@@ -382,3 +382,21 @@ gb_rm-secret-millport-mushroom-dimension	easter-egg	米尔波特“???”蘑菇�
 gb_rm-weapon-island-poacher-ff50	unique-weapon	孤岛偷猎者 FF-50（独特狙击步枪 · 海德岛）	-2031,9076	std		金色图标独特重型狙击步枪，在鹧鸪湾（Partridge Bay）海德岛单人猎杀生存遭遇战中由重甲猎人掉落。务必在前往船屋取回你的装备之前拾取这把步枪，否则离开后将会丢失。
 gb_rm-weapon-tallaloko-knife-7304	unique-weapon	塔拉洛科匕首（独特仪式近战武器 · 常青旅馆 7304）	-1760,7111	std	7304	永久独特仪式匕首，位于西塔拉洛科湖常青旅馆二楼仪式房间内（内含 +$67,200 现金与约 $7K 珠宝）。必须先阅读赞达·伯格（Zanda Burg）西南水下设施的邮…
 gb_rm-veh-scoop-bravado-bullion-gauntlet-69	standout-vehicle	冒险家 金条铁腕（69 款）(Bravado Bullion Gauntlet '69)	-979,6622	std		拉莫克斯县（Lummox County）南部 / 米尔波特（Millport）货运场：驾驶重型工程卡车或装载机推开挡在黄色 SCOOP 集装箱门前的木托盘，用第 3 章…
+yzjq8zfz	magazine	牛仔的祈祷	-5622,6300	std		牛仔的祈祷是位于西南鲁莫科斯郡的书。放在一进前门右手边、大约头部高度的架子上。
+p62z7pcc	magazine	牛仔的祈祷	-4236,7349	std		牛仔的祈祷是位于墨卢麦卡利斯特金矿的书。放在格里森汽车旅馆大厅的茶几上。
+zw64qs5b	magazine	牛仔的祈祷	-1107,6489	std		牛仔的祈祷是位于鲁莫科斯郡米尔波特的书。放在酒吧里的一张桌子上。
+z59xjhy4	cocaine-flamingo	可卡因火烈鸟：费瑟斯通群岛	-5444,8327	std		躺在岛边的沙滩上，旁边还有几只别的塑料火烈鸟。
+b2ynmk16	cocaine-flamingo	可卡因火烈鸟：麦卡利斯特金矿	-3813,7439	std		平躺在河边的一块岩石上。
+k492j4c5	cocaine-flamingo	可卡因火烈鸟：费瑟斯通群岛	-5337,8090	std		在沙滩上。
+c06x481t	magazine	牛仔的祈祷	-1951,7047	std		牛仔的祈祷是位于东鲁莫科斯郡塔拉罗科的书。放在客厅的沙发上。
+npe9v722	cocaine-flamingo	可卡因火烈鸟：费瑟斯通群岛	-5357,8100	std		
+zhqe89rp	cocaine-flamingo	可卡因火烈鸟：费瑟斯通群岛	-5260,8110	std		
+tv7zztx1	cocaine-flamingo	可卡因火烈鸟：费瑟斯通群岛	-5319,8097	std		
+nt0sb7be	cocaine-flamingo	可卡因火烈鸟：麦卡利斯特金矿	-3846,7463	std		
+vhm0raq5	cocaine-flamingo	可卡因火烈鸟：圣阿塔威群岛	-3052,8370	std		
+kqje8eqd	magazine	时尚杂志：流浪男牛仔和流浪女牛仔	-3981,8450	std		杂志纹身 杂志在波南萨中部的废弃教堂里，靠墙的长椅上。打破封住正门的木板进去；踹了没反应就用炸药。用AI爽窥扫描即可解锁这些纹身。
+n9gyy66f	magazine	时尚杂志：丧尸鹿	-5708,6790	std		杂志纹身 杂志在格里森西部45号州道上被破坏、写满撒旦字句的班森出租屋办公室里，办公桌下。这间办公室只有在宠物墓园彩蛋中才会开放：在晚上 7 点到 10 点之间，在格里…
+jwa56mbv	magazine	时尚杂志：涂鸦点	-4249,6546	std		杂志纹身 杂志在卡拉加山国家公园山区的防火瞭望塔顶端，角落的工作台上。用AI爽窥扫描即可解锁这款纹身。
+t2r5710f	magazine	时尚杂志：生死不渝和一生一爱	-2682,6542	std		杂志纹身 杂志在卡拉加山国家公园东部森林磨坊路附近的树林里，一对情侣在红色防水布下搭的小营地，床垫旁的毯子上。用AI爽窥扫描即可解锁这些纹身。
+dp3yayxz	magazine	时尚杂志：搁浅货物	-5304,8094	std		杂志纹身 杂志在费瑟斯通群岛中部的小岛上，倾覆货轮附近海滩上一个敞开的集装箱里，地上。用AI爽窥扫描即可解锁这款纹身。
+ax2jr1dh	magazine	时尚杂志：童话森林侏儒	-5434,6511	std		杂志纹身 杂志在西南鲁莫科斯郡 SR-37 附近、铁轨旁一辆废弃房车的车顶上。用AI爽窥扫描即可解锁这款纹身。

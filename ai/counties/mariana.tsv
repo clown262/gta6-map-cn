@@ -735,17 +735,17 @@ gb_hidden-package-072	easter-egg	彩蛋：谋杀证据	-2199,-5462	std		在曼�
 gb_hidden-package-093	easter-egg	彩蛋：秘密情趣地下室	-2239,-5395	std		这栋房屋的车库里藏着一间隐秘的情趣房间。
 gb_hidden-package-097	easter-egg	彩蛋：万圣节主题屋	-6641,69	std		一栋装饰成万圣节风格的房子，探索后可解锁一款万圣节汽车涂装。
 gb_safe-071	safe	加固保险箱（船上）	-6641,-4612	std		船上的加固保险箱。；解锁条件：完成肯顿的《海事纠纷》后
-gb_standout-vehicle-259	standout-vehicle	天狼星 缺黄素违规者 (Sirius Axanthic Transgressor)	-5984,-170	ult		所属系列：爆改猛兽；定制 67 款天狼星违规者（Sirius Transgressor），由怀曼（Wyman）在他的废车场用搜刮来的零件拼装而成。终极版奖励。
-gb_standout-vehicle-260	standout-vehicle	赛施特 生而自由越轨者 (Schyster Born Free Deviant)	-5988,-183	ult		所属系列：爱国者；72 款赛施特越轨者，因协助怀曼修复车辆而由其赠送。终极版奖励。
-gb_standout-vehicle-261	standout-vehicle	绝致 耐力曼巴 GT (Declasse Endurance Mamba GT)	-6013,-191	ult		所属系列：复古经典；定制 64 款曼巴 GT，由怀曼在卡普里附近的废车场用备用零件重新组装而成。终极版奖励。
-gb_standout-vehicle-262	standout-vehicle	雷诺兹 复兴组装车 (Reynolds Revival Kit Car)	-6013,-197	ult		所属系列：复古经典；独特的组装跑车（Kit Car），由怀曼在卡普里附近的废车场用备用零件拼装而成。终极版奖励。
-gb_standout-vehicle-263	standout-vehicle	威皮 幸存者利雅塔 (Vapid Survivor Riata)	-6013,-203	ult		所属系列：全地形；定制 70 款威皮利雅塔。由怀曼在废车场利用从其他车辆上拆解回收的零件拼装而成。终极版奖励。
-gb_standout-vehicle-276	standout-vehicle	威皮 怀曼的67款公路霸者越野车 (Vapid Wyman's '67 Dominato…	-3987,-3002	ult		所属系列：泥地越野；定制 67 款威皮公路霸者越野车，由怀曼加高并改装以参加泥地俱乐部赛事。终极版奖励。
+gb_standout-vehicle-259	standout-vehicle	色亏不羁	-5984,-170	ult		所属系列：爆改猛兽；定制 67 款天狼星违规者（Sirius Transgressor），由怀曼（Wyman）在他的废车场用搜刮来的零件拼装而成。终极版奖励。
+gb_standout-vehicle-260	standout-vehicle	本真异类	-5988,-183	ult		仅限终极版。本真异类是马里亚纳郡卡普里的特色载具。你帮怀曼修复旧车（帮怀曼找车）后，他会在卡普里附近的废车场把这辆车送给你。属于爱国者组。
+gb_standout-vehicle-261	standout-vehicle	耐力曼巴GT	-6013,-191	ult		仅限终极版。耐力曼巴GT是马里亚纳郡卡普里的特色载具。怀曼在卡普里附近的废车场用备用零件重新组装这辆车，是“帮怀曼找车”的奖励。属于怀旧组。
+gb_standout-vehicle-262	standout-vehicle	翻新组装车	-6013,-197	ult		仅限终极版。翻新组装车是马里亚纳郡卡普里的特色载具。怀曼在卡普里附近的废车场用备用零件组装这辆车，是“帮怀曼找车”的奖励。属于怀旧组。
+gb_standout-vehicle-263	standout-vehicle	幸存者利雅塔	-6013,-203	ult		仅限终极版。幸存者利雅塔是马里亚纳郡卡普里的特色载具。怀曼在卡普里附近的废车场用其他车辆的零件拼装这辆车，是“帮怀曼找车”的奖励。属于全地形车组。
+gb_standout-vehicle-276	standout-vehicle	怀曼的'67公路霸者巴吉版	-3987,-3002	ult		仅限终极版。怀曼的'67公路霸者巴吉版是马里亚纳郡沃森湾的特色载具。这是“帮怀曼找车”的奖励，到沃森湾的天堂车库领取。属于泥地车组。
 gb_waink-curiosity-043	easter-egg	二维码：真相追寻者	-4085,-3023	std		扫描挂在建筑物内的条形码/二维码。
 gb_hidden-package-128	easter-egg	变异巨蟹（研究实验室）	-3967,-4100	std		一座对螃蟹进行实验并制造出巨型变异螃蟹的研究设施。有玩家在这里搜刮到了 $18,000。
 gb_hidden-package-129	easter-egg	青春之泉	-6839,-63	std		凉亭下方的一处饮水泉：喝一口就能瞬间将生命值、耐力值以及第三条状态槽补满至临时上限。
 gb_easter-egg-001	easter-egg	彩蛋：“必须找到他”	-3441,-4367	std		木屋墙上的涂鸦文字，指的可能是臭鼬猿（Skunk Ape）。附近还能找到几把武器。
-gb_unique-weapon-069	unique-weapon	枪痴 SMS-01	-2225,-5392	std		位于房屋入口处的枪箱内。只有屋主在家时枪才会出现：如果不在，请稍后再来尝试。
+gb_unique-weapon-069	unique-weapon	枪械狂热分子SMS-01	-2225,-5392	std		枪械狂热分子SMS-01（Gun Nut SMS-01）是一把独特高级狙击步枪，在兰托礁岛锈锚附近的第二栋 Gun Nut House 里也能找到；这栋和兰托礁岛南部、…
 gb_easter-egg-002	easter-egg	彩蛋：被巨蟒吞噬的女钓客	-4043,-3774	std		一条巨蟒正将一名女钓客吞下了一半；掉在地上的手机里存着她生前拍下的最后一段视频。
 gb_easter-egg-004	easter-egg	彩蛋：臭鼬猿袭击视频	-3570,-4084	std		沼泽木屋里有两名死者，地上的手机里保存着臭鼬猿发动袭击的录像。
 gb_easter-egg-006	easter-egg	彩蛋：露西亚被附身	-6604,508	std		一座隐藏着超自然灵异秘密的废弃工厂。
@@ -768,7 +768,7 @@ gb_unique-weapon-073	unique-weapon	红树林先生 Laird 350	-3298,-5100	std		�
 gb_easter-egg-036	easter-egg	螃蟹实验室谜题	-3962,-4104	std		在鹈鹕谷（Pelican Valley）的废弃沼泽实验室里解开供电与密码谜题。
 gb_easter-egg-045	easter-egg	《绝命毒师》：除虫公司掩护据点	-6558,-43	std		致敬美剧《绝命毒师》第五季第3集“危险津贴（Hazard Pay）”中的 Vamonos Pest 除虫公司制毒掩护点。
 gb_easter-egg-047	easter-egg	臭鼬猿传单	-2029,-5660	std		开启臭鼬猿（Skunk Ape）支线故事的传单。
-gb_unique-weapon-078	unique-weapon	卡普里警局 Moreland 850	-6938,197	std		来自隐藏任务《仅限受邀（By Invitation Only）》（被卡普里警察绑架）的独特霰弹枪：在这里从卡普里警察处触发 1 星或 2 星通缉并投降。从隐藏牢房越狱后…
+gb_unique-weapon-078	unique-weapon	卡普里警察局莫兰德850	-6938,197	std		来自隐藏任务《仅限受邀（By Invitation Only）》（被卡普里警察绑架）的独特霰弹枪：在这里从卡普里警察处触发 1 星或 2 星通缉并投降。从隐藏牢房越狱后…
 gb_waink-curiosity-070	easter-egg	涂鸦卡通拉布拉多	-1868,-5343	std		一只身上被马克笔画满涂鸦的拉布拉多犬，在房子周围溜达。它无法用 WAiNK 扫描。有玩家反馈它属于图鉴中的独特动物条目（“其他”分类）：离开前记得先观察收录。
 gb_waink-curiosity-072	easter-egg	#NoFlushers 传单（厕所）	-6788,-1042	std		男厕所里的一张传单纸会派给你一个任务。
 gb_easter-egg-050	easter-egg	无敌跟踪狂	-2627,-6029	std		从塔顶盯看路上的某个人：对方会立刻追杀你，子弹打不死他，被追上就会丧命。
@@ -853,3 +853,26 @@ gb_rm-weapon-crabshack-vf5-smg	unique-weapon	蟹屋 VF5 冲锋枪（已确认 ·
 gb_rm-weapon-double-cross-vatra	unique-weapon	双面背叛 Vatra（免费水下重型冲锋枪 · 第 1 章）	-6948,-1495	std		第 1 章即可免费获取的水下独特重型冲锋枪（36 发 9mm 全自动 BZI Vatra 变体，杰森与露西娅双人永久解锁）。游泳或乘船前往山猫岛以西的雷奥尼达海湾，在 …
 gb_rm-vehicle-declasse-akane-anime-livery	standout-vehicle	绝致 茜 – 免费动漫痛车涂装（甘比特湾海豚街车库）	-2760,-5257	std		第 1 章起即可获取的免费无追踪器 JDM 双门跑车，带有独家动漫痛车涂装，位于甘比特湾（Gambit Bay）海豚街（Dolphin Dr）一栋带车库的民宅内（备用刷…
 gb_rm-weapon-drug-mule-kz59-riquezas	unique-weapon	运毒骡 KZ-59（沉没快艇）	-7719,-6321	std		位于里克萨斯群岛（Riquezas Keys）北岸近海 / 零英里航空站西北方：找到海面上漂浮的毒品砖块，然后下潜至下方沉没的走私快艇残骸，即可取回独特突击步枪运毒骡 …
+sahtt4qn	magazine	Ashes of Glory	-2354,-5533	std		Ashes of Glory 是位于马里亚纳郡兰托礁岛的书。放在兰托礁岛北部杰森的海滨住宅卧室的五斗柜上，只在第1章出现。
+mafey8a3	magazine	虎鲸（A Whole Different Animal）	-2347,-5528	std		虎鲸（A Whole Different Animal）是位于马里亚纳郡兰托礁岛的书。放在兰托礁岛北部杰森的海滨住宅客厅窗户下方的桌子上，旁边有一盏灯和一个贝壳，只在第…
+bwm37xmp	cocaine-flamingo	可卡因火烈鸟：卡普里	-6996,599	std		在路边商店 Grant Ashley Gallery 的门旁。开专注模式才看得到。
+a4mgq79v	bar	卡普里乡村俱乐部香槟酒吧	-7246,138	std		
+hms9qjs6	bar	贝洛酒店香槟酒吧	-6737,265	std		
+pth863n5	cocaine-flamingo	可卡因火烈鸟：贝尔岬	-8004,-513	std		
+kpy89dz8	cocaine-flamingo	可卡因火烈鸟：贝尔岬	-8644,-332	std		
+dtznp1ye	garage	Scuttlebutt Drive Garage	-2327,-5702	std		Scuttlebutt Drive Garage 是马里亚纳郡兰托礁岛的车库。
+k2e5qvax	luxury-watch	保龙吉鲁方舟皇家量子	-1937,-5433	std		在马里亚纳郡兰托礁岛那名 VR 玩家家中的保险箱里。每次来访时在家的人都不同：只有那名 VR 玩家在家时，保险箱和手表才会出现。如果遇到的是别人，就离开这一带再回来。
+by85va6n	luxury-watch	保龙吉鲁方舟皇家量子	-6632,67	std		在马里亚纳郡卡普里中部那名 VR 玩家家中，两间卧室之间的保险箱里。
+js1vf62v	random-event	伯特的吵闹邻居	-2224,-5479	std		伯特拿着望远镜盯着邻居家，想偷窥他们。屋里正传出震耳欲聋的吉他声。
+vr6n2mvg	yellow-loot-box	黄色战利品箱：兰托礁岛	-2478,-6003	std		和「九幺九舞者：乔治娅（紫）」卡片在同一栋建筑里。内容随机。
+e4tc5jtw	yellow-loot-box	黄色战利品箱：兰托礁岛	-2570,-6298	std		在这栋房子的车库里，箱子要用切割工具打开。从后门进去：大门打不开，踹门会触发警报。内容随机。
+tddxpv0c	yellow-loot-box	黄色战利品箱：兰托礁岛	-2708,-6152	std		在全福银行的屋顶上。内容随机。
+m0s4zb6q	yellow-loot-box	黄色战利品箱：卡普里	-6703,-115	std		在畅·泰餐与寿司的屋顶上。内容随机。
+jnzvvz4g	magazine	时尚杂志：方形山羊胡	-2177,-5281	std		杰森杂志造型 杂志在兰托礁岛北部桃棕榈车道与 Egret Ln 路口那辆破旧拖车屋里的床上。外面经常有人。用AI爽窥扫描即可为杰森解锁这款胡型。
+ba6wshc1	magazine	时尚杂志：红编玉米辫高髻编发	-1871,-5418	std		杰森杂志造型 杂志在兰托礁岛西北部海豚车道旁海岸上那座圆形八角酒店的屋顶，边桌与躺椅之间的地上。走楼梯上屋顶。用AI爽窥扫描即可为杰森解锁这款发型。
+kzzhzp6t	magazine	时尚杂志：夕阳红晕	-2744,-6078	std		露西娅杂志造型 杂志在兰托礁岛西岸日落车道上那栋蓝色水岸住宅二楼主卧的床上。用AI爽窥扫描即可为露西娅解锁这款妆容。
+jr7qfz5m	magazine	时尚杂志：自由之筏	-5929,-6149	std		杂志纹身 杂志在鲳鱼礁岛群中央岛屿北侧海滩的木平台上。用AI爽窥扫描即可解锁这款纹身。
+y34yn47q	magazine	时尚杂志：高丸子头&迈迈发夹	-7362,291	std		露西娅杂志造型 杂志在卡普里西部椰子湾小巷上那栋白绿相间的现代豪宅楼上，一个带窗的小角落里的坐垫上，正对楼梯顶端。用AI爽窥扫描即可为露西娅解锁这款发型。
+gswy213x	magazine	时尚杂志：牛仔马蹄胡	-4931,-2989	std		杰森杂志造型 杂志在沃森湾北部金斯顿路上一栋水岸住宅二楼卧室角落的椅子上。用AI爽窥扫描即可为杰森解锁这款胡型。
+b7w9vac3	magazine	时尚杂志：羊排胡	-5147,-3123	std		杰森杂志造型 杂志在沃森湾西部弗州木兰路上 Plaza Island 汽车旅馆办公室里，过了前台后走廊上那张放着台灯的木桌上。办公室在建筑西北侧的一楼，是唯一能进去的房…
+fyxh6pkt	magazine	时尚杂志：流行巨星	-5235,-7273	std		露西娅杂志造型 杂志在深渊礁岛西部 Cascade Dr 上深渊礁岛州立公园救生员办公室后门旁的椅子下。用AI爽窥扫描即可为露西娅解锁这款妆容。

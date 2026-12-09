@@ -137,7 +137,7 @@ gb_waink-curiosity-044	easter-egg	#NoFlushers 二维码	凯利郡	-5383,258	std	
 gb_hidden-package-128	easter-egg	变异巨蟹（研究实验室）	马里亚纳郡	-3967,-4100	std	一座对螃蟹进行实验并制造出巨型变异螃蟹的研究设施。有玩家在这里搜刮到了 $18,000。
 gb_hidden-package-129	easter-egg	青春之泉	马里亚纳郡	-6839,-63	std	凉亭下方的一处饮水泉：喝一口就能瞬间将生命值、耐力值以及第三条状态槽补满至临时上限。
 gb_easter-egg-001	easter-egg	彩蛋：“必须找到他”	马里亚纳郡	-3441,-4367	std	木屋墙上的涂鸦文字，指的可能是臭鼬猿（Skunk Ape）。附近还能找到几把武器。
-gb_unique-weapon-069	unique-weapon	枪痴 SMS-01	马里亚纳郡	-2225,-5392	std	位于房屋入口处的枪箱内。只有屋主在家时枪才会出现：如果不在，请稍后再来尝试。
+gb_unique-weapon-069	unique-weapon	枪械狂热分子SMS-01	马里亚纳郡	-2225,-5392	std	枪械狂热分子SMS-01（Gun Nut SMS-01）是一把独特高级狙击步枪，在兰托礁岛锈锚附近的第二栋 Gun Nut House 里也能找到；这栋和兰托礁岛南部、靠近鲸惊奇的那栋是同样的房子。步枪放在房子入口处的枪箱里，只有屋主在家…
 gb_waink-curiosity-045	easter-egg	二维码：停下！别冲水	凯利郡	-6132,5274	std	使用 WAiNK 扫描它。
 gb_easter-egg-002	easter-egg	彩蛋：被巨蟒吞噬的女钓客	马里亚纳郡	-4043,-3774	std	一条巨蟒正将一名女钓客吞下了一半；掉在地上的手机里存着她生前拍下的最后一段视频。
 gb_easter-egg-003	easter-egg	彩蛋：戴克斯特的公寓	维斯-戴尔郡	1431,2203	std	致敬美剧《嗜血法医》（Dexter）中的公寓，室内摆满了致敬该剧的物品。
@@ -153,7 +153,7 @@ gb_waink-curiosity-048	easter-egg	#NoFlushers 海报（教堂）	凯利郡	-6320
 gb_easter-egg-011	easter-egg	彩蛋：莫罗瞭望塔	卢莫克斯郡	-3794,7781	std	森林防火瞭望塔谜团的一部分：夜晚时这里的无线电会播放毛骨悚然的音频。
 gb_easter-egg-012	easter-egg	彩蛋：矿井里的动物尸骸	卢莫克斯郡	-3931,7881	std	在矿井深处、一架断梯旁边：堆满了动物尸骸和浸满鲜血的水果。
 gb_easter-egg-013	easter-egg	彩蛋：二维码（真实网站）	维斯-戴尔郡	389,408	std	一个可以直接打开现实中真实网页的二维码。
-gb_weapon-spawn-105	unique-weapon	铜头蛇 W-14	卢莫克斯郡	-910,6906	std	带有安布罗西亚铜头蛇涂装的独特消音战术步枪，位于米尔波特港口一个装满体育用品的黄色集装箱内。使用切割工具打开。；解锁条件：第 3 章（切割工具）
+gb_weapon-spawn-105	unique-weapon	铜头蛇W-14	卢莫克斯郡	-910,6906	std	铜头蛇W-14（Copperheads W-14）是一把独特的消音战术步枪，枪身有安柏西亚铜头蛇的涂装。放在米尔波特港口一个装满体育用品的黄色集装箱里。用第3章取得的切割工具打开集装箱。
 gb_waink-curiosity-059	easter-egg	沙井盖涂鸦：总部	维斯-戴尔郡	1342,508	std	NoFlusher 涂鸦线索的终点：输入密码 8554013（写在密码键盘旁便签的背面），拍下电脑屏幕上的地址并检查屋内的所有物品。
 gb_easter-egg-014	easter-egg	彩蛋：Bugstar 除虫厢型车	马里亚纳郡	-6666,-87	std	一辆来自洛圣都（Los Santos）的 Bugstar 除虫公司厢型车，停在一顶熏蒸帐篷旁边。
 gb_easter-egg-016	easter-egg	戴克斯特的车库	马里亚纳郡	-2771,-6503	std	车库里的一间连环杀手行凶密室，致敬美剧《嗜血法医》（Dexter）：塑料薄膜、刀具、锤子和一把电锯。
@@ -182,7 +182,7 @@ gb_easter-egg-038	easter-egg	神秘紫色药水	维斯-戴尔郡	-621,733	std	�
 gb_unique-weapon-080	unique-weapon	中年危机 VF5	凯利郡	-4399,5560	std	位于一辆后双开门客运面包车后部的武器箱内。该面包车仅在夜间运毒飞机事件期间出现，届时会有飞机降落在跑道上与终章帮飞车党交易：请在夜间前来。
 gb_easter-egg-041	easter-egg	被关起来的熊	凯利郡	-4081,2833	std	撞开这栋建筑侧面的门，就能把一只棕熊从围栏里放出来。
 gb_waink-curiosity-069	easter-egg	#NoFlushers 二维码	卢莫克斯郡	-3152,5948	std	位于公厕建筑左侧入口旁边。
-gb_unique-weapon-082	unique-weapon	坎迪·萨克斯球棒（Candy Suxxx Bat）	维斯-戴尔郡	-1052,-2674	std	位于车库内，汽车后方。
+gb_unique-weapon-082	unique-weapon	蜜糖·吸宝球棒	维斯-戴尔郡	-1052,-2674	std	蜜糖·吸宝球棒（Candy Suxxx Bat）是一根独特球棒，位于孔雀湾孔雀家苑。放在车库里、汽车后面。
 gb_easter-egg-044	easter-egg	超级马力欧方块	卢莫克斯郡	-4082,7391	std	吸一口桌子上的水烟，然后抬头看向废墟最高处上方：会出现一个半透明的马力欧风格问号方块。在它下方跳跃或开枪击碎它，就会掉落马力欧和路易吉的帽子。
 gb_easter-egg-045	easter-egg	《绝命毒师》：除虫公司掩护据点	马里亚纳郡	-6558,-43	std	致敬美剧《绝命毒师》第五季第3集“危险津贴（Hazard Pay）”中的 Vamonos Pest 除虫公司制毒掩护点。
 gb_easter-egg-042	easter-egg	幽灵（浓雾公路）	卢莫克斯郡	-2754,7524	std	在凌晨 3 点左右开车经过这里：浓雾会笼罩这一小段公路。你可以一直待在车里观察。
@@ -192,13 +192,13 @@ gb_easter-egg-046	easter-egg	但丁的地下室（穿墙卡 BUG 进法）	维斯
 gb_easter-egg-047	easter-egg	臭鼬猿传单	马里亚纳郡	-2029,-5660	std	开启臭鼬猿（Skunk Ape）支线故事的传单。
 gb_unique-weapon-076	unique-weapon	诅咒匕首	伦纳德郡	961,6366	std	独特武器，幽灵船彩蛋奖励：位于小哈丁岛（Little Hardin Island）东端外海海床上一艘小型沉船内。夜晚在圣卢西亚灯塔旁阅读航海日志，然后在凌晨 1:30 潜入该处。
 gb_easter-egg-048	easter-egg	#NoFlushers 二维码	卢莫克斯郡	-5755,6629	std	
-gb_unique-weapon-078	unique-weapon	卡普里警局 Moreland 850	马里亚纳郡	-6938,197	std	来自隐藏任务《仅限受邀（By Invitation Only）》（被卡普里警察绑架）的独特霰弹枪：在这里从卡普里警察处触发 1 星或 2 星通缉并投降。从隐藏牢房越狱后，务必在逃脱前从出口右侧警车打开的后备箱里拿走它，否则可能会永久错过。…
+gb_unique-weapon-078	unique-weapon	卡普里警察局莫兰德850	马里亚纳郡	-6938,197	std	来自隐藏任务《仅限受邀（By Invitation Only）》（被卡普里警察绑架）的独特霰弹枪：在这里从卡普里警察处触发 1 星或 2 星通缉并投降。从隐藏牢房越狱后，务必在逃脱前从出口右侧警车打开的后备箱里拿走它，否则可能会永久错过。…
 gb_waink-curiosity-070	easter-egg	涂鸦卡通拉布拉多	马里亚纳郡	-1868,-5343	std	一只身上被马克笔画满涂鸦的拉布拉多犬，在房子周围溜达。它无法用 WAiNK 扫描。有玩家反馈它属于图鉴中的独特动物条目（“其他”分类）：离开前记得先观察收录。
 gb_waink-curiosity-072	easter-egg	#NoFlushers 传单（厕所）	马里亚纳郡	-6788,-1042	std	男厕所里的一张传单纸会派给你一个任务。
 gb_easter-egg-050	easter-egg	无敌跟踪狂	马里亚纳郡	-2627,-6029	std	从塔顶盯看路上的某个人：对方会立刻追杀你，子弹打不死他，被追上就会丧命。
 gb_waink-curiosity-071	easter-egg	#NoFlushers	马里亚纳郡	-3814,-2660	std	扫描后可接到一条简短而古怪的小支线任务。
 gb_easter-egg-049	easter-egg	老歌利亚树刻字	凯利郡	-3355,4249	std	如果你身上带着刀，查看这棵树时会出现互动选项，可以在树干上刻下包裹在爱心里的“J+L”缩写字母，此举会大幅提升杰森与露西亚的关系值。必须持有刀具才能触发，如果没有的话可以去附近的武装国度（Ammu-Nation）购买。
-gb_unique-weapon-083	unique-weapon	低谷 Nipper .38	维斯-戴尔郡	-1311,442	std	露西娅在序章中使用的手枪。位于小古巴发薪日贷款店（Payday Loans）对面的屋顶通风井内。仅露西娅可拾取。
+gb_unique-weapon-083	unique-weapon	低点尼珀.38	维斯-戴尔郡	-1311,442	std	低点尼珀.38（Low Point Nipper .38）是露西娅在序幕中用的独特枪械。在小古巴发薪日贷款店对面的屋顶上，一个通风管道里。只有露西娅能捡起来。
 gb_easter-egg-054	easter-egg	信号塔拉杆与按钮	马里亚纳郡	-2648,-6027	std	拉下拉杆并按下按钮：塔顶的电视屏幕上会播放一段动画。
 gb_easter-egg-056	easter-egg	觉醒 NPC 之屋	伦纳德郡	-1498,2981	std	车库里贴满了某个 NPC 手写的笔记和阴谋论推演，他坚信自己活在模拟世界里，屋里到处都是数字“6”。
 gb_easter-egg-057	easter-egg	汤米·维赛迪？（葡萄园）	凯利郡	-3354,5345	std	一位老者正与一名女子共饮红酒，操着一口意大利口音聊起自己过去的黑帮生涯，还提到自己今年已经 75 岁了。
@@ -236,7 +236,7 @@ gb_easter-egg-092	easter-egg	隐藏派对洞穴	卢莫克斯郡	-3555,6567	std	�
 gb_easter-egg-093	easter-egg	高草丛中的声音	伦纳德郡	-1470,3904	std	在晚上 23:00 至凌晨 04:00 之间，你能听到高草丛里传来小孩的说话声。
 gb_easter-egg-094	easter-egg	毛绒控（Furry）藏身处	维斯-戴尔郡	733,578	std	在与毛绒控的随机遭遇中，他会让你开车送到这个“安全”地点……藏身处就在车库里。
 gb_unique-weapon-084	unique-weapon	EJ 的 K17	凯利郡	-4814,4899	std	位于明示峡谷（Manifest Canyon）铁轨旁越野车手 EJ 的尸体旁。仅在完成比利的《拧油门、砸烂、抢走（Twist Wrist, Smash, Grab）》任务后出现。
-gb_unique-weapon-085	unique-weapon	杀戮情报 SM-69	卢莫克斯郡	-2787,7382	std	扮演杰森完成布雷特的第一个支线任务即可获得。
+gb_unique-weapon-085	unique-weapon	杀戮情报SM-69	卢莫克斯郡	-2787,7382	std	杀戮情报SM-69（Killtelligence SM-69）是一把独特狙击步枪。用杰森完成布雷特的第一个支线任务就能拿到。
 gb_easter-egg-095	easter-egg	《忍者神龟》致敬彩蛋	卢莫克斯郡	-1315,6932	std	
 gb_easter-egg-096	easter-egg	骑水上摩托的酷狗（狗狗岛）	卢莫克斯郡	-6623,6796	std	夜晚在雷奥尼达湾（Gulf of Leonida）离岸海域游泳时，杰森会遇到一只驾驶着霓虹灯水上摩托的狗。它会把你带到西风群岛（Zephyr Islands）北侧的一片隐蔽海滩，那里还有几只狗聚在一座亮着灯的小棚屋旁。杰森可以和这些狗互动…
 gb_easter-egg-097	easter-egg	#NoFlushers 二维码（Zenith 健身房）	维斯-戴尔郡	-819,-558	std	Zenith 健身房更衣室洗手间里有一个可以用 WAiNK 扫描的二维码。扫描并按指示发短信后，你会收到一条询问你是否选择加入或退出的回复短信。
@@ -262,11 +262,11 @@ gb_easter-egg-116	easter-egg	橱柜里的鳄鱼	凯利郡	-3415,5106	std	位于�
 gb_easter-egg-117	easter-egg	神秘酒店下水道	卢莫克斯郡	-4156,7402	std	就在酒店正下方的排水管道里：隧道墙壁上刻着神秘符号，包括好几个“X”标记。
 gb_easter-egg-118	easter-egg	画着鳄鱼大嘴的飞机	马里亚纳郡	-6014,-2441	std	一架涂装有鳄鱼张嘴图案的白色飞机。
 gb_easter-egg-119	easter-egg	阴谋论厢型车	卢莫克斯郡	-3887,8132	std	一辆车身画满反快餐文化与撒旦教阴谋论涂鸦的绿色大厢型车，上面还带有一个二维码。
-gb_unique-weapon-088	unique-weapon	毛绒 DW-9	维斯-戴尔郡	750,559	std	独特冲锋枪，隐藏任务《无爪条款（No Paws Clause）》的奖励：任务在此处结束并获得这把枪（请选枪而非现金）。救下被警察追捕的狐狸蔡斯即可触发该任务。
+gb_unique-weapon-088	unique-weapon	兽迷DW-9	维斯-戴尔郡	750,559	std	兽迷DW-9（Furry DW-9）是一把独特冲锋枪，是秘密任务禁爪条款的奖励。从警察手中救下狐狸 Chase 后任务开始，并在这里结束，这时可以选这把枪而不选现金。
 gb_easter-egg-120	easter-egg	“拒绝冲水运动”据点建筑	维斯-戴尔郡	-2974,-3056	std	墙面上有些涂鸦，屋里摆着几个马桶。
 gb_easter-egg-121	easter-egg	屋顶上的披萨（《绝命毒师》彩蛋）	凯利郡	-3404,4180	std	屋顶上扔着一整张披萨，致敬《绝命毒师》经典桥段。
 gb_easter-egg-122	easter-egg	投币望远镜	马里亚纳郡	-2659,-4735	std	投入 $1 即可远眺海湾风景，还能看到一群火烈鸟栖息地。
-gb_unique-weapon-086	unique-weapon	劳尔的 1922	维斯-戴尔郡	-336,1673	std	独特手枪，位于斯托克亚德劳尔抢劫策划车库楼上他办公室的桌子上。主线剧情结束后仍然在那里。；解锁条件：第 5 章
+gb_unique-weapon-086	unique-weapon	拉乌尔的1922	维斯-戴尔郡	-336,1673	std	拉乌尔的1922（Raul's 1922）是一把独特手枪，放在拉乌尔办公室的桌子上，办公室在他位于大围栏的抢劫策划车库楼上。从第5章起就在这里，主线结束后也还在。
 gb_easter-egg-123	easter-egg	连环杀手受害者 1（残沙镇）	伦纳德郡	145,3385	std	残沙镇（Waning Sands）连环杀手的第一名受害者：“粉刷匠（White Wash）”（因外墙刷错了颜色而遭毒手）。
 gb_easter-egg-124	easter-egg	连环杀手受害者 2（残沙镇）	伦纳德郡	100,3566	std	残沙镇连环杀手的第二名受害者，位于车库内：“花园垃圾（Garden Waste）”（因没把花园打理整洁而遇害）。
 gb_easter-egg-125	easter-egg	连环杀手受害者 3（残沙镇）	伦纳德郡	11,3413	std	残沙镇连环杀手的第三名受害者，在屋后泳池边：“肮脏淫乱者（Filthy Fornicator）”。
@@ -291,7 +291,7 @@ gb_easter-egg-142	easter-egg	Streetbeefs 街斗赛彩蛋	马里亚纳郡	-2348,-
 gb_easter-egg-143	easter-egg	戴婴儿帽的猫	维斯-戴尔郡	-1130,237	std	位于小古巴（Little Cuba）这栋公寓楼的其中一间公寓内（与泰隆 Tyrone 在“制酸劫案”中指出的公寓楼同一栋，但门牌号不同）。
 gb_unique-weapon-090	unique-weapon	枪痴 SMS-01	凯利郡	-3256,4083	std	独特狙击步枪，位于厨房台面上的枪箱里。只有屋主在家时枪才会出现：如果不在，请稍后再来尝试。
 gb_easter-egg-144	easter-egg	警猫	凯利郡	-5837,5267	std	可以扫描收录进游戏图鉴（Compendium）。
-gb_unique-weapon-091	unique-weapon	蒙蒂的 1922	维斯-戴尔郡	421,1437	std	来自主线任务《缺失的一环（The Missing Link）》的独特手枪。如果任务中漏掉了，之后还可以回来拿：它就在后院泳池台阶旁边。
+gb_unique-weapon-091	unique-weapon	蒙提的1922	维斯-戴尔郡	421,1437	std	蒙提的1922（Monty's 1922）是一把独特手枪，来自主线任务缺失的一环。任务中漏拿的话，之后可以再回来：它在后院泳池的台阶旁。
 gb_easter-egg-145	easter-egg	自由之筏	马里亚纳郡	-10728,-6009	std	一艘在海上漂流遗弃的简易木筏“自由之筏（The Freedom Raft）”。发现它即可解锁“自由之筏”纹身。
 gb_easter-egg-146	easter-egg	鸟类邪教线索（“鸟门骗局”标牌）	马里亚纳郡	-2957,-4130	std	房间墙上挂着一块写有“鸟门骗局（Birdgate Hoax）”的牌子。
 gb_easter-egg-147	easter-egg	情趣机器人（集装箱）	维斯-戴尔郡	-4140,442	std	驾驶推土机把挡路的集装箱推开即可看到。
@@ -312,7 +312,7 @@ gb_easter-egg-161	easter-egg	海怪袭击飞机水下雕塑	维斯-戴尔郡	161
 gb_easter-egg-162	easter-egg	臭鼬猿传单	马里亚纳郡	-2245,-5263	std	臭鼬猿传单的可能刷新点之一：酒吧公告板上，靠近“The Poop Deck”（女厕）门旁。
 gb_unique-weapon-092	unique-weapon	DWNPLY 的 K17	维斯-戴尔郡	1976,1166	std	独特手枪：与 DWNPLY 打斗后，选择你想留在 VYB 俱乐部，穿过 DJ 台进入楼梯左侧的储藏室，再穿过下一扇门。枪就在地板上。；易错过提示：任务《主角登场（Headliners）》（第 4 章）
 gb_unique-weapon-093	unique-weapon	弗朗西斯科的 LMG 6	伦纳德郡	-1232,1667	std	独特机枪：在卡车撞毁并解决弗朗西斯科后，从撞毁的卡车旁地面上拾取。务必在完成杰森的这部分任务前拿走。；易错过提示：任务《VCIA 突袭（VCIA Takedown）》（第 4 章）
-gb_unique-weapon-094	unique-weapon	泰隆的 W-10	维斯-戴尔郡	-818,1431	std	独特武器，清理“猫咪砂（Kitty Litter）”行动后泰隆赠送的礼物。完成《以此旋转（Spin On This）》后，杰森可前往拉佩尔泰隆的公寓领取（支线任务《领取泰隆的礼物》）。
+gb_unique-weapon-094	unique-weapon	泰龙的W-10	维斯-戴尔郡	-818,1431	std	独特武器，清理“猫咪砂（Kitty Litter）”行动后泰隆赠送的礼物。完成《以此旋转（Spin On This）》后，杰森可前往拉佩尔泰隆的公寓领取（支线任务《领取泰隆的礼物》）。
 gb_vice-city-portal-001	vice-city-portal	Badger R&D 信号塔	马里亚纳郡	-2650,-6030	std	从这里开始。伦托岛（Key Lento）的高耸无线电塔：爬到靠近塔顶的房间（墙上有 LPL 和 JoySystem 海报），打开配电箱开关，然后按电视机旁的按钮，直到屏幕播放霓虹色马里布俱乐部（Malibu）标志画面。之后前往 1 号变电…
 gb_vice-city-portal-002	vice-city-portal	LPL 变电站 01（L）	维斯-戴尔郡	-940,-652	std	位于罪恶都市市中心高架桥立交枢纽下方。按下标有“D”的按钮。
 gb_vice-city-portal-003	vice-city-portal	LPL 变电站 02（iF）	维斯-戴尔郡	-2710,973	std	位于巴尔塞罗（Balsero），靠近南凯利郡（South Kelly County）边界的 Ron 加油站旁。按下标有“D”的按钮。

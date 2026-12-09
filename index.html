@@ -259,6 +259,7 @@
             <option value="m">仅常规车型（276）</option>
           </select>
           <select class="vf-select" id="vf-class"></select>
+          <select class="vf-select vf-sub-select" id="vf-sub-class" aria-label="二级车型筛选" style="display:none;"></select>
           <select class="vf-select" id="vf-drive">
             <option value="all">全部驱动方式</option>
             <option value="AWD">AWD 全时四驱</option>
@@ -301,6 +302,17 @@
         <button class="ins-close" data-close="compare-modal">&times;</button>
       </div>
       <div style="flex:1;overflow:auto;padding:14px 18px;" id="compare-body"></div>
+    </div>
+  </div>
+
+  <!-- MODAL 1C: Single Vehicle Detail + Acquisition Guide + Related Variants -->
+  <div class="modal-mask" id="veh-detail-modal">
+    <div class="modal-box modal-md">
+      <div class="modal-head">
+        <div class="modal-title" id="vd-title">🚘 车辆详情</div>
+        <button class="ins-close" data-close="veh-detail-modal">&times;</button>
+      </div>
+      <div class="vd-body" id="vd-body"></div>
     </div>
   </div>
 

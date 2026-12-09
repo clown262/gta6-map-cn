@@ -297,3 +297,12 @@ gb_rm-safe-big-day-motel-room-115	safe	大日子汽车旅馆 115 室保险箱（
 gb_rm-weapon-klose-stoner-k17-mcd	unique-weapon	克洛斯瘾君子 K17 MCD（免费全自动手枪 · 大日子汽车旅馆 115）	-2438,4866	std	4242	免费全自动手枪，放在大日子汽车旅馆 115 室的床头柜上（南伦纳德郡，安布罗西亚以北 US-35 公路旁，第 2 章起）。可顺便开启 115 室浴室保险箱（密码 424…
 gb_rm-weapon-cursed-knife-st-lucia	unique-weapon	诅咒匕首（圣卢西亚灯塔沉船 · 凌晨 01:30）	760,6297	std		独特近战武器，位于残沙镇/伦纳德郡小哈丁岛东端、圣卢西亚灯塔附近的沉船上。夜间行动步骤：查看灯塔望远镜 -> 阅读西北小屋壁炉旁的蓝皮书 -> 凌晨 01:30 拾取诅…
 gb_rm-weapon-low-point-nipper-38-lucia	unique-weapon	低谷 Nipper .38（露西娅序章手枪 · 屋顶通风口）	-1604,1988	std		第 3 章起可免费找回露西娅在序章丢弃的左轮手枪：爬上小古巴运河边发薪日贷款店建筑的屋顶，从空调机组旁的圆形金属排风扇上拾取即可。将永久保存在两位主角的武器柜中。
+gkaz2xcf	cocaine-flamingo	可卡因火烈鸟：Blackrock Beach	-66,5745	std		在岸边一艘烧毁船只的残骸里；残骸外面还有一只。开专注模式，才能从其他火烈鸟中分辨出真正的那几只。
+jecq2pxy	magazine	虎鲸（A Whole Different Animal）	120,5014	std		虎鲸（A Whole Different Animal）是位于晚宁沙地好麦坞海滩的书。
+re1r6s55	cocaine-flamingo	可卡因火烈鸟：小哈丁岛	633,6114	std		
+ac0ek4nz	cocaine-flamingo	可卡因火烈鸟：Blackrock Beach	-50,5768	std		
+tgdmpfxb	random-event	吉米·菲戈的水上飞机交易	-1506,4491	std		走私贩吉米·菲戈会驾驶水上飞机降落在这里，把货交给终章帮摩托车手。干掉这些摩托车手，就能拿到价值约 $9,600 的货物和一把金色霰弹枪。
+rr5ha42q	random-event	花钱请你离开社区	143,3516	std		在这个富人社区里走动，会有住户把你当成流浪汉，给你 $100 让你离开，免得拉低房价。保持礼貌并坚持下去，他可能会加钱。其他社区也可能触发。
+ztbdw9k3	standout-vehicle	龙涎香托兰	370,3148	std		龙涎香托兰是伦纳德郡晚宁沙地的特色载具。它是停在晚宁沙地一间船屋正中央的船。船屋侧面有一扇小门开着；里面的工人会报警。属于浮夸炫耀组。
+xht9csvx	standout-vehicle	粉色甘草宇航	33,3182	std		粉色甘草宇航是伦纳德郡贝尔镇的特色载具。停在贝尔镇一栋房子的车库里。属于少女风组。
+x6hk58yj	magazine	时尚杂志：钻石点缀粉猫眼	-1572,2947	std		露西娅杂志造型 杂志在贝尔镇西部 Prosperity St 与格雷丝大街路口那栋摆满假人的黄色房子里，一进门的餐桌上、苹果旁边。用AI爽窥扫描即可为露西娅解锁这款妆容。

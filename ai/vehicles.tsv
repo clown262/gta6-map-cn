@@ -45,7 +45,7 @@ crushed-velvet-double-t	压花天鹅绒双T	Dinka Crushed Velvet Double-T	超级
 bloodless-jugular	无血扼喉	Ocelot Bloodless Jugular	轿车	特色	standard	standard	1	28550	modern	AWD	728	146	7.4/8.2/6.1/2.6/3	Jaguar XE SV Project 8	b1yways9
 lectro	普林西比雷克卓	Principe Lectro	运动摩托车	常规	standard	none	1	5400	none	RWD	726	117	6.4/7.4/7.5/2.3/4	Ducati Streetfighter S, MV Agus…	
 hornet-growler	大黄蜂嚎叫者	Pfister Hornet Growler	跑车	特色	standard	unknown	1		advanced	RWD	719	279	6.6/7.6/7/3.8/3	Porsche 718 Cayman	xkq1prcn
-1010-cheetah	1010猎豹	Grotti 1010 Cheetah	超级跑车	特色	standard	unknown	1		advanced	RWD	708	283	7.7/7.1/6.6/3.9/3	Ferrari Testarossa, 512 BB	
+1010-cheetah	1010猎豹	Grotti 1010 Cheetah	超级跑车	特色	standard	unknown	1		advanced	RWD	708	283	7.7/7.1/6.6/3.9/3	Ferrari Testarossa, 512 BB	m3byvtsn
 coquette-d10	非凡艳妇D10	Invetero Coquette D10	跑车	常规	standard	advanced	1	28150	modern	RWD	707	238	7/7.5/6.5/3.6/3	Chevrolet Corvette C8	k14cmdg8
 burning-cypher	燃烧塞弗	Übermacht Burning Cypher	轿跑车	特色	standard	unknown	1		modern	RWD	707	124	8/8.3/5.2/2.4/3	BMW M2 (F87) with some design c…	
 gauntlet-hellfire	冒险家铁腕地狱火	Bravado Gauntlet Hellfire	肌肉车	常规	standard	standard	1	28400	modern	RWD	705	240	7.8/7.8/5.7/3.6/3	2018 Dodge Challenger Demon, 5t…	r4t46e0v
@@ -160,7 +160,7 @@ manchez	麦霸子曼切兹	Maibatsu Manchez	越野摩托	常规	standard	none	1	
 myways-manchez	自我之路曼切兹	Maibatsu MyWays Manchez	越野摩托	特色	standard	none	1	2700	none	RWD	521	712	3.9/5.8/5.2/7.7/4	500cc KTM	xj8vmq51
 flipside-enduro	翻面恩斗罗	Dinka Flipside Enduro	越野摩托	特色	standard	unknown	1		none	RWD	519	706	3.9/5.7/5.2/7.6/4	Honda XL350, XR500 & CB Series	gb_standout-vehicle-303
 tailgater-s	奥北密探S	Obey Tailgater S	轿车	常规	standard	none	1	7650	none	RWD	516	344	4.8/5.9/4.4/4.5/3	Audi RS3 Sedan	tailgater-s
-ahol-blista	Ahol旅行家	Dinka Ahol Blista	轿跑车	特色	standard	unknown	1		none	FWD	516	310	5.6/6/3.9/4.2/3	Honda CRX 1st Gen	
+ahol-blista	Ahol旅行家	Dinka Ahol Blista	轿跑车	特色	standard	unknown	1		none	FWD	516	310	5.6/6/3.9/4.2/3	Honda CRX 1st Gen	bse3abpd
 hermes-50	亚班尼赫耳墨斯 '50	Albany Hermes '50	肌肉车	常规	standard	standard	1	21650	none	RWD	515	346	5.5/6.1/3.8/4.5/3	Mercury Eight (1949)	
 cuban-hermes	古巴赫耳墨斯	Albany Cuban Hermes	肌肉车	特色	standard	standard	1	21650	modern	RWD	515	347	5.5/6.1/3.8/4.5/3	Mercury Eight (1949)	gb_standout-vehicle-298
 black-moth-kamacho	黑蛾卡马乔	Canis Black Moth Kamacho	SUV	特色	standard	none	1	6700	modern	AWD	514	814	5.4/6.9/3/8.3/3.7	Jeep Crew Chief 715 concept	bpkb5941
@@ -498,7 +498,7 @@ guardian-tx2	威皮守护者TX2	Vapid Guardian TX2	卡车	常规	standard	standa
 cruiser	沃尔特巡航者	Walter Cruiser	自行车	常规	standard	none	0		none	RWD	0	0	0/0/0/0/0	Beach Cruiser bike style, which…	cruiser
 crusher	沃尔特破路	Walter Crusher	自行车	常规	standard	none	0		none		0	0	0/0/0/0/0		crusher
 lombike	沃尔特隆班单车	Walter Lombike	自行车	常规	standard	none	0		none		0	0	0/0/0/0/0	CitiBike Miami E-Bikes	
-ambergris-torlan	龙涎香托兰	Calder Ambergris Torlan	动力艇	特色	standard	unknown	0		none		0	0	0/0/0/0/0	Azimut Atlantis 45	
+ambergris-torlan	龙涎香托兰	Calder Ambergris Torlan	动力艇	特色	standard	unknown	0		none		0	0	0/0/0/0/0	Azimut Atlantis 45	ztbdw9k3
 atlantic-volatus	大西洋弗拉图斯	Buckingham Atlantic Volatus	直升机	特色	standard	unknown	0		none		0	0	0/0/0/0/0	Airbus Helicopters H160	q1j9e9x5
 avalanche-supervolito	雪崩超级沃利托	Buckingham Avalanche Supervolito	直升机	特色	standard	unknown	0		none		0	0	0/0/0/0/0	Eurocopter EC145	
 big-game-airboat	大猎物风扇艇	Airgator Big Game Airboat	河船	特色	standard	unknown	0		none		0	0	0/0/0/0/0	Diamondback Hunting & Fishing A…	qvkpsk0y

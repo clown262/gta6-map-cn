@@ -19,7 +19,7 @@
   - `https://gta6map.top/ai/meta.tsv` (5 KB)
   - `https://gta6map.top/ai/vehicles.tsv` (85 KB)
   - `https://gta6map.top/ai/safes_coded.tsv` (40 KB)
-  - `https://gta6map.top/ai/robbery_core.tsv` (24 KB)
+  - `https://gta6map.top/ai/robbery_core.tsv` (25 KB)
   - `https://gta6map.top/ai/easter_weapons.tsv` (91 KB)
   - `https://gta6map.top/ai/counties/<vice-dale|kelly|leonard|mariana|lummox>.tsv`
 

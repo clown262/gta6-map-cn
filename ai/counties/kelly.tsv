@@ -602,7 +602,7 @@ gb_hidden-package-091	easter-egg	爆炸的搁浅鲸鱼	-7198,1433	std		靠近这
 gb_hidden-package-105	easter-egg	彩蛋：色情片摄影棚地下室	-3768,4214	std		房屋侧面的地下室里，下去查看一番。旁边另一个小棚子里还存放着拍摄成人影片的道具与设备。
 gb_hidden-package-107	easter-egg	可舔的青蛙	-3724,1353	std		门廊上放着毒品，塑料箱里还有一只可以舔的青蛙。这栋建筑位置相当隐蔽。
 gb_standout-vehicle-290	standout-vehicle	古罗帝 地位义塔力 RSX (Grotti Status RSX)	-5533,2239	std		所属系列：房车赛 (Stock Car)；带有赛道涂装的赛道版古罗帝 义塔力 RSX。位于盖尔霍恩国际赛道 (Gellhorn International Racewa…
-gb_standout-vehicle-167	standout-vehicle	威皮 剧毒马歇尔 (Vapid Venomous Marshall)	-3919,5059	std		所属系列：泥地越野 (Mudder)；带有鲜艳定制涂装的独一无二威皮 马歇尔大脚车，发现于卡拉加山国家公园 (Mount Kalaga National Park) 的…
+gb_standout-vehicle-167	standout-vehicle	剧毒马绍尔	-3919,5059	std		所属系列：泥地越野 (Mudder)；带有鲜艳定制涂装的独一无二威皮 马歇尔大脚车，发现于卡拉加山国家公园 (Mount Kalaga National Park) 的…
 gb_standout-vehicle-170	standout-vehicle	绝致 斗士斗牛士 (Declasse Battler Picador)	-2873,4828	std		所属系列：房车赛 (Stock Car)；1972款绝致 斗牛士，经过加固并改装用于竞速。发现于南凯利县 (South Kelly County) 的一座谷仓内。
 gb_standout-vehicle-171	standout-vehicle	鱼鹰 情欲安旅 (Osprey Erotic Journey)	-2862,4821	std		所属系列：雷奥尼达奇人 (Leonida Man)；1978款破旧的鱼鹰 安旅房车，车内留有不可描述的激情冒险痕迹。停在沃森湾 (Watson Bay) 的一处房车营地…
 gb_standout-vehicle-184	standout-vehicle	田凫 凯尔的野鸭 (Lapwing Kyle's Mallard)	-4037,4065	std		所属系列：复古经典；凯尔·麦基特里克用于给农作物喷洒农药的田凫野鸭（Lapwing Mallard），位于他在蛙水镇的农场。
@@ -657,3 +657,25 @@ gb_vice-city-portal-011	vice-city-portal	LPL 变电站 10（Me）	-6485,2725	std
 gb_rm-safe-frogswater-stallion-garage-120113	safe	蛙水 / 拉维耶哈车库密码门（密码：120113）	-3578,3983	std	120113	已确认固定 6 位门禁密码：120113。位于安布罗西亚西侧环路上的上锁棚屋车库，内部停放着独特载具“经典解放者种马”（Classique Emancipator St…
 gb_rm-safe-red-apple-orchard-garage-360782	safe	红苹果果园车库密码门（密码：360782）	-5859,5250	std	360782	已确认固定门禁密码：360782，位于显圣峡谷（Manifest Canyon，北凯利县）以西的红苹果果园车库，密码出自红色谷仓阁楼里的《ManlyGaze》第 36 …
 gb_rm-veh-grotti-status-rsx	standout-vehicle	古罗帝 Status RSX（极速 8.7 · 免费房车赛款）	-6656,2040	std		极速 8.7 | 房车赛 —— 刷新在凯利县盖尔霍恩国际赛道后方的平板运车拖车上。需要使用第 3 章获得的钥匙克隆器；永久登记费用约为 $40,650。视频参考：htt…
+z1b4qya2	magazine	Ashes of Glory	-5300,1089	std		Ashes of Glory 是位于南凯莉郡的书。在站内后方的办公室里。
+ms3a1hf3	magazine	The Johnsons (Issue 1)	-5287,3587	std		The Johnsons (Issue 1) 是位于凯莉郡盖尔霍恩的漫画。放在新秀汽车旅馆附近阿尔法汽油加油站里的杂志架上。
+ysy08r04	meditation	Learn to Meditate Together	-5920,3390	std		这个位于盖尔霍恩港以东的地点从第2章开放，但只有错过了杰森家的第一次冥想才会出现。这种情况下，露西娅会发短信叫杰森来这里冥想。
+za109hdm	magazine	Ashes of Glory	-6246,3474	std		Ashes of Glory 是位于凯莉郡盖尔霍恩港的书。
+pfywg5qh	magazine	Help Me Help You Help Me: The Pyramid of Suc…	-6798,3737	std		Help Me Help You Help Me: The Pyramid of Success 是位于凯莉郡盖尔霍恩港的书。放在厨房的餐桌上。
+zj2zb8tt	cocaine-flamingo	可卡因火烈鸟：安柏西亚	-3411,4149	std		
+vb4y7dj7	random-event	鳄鱼巨宝	-5287,3581	std		你在店里时，一条短吻鳄从门口晃了进来。店员说它叫巨宝，请你喂它一根热狗。
+c7cm6kav	random-event	终章帮高速公路飞机交易	-4525,5612	std		沿着高速公路往东开，可能会看到一架飞机正要降落。跟着它到交易现场，交易会出岔子，演变成枪战。厢型车里有中年危机VF5。
+zqmymp8r	random-event	望远镜前的大脚怪惊魂	-4394,2491	std		第一次花 $1 使用这台观景望远镜时，看到一半会有个扮成大脚怪的男子吓你一跳。另一台望远镜也可能触发。
+ee95esvc	random-event	塔上的广播警告	-5260,5580	std		扩音器里传来一个女人的声音，叫你离开这座塔。待在原地不走，会接到一个知道你身份的人打来的电话，接着是一番威胁。几天后再回来，门会打开，开启一连串线索，最后找到越野车“南…
+t6rz4bk3	standout-vehicle	蓝色德雷克半影使者	-3010,4615	std		蓝色德雷克半影使者是凯莉郡安柏西亚的特色载具。停在安柏西亚赛道公园，就在老美公路霸者旁边。属于竞速改装原厂车组。
+q6qr4a5a	yellow-loot-box	黄色战利品箱：西风群岛	-8280,5560	std		在一块陨石碎片旁边。内容随机。
+w74rk2fn	magazine	时尚杂志：启蒙之桥	-5090,3890	std		杂志纹身 杂志在水蛙地与盖尔霍恩之间跨河大桥下、有篝火的营地里，黄色帐篷前的地上。用AI爽窥扫描即可解锁这款纹身。
+pzpetqse	magazine	时尚杂志：90年代海滩波浪	-5310,3469	std		露西娅杂志造型 杂志在盖尔霍恩东北部美国183号公路上新秀汽车旅馆前方泳池边，一把折叠椅下的地上。用AI爽窥扫描即可为露西娅解锁这款发型。
+aeg7zg3y	magazine	时尚杂志：烟熏蓝	-6134,4379	std		露西娅杂志造型 杂志在盖尔霍恩港东北部404号州际公路上易居旅馆前方泳池边的躺椅下。用AI爽窥扫描即可为露西娅解锁这款妆容。
+gqvw9z5a	magazine	时尚杂志：铂金削边狼尾	-6973,3743	std		杰森杂志造型 杂志在盖尔霍恩港西部伊格内修斯路与盖尔霍恩大街路口那栋棕褐色方形房子，上层阳台尽头的躺椅下。用AI爽窥扫描即可为杰森解锁这款发型。
+tjcm9y4c	magazine	时尚杂志：来自火星的男人和来自金星的女人	-3203,4092	std		杂志纹身 杂志在安柏西亚西部 Cedar St 上那栋太空船造型房子的前院草坪上，躺椅旁边。用AI爽窥扫描即可解锁这些纹身。
+dfr5twke	magazine	时尚杂志：地狱轮回骷髅	-6338,4368	std		杂志纹身 杂志在盖尔霍恩港北部盖尔霍恩大街上 Welcome to the Hellhole 房子的侧门旁，红色台面的角落上，就在车库后面。用AI爽窥扫描即可解锁这款纹…
+mhqfaqm6	magazine	时尚杂志：高塔塔罗和女祭司塔罗	-4428,5361	std		杂志纹身 杂志在北凯莉郡西部月石公路附近的废弃天文台最底层，床垫上，就在收集卡位置的下方。用AI爽窥扫描即可解锁这些纹身。
+vafxakpr	magazine	时尚杂志：不滑翔毋宁死气垫船	-9090,1821	std		杂志纹身 杂志在沙洲最南端的小岛上，坠毁气垫船旁的营地里，两把躺椅之间的地上。用AI爽窥扫描即可解锁这款纹身。
+z484wv7v	magazine	时尚杂志：开杆恐龙	-4497,3842	std		杂志纹身 杂志在水蛙地南部32号州道上废弃的恐龙高尔夫迷你高尔夫球场入口，后方露台中间那张石桌上。用AI爽窥扫描即可解锁这款纹身。
+q6dmwvj3	magazine	时尚杂志：街是吾家	-6001,3321	std		杂志纹身 杂志在盖尔霍恩胡桃南瓜路旁树林里的流浪汉营地，一辆老旧房车门前的地上。用AI爽窥扫描即可解锁这款纹身。

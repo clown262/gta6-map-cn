@@ -7,9 +7,9 @@ county	mariana	马里亚纳郡	-5467,-4349
 category	easter-egg	彩蛋与奇闻	secrets-weapons	185
 category	vice-city-portal	2001罪城传送门	secrets-weapons	14
 category	safehouse	藏身处	places	5
-category	garage	车库	places	18
+category	garage	车库	places	21
 category	smash-n-grab	打砸抢	robberies	35
-category	atm	ATM 机	robberies	334
+category	atm	ATM 机	robberies	348
 category	payday-loan	发薪日贷款	robberies	7
 category	bank	银行差事	robberies	18
 category	big-bank	大银行	robberies	8
@@ -40,17 +40,17 @@ category	waink-curiosity	WAiNK奇闻	collectibles	36
 category	peewee-billboard	皮威广告牌	collectibles	4
 category	noflusher-tag	拒冲标记	collectibles	15
 category	book-swap	换书点	collectibles	7
-category	magazine	杂志	collectibles	49
+category	magazine	杂志	collectibles	120
 category	playlist	独特歌单	collectibles	7
 category	mural	1010壁画	collectibles	5
 category	meteorite	陨石	collectibles	298
-category	cocaine-flamingo	火烈鸟	collectibles	101
-category	ahol-street-art	Ahol涂鸦	collectibles	93
+category	cocaine-flamingo	火烈鸟	collectibles	123
+category	ahol-street-art	Ahol涂鸦	collectibles	112
 category	kenton-treasure	肯顿宝藏	collectibles	41
 category	underwater-discovery	水下发现	collectibles	33
-category	luxury-watch	豪华腕表	collectibles	34
-category	yellow-loot-box	战利品箱	collectibles	77
-category	random-event	随机事件	activities	105
+category	luxury-watch	豪华腕表	collectibles	37
+category	yellow-loot-box	战利品箱	collectibles	82
+category	random-event	随机事件	activities	121
 category	fishing	钓鱼点	activities	35
 category	golf	高尔夫	activities	6
 category	basketball	篮球框	activities	100
@@ -63,10 +63,10 @@ category	under-the-bridge	低空穿桥	activities	202
 category	knife-flight	侧向飞行	activities	40
 category	base-jump	定点跳伞	activities	25
 category	drone-race	无人机赛	activities	42
-category	gym	健身房	activities	9
+category	gym	健身房	activities	10
 category	nightclub	夜店	activities	6
-category	meditation	冥想点	activities	10
-category	standout-vehicle	特色载具	vehicles	292
+category	meditation	冥想点	activities	11
+category	standout-vehicle	特色载具	vehicles	297
 category	vehicle-request-randy	兰迪心愿单	vehicles	9
 category	vehicle-request-moses	摩西偷车	vehicles	7
 category	wyman-car	怀曼找车	vehicles	15
@@ -74,7 +74,7 @@ category	vehicle-mod-shop	改装店	vehicles	14
 category	pay-n-spray	喷漆室	vehicles	19
 category	gas-station	加油站	vehicles	57
 category	car-wash	洗车行	vehicles	6
-category	ev-charger	充电站	vehicles	100
+category	ev-charger	充电站	vehicles	126
 category	bus-stop	公交站	vehicles	287
 category	train-station	火车站	vehicles	31
 category	ferry-terminal	渡轮码头	vehicles	2
@@ -94,13 +94,13 @@ category	thrift	旧货衣店	lifestyle	5
 category	footwear	鞋店	lifestyle	17
 category	haircut	美容美发	lifestyle	18
 category	tattoo	纹身店	lifestyle	11
-category	electronics	电子产品	lifestyle	17
+category	electronics	电子产品	lifestyle	18
 category	convenience-store	便利店	lifestyle	72
-category	food-and-drink	快餐店	lifestyle	33
-category	cafe-takeout	咖啡外卖	lifestyle	105
+category	food-and-drink	快餐店	lifestyle	35
+category	cafe-takeout	咖啡外卖	lifestyle	107
 category	liquor-store	酒行	lifestyle	14
-category	bar	酒吧	lifestyle	141
-category	street-food	街头小吃	lifestyle	158
+category	bar	酒吧	lifestyle	159
+category	street-food	街头小吃	lifestyle	162
 category	city-town	城镇	places	10
 category	landmark	地标	places	41
 category	marina	游艇码头	places	11

@@ -103,6 +103,7 @@
     trackers: new Set(["none", "standard"]),
     kind: "all",
     cls: "all",
+    subCls: "all",
     drive: "all",
     sort: "street",
   };
@@ -662,12 +663,95 @@
   // =========================================================
   // 2. FILTERING, MAP SYNC & FLOATING ACTIVE LAYER PILLS
   // =========================================================
+  // 7 Clean Player-Priority Top-Level Vehicle Groups + Cascading Level-2 Sub-Classes
+  const VEH_CLASS_GROUPS = [
+    {
+      id: "sports_all", label: "跑车",
+      classes: ["超级跑车", "跑车", "轿跑车"],
+      subs: [
+        { id: "super",  label: "超级跑车", classes: ["超级跑车"] },
+        { id: "sports", label: "跑车",     classes: ["跑车"] },
+        { id: "coupe",  label: "轿跑车",   classes: ["轿跑车"] },
+      ],
+    },
+    {
+      id: "moto_all", label: "摩托",
+      classes: ["超级摩托", "运动摩托车", "越野摩托", "Chopper 摩托", "四轮摩托", "踏板车"],
+      subs: [
+        { id: "road_moto", label: "公路摩托（超摩+运摩）", classes: ["超级摩托", "运动摩托车"] },
+        { id: "off_moto",  label: "越野摩托", classes: ["越野摩托"] },
+        { id: "chopper",   label: "Chopper 摩托", classes: ["Chopper 摩托"] },
+        { id: "quad",      label: "四轮摩托", classes: ["四轮摩托"] },
+        { id: "scooter",   label: "踏板车",   classes: ["踏板车"] },
+      ],
+    },
+    {
+      id: "offroad_all", label: "越野与皮卡",
+      classes: ["越野车", "皮卡", "SUV"],
+      subs: [
+        { id: "offroad", label: "越野车", classes: ["越野车"] },
+        { id: "pickup",  label: "皮卡",   classes: ["皮卡"] },
+        { id: "suv",     label: "SUV",    classes: ["SUV"] },
+      ],
+    },
+    {
+      id: "muscle", label: "肌肉车",
+      classes: ["肌肉车"],
+      subs: [],
+    },
+    {
+      id: "sedan_all", label: "轿车与厢车",
+      classes: ["轿车", "厢式车"],
+      subs: [
+        { id: "sedan", label: "轿车",   classes: ["轿车"] },
+        { id: "van",   label: "厢式车", classes: ["厢式车"] },
+      ],
+    },
+    {
+      id: "air_sea", label: "航空与船只",
+      classes: ["直升机", "飞机", "喷气机", "快艇", "动力艇", "水上摩托", "游艇", "河船", "作业船", "水上载具"],
+      subs: [
+        { id: "heli",   label: "直升机",       classes: ["直升机"] },
+        { id: "plane",  label: "飞机与喷气机", classes: ["飞机", "喷气机"] },
+        { id: "speed",  label: "快艇与动力艇", classes: ["快艇", "动力艇"] },
+        { id: "jetski", label: "水上摩托",     classes: ["水上摩托"] },
+        { id: "boat",   label: "游艇与河船",   classes: ["游艇", "河船", "作业船", "水上载具"] },
+      ],
+    },
+    {
+      id: "special_all", label: "特种与单车",
+      classes: ["自行车", "军用载具", "特种车", "卡车", "工程车", "工业载具", "交通载具"],
+      subs: [
+        { id: "bike",     label: "自行车",         classes: ["自行车"] },
+        { id: "military", label: "军用载具",       classes: ["军用载具"] },
+        { id: "special",  label: "特种车",         classes: ["特种车"] },
+        { id: "utility",  label: "卡车与工程/公交", classes: ["卡车", "工程车", "工业载具", "交通载具"] },
+      ],
+    },
+  ];
+  const vehClassGroupMap = new Map(VEH_CLASS_GROUPS.map((g) => [g.id, g]));
+  const vehClassSetById = new Map();
+  VEH_CLASS_GROUPS.forEach((g) => {
+    vehClassSetById.set(g.id, new Set(g.classes));
+    (g.subs || []).forEach((s) => vehClassSetById.set(s.id, new Set(s.classes)));
+  });
+  function matchesVehClassFilter(cls, mainVal, subVal) {
+    if (subVal && subVal !== "all") {
+      const sset = vehClassSetById.get(subVal);
+      if (sset) return sset.has(cls);
+    }
+    if (!mainVal || mainVal === "all") return true;
+    const gset = vehClassSetById.get(mainVal);
+    if (gset) return gset.has(cls);
+    return cls === mainVal;
+  }
+
   function passesStandoutSubfilter(m) {
     if (m.c !== "standout-vehicle") return true;
     const v = m.vid ? vehById.get(m.vid) : null;
     if (!v) return true;
     if (state.svStdOnly && v.ed !== "standard") return false;
-    if (state.svClass !== "all" && v.cls !== state.svClass) return false;
+    if (!matchesVehClassFilter(v.cls, state.svClass)) return false;
     if (state.svTracker !== "all") {
       if (state.svTracker === "ch3") {
         if (v.tr !== "none" && v.tr !== "standard") return false;
@@ -1089,7 +1173,7 @@
     let extraHtml = "";
     if (grp.id === "vehicles" && enabledCats.has("standout-vehicle")) {
       const clsOpts = [`<option value="all">全部车型</option>`]
-        .concat(svClasses.map((cl) => `<option value="${esc(cl)}" ${state.svClass === cl ? "selected" : ""}>${esc(cl)}</option>`))
+        .concat(VEH_CLASS_GROUPS.map((g) => `<option value="${esc(g.id)}" ${state.svClass === g.id ? "selected" : ""}>${esc(g.label)}</option>`))
         .join("");
       extraHtml += `
         <div class="sv-subfilter">
@@ -1609,17 +1693,154 @@
   }
 
   // =========================================================
-  // 8. VEHICLE FINDER + 4-CAR COMPARE (V)
+  // 8. VEHICLE FINDER + DETAIL MODAL + 4-CAR COMPARE (V)
   // =========================================================
-  const allVehClasses = [...new Set(VEHICLES.map((v) => v.cls))].sort((a, b) => a.localeCompare(b, "zh-CN"));
-  $("#vf-class").innerHTML = `<option value="all">全部车型（32类）</option>` +
-    allVehClasses.map((cl) => `<option value="${esc(cl)}">${esc(cl)}</option>`).join("");
+  $("#vf-class").innerHTML = `<option value="all">全部车型（7 大类）</option>` +
+    VEH_CLASS_GROUPS.map((g) => {
+      const cnt = VEHICLES.filter((v) => g.classes.includes(v.cls)).length;
+      return `<option value="${esc(g.id)}">${esc(g.label)} (${cnt})</option>`;
+    }).join("");
+
+  function syncVfSubClassSelect() {
+    const subEl = $("#vf-sub-class");
+    if (!subEl) return;
+    const grp = vehClassGroupMap.get(vfState.cls);
+    if (!grp || !grp.subs || !grp.subs.length) {
+      vfState.subCls = "all";
+      subEl.style.display = "none";
+      subEl.innerHTML = "";
+      return;
+    }
+    const totalCnt = VEHICLES.filter((v) => grp.classes.includes(v.cls)).length;
+    subEl.innerHTML = `<option value="all">全部${esc(grp.label)} (${totalCnt})</option>` +
+      grp.subs.map((s) => {
+        const cnt = VEHICLES.filter((v) => s.classes.includes(v.cls)).length;
+        return `<option value="${esc(s.id)}">${esc(s.label)} (${cnt})</option>`;
+      }).join("");
+    subEl.value = vfState.subCls;
+    subEl.style.display = "";
+  }
 
   function openVehicleFinder() {
     if (isMobile() && state.drawerOpen) { state.drawerOpen = false; syncDrawerOpen(); }
     $("#vehicle-modal").classList.add("open");
     renderVehicleFinder();
     if (!isMobile()) setTimeout(() => $("#vf-search").focus(), 40);
+  }
+
+  function openVehicleDetail(vid) {
+    const v = vehById.get(vid);
+    if (!v) return;
+    const hasPin = (v.mks && v.mks.length > 0) || !!v.sk;
+    const inCmp = compareIds.includes(v.id);
+    const md = vehMinDist(v);
+    const firstMk = v.mks && v.mks.length ? markerById.get(v.mks[0]) : null;
+
+    $("#vd-title").textContent = v.n;
+
+    // Build honest, high-signal Acquisition / Location Guide
+    let acqHtml = "";
+    if (v.acq) {
+      acqHtml = `
+        <div class="desc-card rm-tip">
+          <div class="desc-title" style="display:flex;justify-content:space-between;align-items:center;">
+            <span>📖 获取方式 / 刷新攻略</span>
+            ${v.acqs ? `<span class="src-badge">${esc(v.acqs)}</span>` : ""}
+          </div>
+          <div class="desc-text">${esc(v.acq)}</div>
+        </div>`;
+    } else if (firstMk && (firstMk.d || firstMk.r)) {
+      const co = countyById.get(firstMk.co);
+      acqHtml = `
+        <div class="desc-card rm-tip">
+          <div class="desc-title">📍 地图停放攻略${co ? " · " + esc(co.name) : ""}</div>
+          <div class="desc-text">${esc([firstMk.d, firstMk.r].filter(Boolean).join("\n"))}</div>
+        </div>`;
+    } else if (v.sk && spawnByKey.has(v.sk)) {
+      const sp = spawnByKey.get(v.sk);
+      acqHtml = `
+        <div class="desc-card">
+          <div class="desc-title">📍 街车刷新说明</div>
+          <div class="desc-text">常规街车，地图已收录 ${sp.pts.length / 2} 处已知刷新点。点击下方「地图显示刷新点」即可全图高亮；若现场未刷出可绕远一点折返或存档读档刷新。</div>
+        </div>`;
+    } else {
+      acqHtml = `
+        <div class="desc-card">
+          <div class="desc-title">📖 获取方式说明</div>
+          <div class="desc-text">暂未收录精确固定坐标，属于街区随机刷新、剧情/支线或特殊事件载具（后续持续核实补全，绝不编造假坐标）。</div>
+        </div>`;
+    }
+
+    // Related locatable variants on same chassis
+    let relHtml = "";
+    const rels = (v.rel || []).map((id) => vehById.get(id)).filter(Boolean);
+    if (rels.length) {
+      relHtml = `
+        <div class="desc-card">
+          <div class="desc-title">🔁 同底盘可地图定位变体（推荐直达）</div>
+          <div class="vd-rel-list">
+            ${rels.map((rv) => `
+              <button class="vd-rel-btn" data-rel-loc="${esc(rv.id)}" type="button">
+                <span>📍 ${esc(rv.n)}（${esc(TR_SHORT[rv.tr])} · 柏油 ${rv.rt[1] || "—"}）</span>
+                <span>去定位 ›</span>
+              </button>`).join("")}
+          </div>
+        </div>`;
+    }
+
+    $("#vd-body").innerHTML = `
+      <div>
+        <div class="ins-title">${esc(v.n)}</div>
+        <div class="ins-en" id="vd-copy-en" title="点击复制英文名">📋 ${esc(v.ne)}${v.rl ? " · 原型 " + esc(v.rl) : ""}</div>
+      </div>
+      <div class="veh-card-box">
+        ${v.img ? `<div class="veh-photo-wrap">
+          <img src="${esc(v.img)}" alt="${esc(v.n)}">
+          <div class="veh-ovr-float">
+            ${md != null ? `<span class="ovr-pill" style="border-color:rgba(229,110,183,0.55);color:#f7c5e3;"><span>距</span>${fmtDist(md)}</span>` : ""}
+            <span class="ovr-pill"><span>柏油</span>${v.rt[1] || "—"}</span>
+            <span class="ovr-pill"><span>越野</span>${v.rt[0] || "—"}</span>
+          </div>
+        </div>` : ""}
+        <div class="veh-badges">${renderVehicleBadgesHtml(v)}</div>
+        <div class="stat-bars">${renderStatBarsHtml(v)}</div>
+        <div class="veh-specs-mini">
+          <span>原厂细分：<strong>${esc(v.cls)}</strong></span>
+          ${v.set ? `<span>系列组别：<strong>${esc(v.set)}</strong></span>` : ""}
+          ${v.bm ? `<span>基础车：<strong>${esc(v.bm)}</strong></span>` : ""}
+          ${v.seats ? `<span>座位：<strong>${esc(v.seats)}</strong></span>` : ""}
+          ${v.rc != null ? `<span>登记费：<strong>${fmtMoney(v.rc)}</strong></span>` : ""}
+          ${v.sv ? `<span>卖车价：<strong>${fmtMoney(v.sv)}</strong></span>` : ""}
+          <span>门锁：<strong>${esc(LOCK_LABEL[v.lk])}</strong></span>
+        </div>
+      </div>
+      ${acqHtml}
+      ${relHtml}
+      <div style="display:flex;gap:8px;">
+        ${hasPin ? `<button class="vf-btn locate" id="vd-locate-btn">📍 在地图上定位拿车</button>` : ""}
+        <button class="vf-btn ${inCmp ? "cmp-on" : ""}" id="vd-cmp-btn">${inCmp ? "✓ 已在 4 车对比栏" : "+ 加入 4 车对比"}</button>
+      </div>
+    `;
+
+    $("#veh-detail-modal").classList.add("open");
+    const cp = $("#vd-copy-en");
+    if (cp) cp.addEventListener("click", () => copyText(v.ne, "英文车名"));
+    const loc = $("#vd-locate-btn");
+    if (loc) loc.addEventListener("click", () => {
+      $("#veh-detail-modal").classList.remove("open");
+      locateVehicleOnMap(v.id);
+    });
+    $("#vd-cmp-btn").addEventListener("click", () => {
+      toggleCompare(v.id);
+      if ($("#vehicle-modal").classList.contains("open")) renderVehicleFinder();
+      openVehicleDetail(v.id);
+    });
+    $("#vd-body").querySelectorAll("[data-rel-loc]").forEach((b) => {
+      b.addEventListener("click", () => {
+        $("#veh-detail-modal").classList.remove("open");
+        locateVehicleOnMap(b.dataset.relLoc);
+      });
+    });
   }
 
   function renderVehicleFinder() {
@@ -1631,7 +1852,7 @@
       if (vfState.hasMap && !(v.mks && v.mks.length) && !v.sk) return false;
       if (!vfState.trackers.has(v.tr)) return false;
       if (vfState.kind !== "all" && v.k !== vfState.kind) return false;
-      if (vfState.cls !== "all" && v.cls !== vfState.cls) return false;
+      if (!matchesVehClassFilter(v.cls, vfState.cls, vfState.subCls)) return false;
       if (vfState.drive !== "all" && v.dt !== vfState.drive) return false;
       if (q) {
         const hay = `${v.n} ${v.ne} ${v.cls} ${v.rl || ""} ${v.set || ""} ${v.bm || ""}`.toLowerCase();
@@ -1661,7 +1882,10 @@
     const sumEl = $("#vf-mobile-summary");
     if (sumEl) {
       const trNames = [...vfState.trackers].map((t) => TR_SHORT[t]).slice(0, 2).join("+");
-      sumEl.textContent = `筛选（${vfState.stdOnly ? "普通版" : "含豪华"} · ${trNames || "无"} · ${list.length}辆）`;
+      const grp = vehClassGroupMap.get(vfState.cls);
+      const subObj = grp && vfState.subCls !== "all" ? (grp.subs || []).find((s) => s.id === vfState.subCls) : null;
+      const clsTag = subObj ? ` · ${subObj.label.replace(/（.*）/, "")}` : grp ? ` · ${grp.label}` : "";
+      sumEl.textContent = `筛选（${vfState.stdOnly ? "普通版" : "含豪华"} · ${trNames || "无"}${clsTag} · ${list.length}辆）`;
     }
     const grid = $("#vf-grid");
     if (!list.length) {
@@ -1671,11 +1895,18 @@
 
     grid.innerHTML = list.slice(0, 120).map((v) => {
       const hasPin = (v.mks && v.mks.length > 0) || !!v.sk;
+      const hasGuide = !!(v.acq || (v.rel && v.rel.length));
       const md = vehMinDist(v);
-      const pinText = v.mks && v.mks.length ? `📍 定位特色车 (${v.mks.length})` : v.sk ? `📍 显示刷新点 (${v.sc})` : "暂无地图点";
+      const pinText = v.mks && v.mks.length
+        ? `📍 定位特色车 (${v.mks.length})`
+        : v.sk
+          ? `📍 显示刷新点 (${v.sc})`
+          : hasGuide
+            ? `📖 获取攻略`
+            : `📄 查看详情`;
       const inCmp = compareIds.includes(v.id);
       return `
-        <div class="vf-card">
+        <div class="vf-card" data-detail-vid="${esc(v.id)}">
           <div class="veh-photo-wrap">
             ${v.img ? `<img src="${esc(v.img)}" alt="${esc(v.n)}" loading="lazy">` : ""}
             <div class="veh-ovr-float">
@@ -1691,14 +1922,31 @@
           <div class="veh-badges">${renderVehicleBadgesHtml(v)}</div>
           <div class="stat-bars">${renderStatBarsHtml(v)}</div>
           <div class="vf-card-foot">
-            <button class="vf-btn ${hasPin ? "locate" : ""}" data-loc-vid="${esc(v.id)}" ${hasPin ? "" : "disabled style='opacity:0.4;cursor:not-allowed;'"}>${pinText}</button>
+            ${hasPin
+              ? `<button class="vf-btn locate" data-loc-vid="${esc(v.id)}">${pinText}</button>`
+              : `<button class="vf-btn ${hasGuide ? "acq-guide" : ""}" data-open-detail="${esc(v.id)}">${pinText}</button>`}
             <button class="vf-btn ${inCmp ? "cmp-on" : ""}" data-cmp-vid="${esc(v.id)}">${inCmp ? "✓ 已选对比" : "+ 对比"}</button>
           </div>
         </div>`;
     }).join("") + (list.length > 120 ? `<div style="grid-column:1/-1;text-align:center;padding:12px;color:#94a3b8;">共 ${list.length} 辆，仅展示前 120 辆</div>` : "");
 
-    grid.querySelectorAll("[data-loc-vid]").forEach((b) => b.addEventListener("click", () => locateVehicleOnMap(b.dataset.locVid)));
-    grid.querySelectorAll("[data-cmp-vid]").forEach((b) => b.addEventListener("click", () => { toggleCompare(b.dataset.cmpVid); renderVehicleFinder(); }));
+    grid.querySelectorAll("[data-detail-vid]").forEach((card) => card.addEventListener("click", (e) => {
+      if (e.target.closest("button")) return;
+      openVehicleDetail(card.dataset.detailVid);
+    }));
+    grid.querySelectorAll("[data-open-detail]").forEach((b) => b.addEventListener("click", (e) => {
+      e.stopPropagation();
+      openVehicleDetail(b.dataset.openDetail);
+    }));
+    grid.querySelectorAll("[data-loc-vid]").forEach((b) => b.addEventListener("click", (e) => {
+      e.stopPropagation();
+      locateVehicleOnMap(b.dataset.locVid);
+    }));
+    grid.querySelectorAll("[data-cmp-vid]").forEach((b) => b.addEventListener("click", (e) => {
+      e.stopPropagation();
+      toggleCompare(b.dataset.cmpVid);
+      renderVehicleFinder();
+    }));
   }
 
   function locateVehicleOnMap(vid) {
@@ -1805,7 +2053,16 @@
   $("#vf-nolock").addEventListener("change", (e) => { vfState.noLock = e.target.checked; renderVehicleFinder(); });
   $("#vf-has-map").addEventListener("change", (e) => { vfState.hasMap = e.target.checked; renderVehicleFinder(); });
   $("#vf-kind").addEventListener("change", (e) => { vfState.kind = e.target.value; renderVehicleFinder(); });
-  $("#vf-class").addEventListener("change", (e) => { vfState.cls = e.target.value; renderVehicleFinder(); });
+  $("#vf-class").addEventListener("change", (e) => {
+    vfState.cls = e.target.value;
+    vfState.subCls = "all";
+    syncVfSubClassSelect();
+    renderVehicleFinder();
+  });
+  $("#vf-sub-class").addEventListener("change", (e) => {
+    vfState.subCls = e.target.value;
+    renderVehicleFinder();
+  });
   $("#vf-drive").addEventListener("change", (e) => { vfState.drive = e.target.value; renderVehicleFinder(); });
   $("#vf-sort").addEventListener("change", (e) => {
     vfState.sort = e.target.value;
