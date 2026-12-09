@@ -1061,18 +1061,17 @@ body.night-map .g6-tile-layer {
 
 /* ================= MODALS (UNIFIED GTA 6 TRANSLUCENT GLASS UI) ================= */
 .modal-mask {
-  position: fixed; inset: 0; background: rgba(10, 14, 24, 0.42);
-  backdrop-filter: blur(5px); -webkit-backdrop-filter: blur(5px);
+  position: fixed; inset: 0; background: rgba(10, 16, 26, 0.16);
   z-index: 900; display: none; align-items: center; justify-content: center; padding: 16px;
 }
 .modal-mask.open { display: flex; }
 .modal-box {
-  background: var(--bg-glass);
-  backdrop-filter: blur(18px) saturate(1.18);
-  -webkit-backdrop-filter: blur(18px) saturate(1.18);
-  border: 1px solid var(--border-strong);
+  background: rgba(20, 22, 38, 0.66);
+  backdrop-filter: blur(18px) saturate(1.25);
+  -webkit-backdrop-filter: blur(18px) saturate(1.25);
+  border: 1px solid rgba(255, 255, 255, 0.16);
   border-radius: var(--radius-md);
-  box-shadow: var(--shadow); display: flex; flex-direction: column; overflow: hidden; max-height: 92vh;
+  box-shadow: 0 20px 54px rgba(4, 6, 16, 0.45); display: flex; flex-direction: column; overflow: hidden; max-height: 92vh;
 }
 .modal-xl { width: 1220px; max-width: 96vw; height: 90vh; }
 .modal-lg { width: 920px; max-width: 96vw; height: 86vh; }
@@ -1101,7 +1100,7 @@ body.night-map .g6-tile-layer {
 .vf-btn.acq-guide:hover { background: var(--sel-bar); color: var(--sel-ink); border-color: #fff; }
 .modal-head {
   padding: 13px 18px; border-bottom: 1px solid var(--border);
-  background: rgba(15, 13, 26, 0.38);
+  background: rgba(14, 16, 28, 0.18);
   display: flex; align-items: center; justify-content: space-between; gap: 12px;
 }
 .modal-title {
@@ -1113,23 +1112,23 @@ body.night-map .g6-tile-layer {
 
 .vf-filters {
   padding: 11px 18px; border-bottom: 1px solid var(--border);
-  background: rgba(15, 13, 26, 0.22); display: flex; flex-direction: column; gap: 8px;
+  background: transparent; display: flex; flex-direction: column; gap: 8px;
 }
 .vf-row { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; }
 .vf-lbl { font-size: 11.5px; color: var(--text-sub); font-weight: 700; }
 .vf-input {
-  flex: 1; min-width: 200px; background: rgba(15, 13, 26, 0.46); border: 1px solid var(--border-strong);
+  flex: 1; min-width: 200px; background: rgba(14, 16, 28, 0.36); border: 1px solid var(--border-strong);
   border-radius: var(--radius-sm); padding: 7px 11px; color: #fff; font-size: 12.5px; outline: none;
   transition: border-color 0.14s, background 0.14s;
 }
 .vf-input::placeholder { color: var(--text-dim); }
-.vf-input:focus { border-color: rgba(255, 255, 255, 0.36); background: rgba(15, 13, 26, 0.62); }
+.vf-input:focus { border-color: rgba(255, 255, 255, 0.36); background: rgba(14, 16, 28, 0.54); }
 .vf-select {
-  background: rgba(15, 13, 26, 0.46); border: 1px solid var(--border-strong);
+  background: rgba(14, 16, 28, 0.36); border: 1px solid var(--border-strong);
   border-radius: var(--radius-sm); padding: 6px 10px; color: var(--text); font-size: 12px;
   outline: none; cursor: pointer; transition: border-color 0.14s, background 0.14s;
 }
-.vf-select:hover, .vf-select:focus { border-color: rgba(255, 255, 255, 0.34); background: rgba(15, 13, 26, 0.62); }
+.vf-select:hover, .vf-select:focus { border-color: rgba(255, 255, 255, 0.34); background: rgba(14, 16, 28, 0.54); }
 .vf-select option { background: #191628; color: #f3f2f8; }
 .vf-toggle {
   display: inline-flex; align-items: center; gap: 5px; padding: 5px 10px; border-radius: var(--radius-sm);
@@ -1633,7 +1632,7 @@ body.plan-active #active-pills { display: none; }
     max-height: 100dvh;
     border-radius: 0;
     border: none;
-    background: rgba(23, 20, 36, 0.86);
+    background: rgba(20, 22, 38, 0.76);
     padding-top: env(safe-area-inset-top);
     padding-bottom: env(safe-area-inset-bottom);
   }
