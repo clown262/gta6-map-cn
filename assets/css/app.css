@@ -1075,6 +1075,7 @@ body.night-map .g6-tile-layer {
 }
 .modal-xl { width: 1220px; max-width: 96vw; height: 90vh; }
 .modal-lg { width: 920px; max-width: 96vw; height: 86vh; }
+.modal-auto { height: auto; max-height: 88vh; }
 .modal-md { width: 540px; max-width: 95vw; max-height: 88vh; }
 .vd-body { flex: 1; overflow-y: auto; padding: 14px 16px 18px; display: flex; flex-direction: column; gap: 11px; }
 .vd-body > * { flex-shrink: 0; }
@@ -1221,6 +1222,55 @@ body.night-map .g6-tile-layer {
 .safe-row .copy-code-btn:hover { background: var(--sel-bar); color: var(--sel-ink); border-color: #fff; }
 .safe-info-name { font-size: 13.5px; font-weight: 700; color: #fff; }
 .safe-info-desc { font-size: 12px; color: var(--text-sub); margin-top: 3px; line-height: 1.55; }
+
+/* AI Assistant Modal */
+.ai-modal-body { flex: 1; overflow-y: auto; padding: 14px 18px 18px; display: flex; flex-direction: column; gap: 13px; }
+.ai-hero {
+  background: rgba(14, 15, 26, 0.36); border: 1px solid var(--border-strong);
+  border-left: 2.5px solid var(--accent); border-radius: var(--radius-sm);
+  padding: 12px 14px; display: flex; flex-direction: column; gap: 8px;
+}
+.ai-hero-lbl { font-size: 12px; font-weight: 700; color: var(--gold-rail); letter-spacing: 0.03em; }
+.ai-prompt-bar { display: flex; align-items: center; gap: 9px; flex-wrap: wrap; }
+.ai-prompt-code {
+  flex: 1; min-width: 220px; padding: 9px 12px; border-radius: var(--radius-sm);
+  background: rgba(10, 12, 22, 0.56); border: 1px solid rgba(255, 255, 255, 0.16);
+  font-family: ui-monospace, Consolas, var(--font-body); font-size: 13.5px; font-weight: 700; color: #fff;
+  user-select: all; word-break: break-all;
+}
+.ai-copy-main { white-space: nowrap; padding: 9px 15px; }
+.ai-hero-hint { font-size: 11.5px; color: var(--text-sub); line-height: 1.55; }
+.ai-sec-hdr { font-family: var(--font-display); font-size: 12px; font-weight: 700; color: var(--text-sub); letter-spacing: 0.04em; }
+.ai-tpl-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 9px; }
+.ai-tpl-card {
+  display: flex; flex-direction: column; gap: 5px; padding: 11px 12px;
+  border-radius: var(--radius-sm); border: 1px solid var(--border);
+  background: rgba(14, 15, 26, 0.34); color: var(--text);
+  cursor: pointer; text-align: left;
+  transition: background 0.14s, border-color 0.14s, color 0.14s;
+}
+.ai-tpl-card:hover { background: var(--sel-bar); border-color: #fff; color: var(--sel-ink); }
+.ai-tpl-card:hover .ai-tpl-text { color: var(--sel-ink-sub); }
+.ai-tpl-card:hover .ai-tpl-copy { background: var(--sel-ink); color: #fff; border-color: var(--sel-ink); }
+.ai-tpl-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; width: 100%; }
+.ai-tpl-title { font-size: 12.5px; font-weight: 700; }
+.ai-tpl-copy {
+  font-size: 10.5px; font-weight: 700; padding: 1px 7px; border-radius: 4px;
+  border: 1px solid var(--border-strong); background: rgba(255, 255, 255, 0.07); color: var(--text-sub);
+  flex-shrink: 0;
+}
+.ai-tpl-text { font-size: 11.5px; color: var(--text-sub); line-height: 1.5; }
+.ai-foot {
+  display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+  padding-top: 8px; border-top: 1px solid var(--border); font-size: 11.5px; color: var(--text-dim);
+}
+.ai-src-link {
+  color: #f6c4e2; text-decoration: none; font-weight: 700; font-size: 12px;
+  padding: 4px 9px; border-radius: var(--radius-sm);
+  border: 1px solid rgba(229, 110, 183, 0.38); background: rgba(229, 110, 183, 0.10);
+  transition: background 0.12s, color 0.12s, border-color 0.12s;
+}
+.ai-src-link:hover { background: var(--sel-bar); color: var(--sel-ink); border-color: #fff; }
 
 .btn-primary {
   background: var(--accent); border: none; color: var(--sel-ink);
@@ -1671,6 +1721,10 @@ body.plan-active #active-pills { display: none; }
   .safe-list-wrap { padding: 10px 12px 18px; }
   .safe-row { grid-template-columns: 1fr; gap: 8px; padding: 11px 12px; }
   .safe-code-cell { flex-direction: row; align-items: center; justify-content: space-between; }
+  .ai-modal-body { padding: 11px 12px 18px; }
+  .ai-sub-desktop { display: none; }
+  .ai-tpl-grid { grid-template-columns: 1fr; }
+  .ai-copy-main { width: 100%; }
 
   .sm-body { flex-direction: column; }
   .sm-nav {

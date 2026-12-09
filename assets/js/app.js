@@ -2448,9 +2448,38 @@
       e.preventDefault(); openSpawnModal();
     } else if (e.key.toLowerCase() === "p") {
       e.preventDefault(); openSafeModal();
+    } else if (e.key.toLowerCase() === "a") {
+      e.preventDefault(); openAiModal();
     } else if (e.key.toLowerCase() === "h") {
       state.drawerOpen = !state.drawerOpen; syncDrawerOpen(); saveState();
     }
+  });
+
+  // =========================================================
+  // 10B. AI ASSISTANT PROMPT MODAL (Shortcut A)
+  // =========================================================
+  function openAiModal() {
+    if (isMobile() && state.drawerOpen) { state.drawerOpen = false; syncDrawerOpen(); }
+    $("#ai-modal").classList.add("open");
+  }
+  const btnOpenAi = $("#btn-open-ai");
+  if (btnOpenAi) btnOpenAi.addEventListener("click", openAiModal);
+  const btnAiCopyBase = $("#btn-ai-copy-base");
+  if (btnAiCopyBase) {
+    btnAiCopyBase.addEventListener("click", () => {
+      const txt = $("#ai-base-prompt") ? $("#ai-base-prompt").textContent.trim() : "联网读 https://gta6map.top/ai 帮我";
+      copyText(txt, "AI 万能启动口令");
+    });
+  }
+  $$("[data-ai-prompt]").forEach((card) => {
+    card.addEventListener("click", () => {
+      copyText(card.dataset.aiPrompt, "AI 玩法提示词");
+      const badge = card.querySelector(".ai-tpl-copy");
+      if (badge) {
+        badge.textContent = "已复制 ✓";
+        setTimeout(() => { badge.textContent = "复制"; }, 1400);
+      }
+    });
   });
 
   // =========================================================
@@ -2654,13 +2683,33 @@
     }
   }
 
+  function autoPlanTitle(mode, items) {
+    const suffix = mode === "route" ? "打卡路线" : "精选标点";
+    const counties = new Set();
+    const cats = new Set();
+    items.forEach((it) => {
+      if (it.marker) {
+        if (it.marker.co && countyById.has(it.marker.co)) counties.add(countyById.get(it.marker.co).name);
+        if (it.marker.c && catById.has(it.marker.c)) cats.add(catById.get(it.marker.c).name);
+      } else if (it.spawn) {
+        cats.add("载具刷新点");
+      }
+    });
+    const coLabel = counties.size === 1 ? [...counties][0] : "";
+    const catLabel = cats.size === 1 ? [...cats][0] : "";
+    if (coLabel && catLabel) return `${coLabel} · ${catLabel}${suffix}`;
+    if (catLabel) return `${catLabel} · ${suffix}`;
+    if (coLabel) return `${coLabel} · 定制${suffix}`;
+    return mode === "route" ? `定制打卡路线` : `精选点位合集`;
+  }
+
   function startPlanMode(mode, rawIds, title) {
     const items = rawIds.map(resolvePlanItem).filter(Boolean);
     if (!items.length) return false;
     planState.active = true;
     planState.mode = mode;
     planState.items = items;
-    planState.title = title || (mode === "route" ? "定制打卡路线" : "精选点位合集");
+    planState.title = title || autoPlanTitle(mode, items);
     planState.key = mode + ":" + items.map((x) => x.rawId).join(",");
     planState.showLines = mode === "route";
     planState.listOpen = false;

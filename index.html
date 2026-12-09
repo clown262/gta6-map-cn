@@ -88,6 +88,14 @@
           </div>
           <span class="tool-arrow">›</span>
         </button>
+        <button class="tool-card" id="btn-open-ai">
+          <span class="tool-ic">🤖</span>
+          <div class="tool-txt">
+            <div class="tool-name">AI 地图联动助手 <span class="mini-kbd">A</span></div>
+            <div class="tool-desc">接入 DeepSeek / 豆包 / Kimi · 一键复制口令与定制玩法模板</div>
+          </div>
+          <span class="tool-arrow">›</span>
+        </button>
 
         <div class="tools-sec-title" style="margin-top:16px;">专题图层快捷切换</div>
         <div class="preset-list" id="preset-list"></div>
@@ -142,7 +150,7 @@
       </label>
       <div class="gp-divider"></div>
       <button class="gp-action" id="opt-clear-all">清空地图上全部点位</button>
-      <div class="gp-hint">右键/长按地图设当前位置测距<br>快捷键：<code>/</code> 搜索 · <code>V</code> 选车 · <code>S</code> 刷新点 · <code>P</code> 查密码 · <code>H</code> 侧栏<br>底图数据：GTADB.org (CC BY 4.0)</div>
+      <div class="gp-hint">右键/长按地图设当前位置测距<br>快捷键：<code>/</code> 搜索 · <code>V</code> 选车 · <code>S</code> 刷点 · <code>P</code> 密码 · <code>A</code> AI联动 · <code>H</code> 侧栏<br>底图数据：GTADB.org (CC BY 4.0)</div>
     </div>
   </div>
 
@@ -388,6 +396,64 @@
         <div style="display:flex;gap:8px;">
           <button class="btn-secondary" id="btn-sm-clear">清空已选</button>
           <button class="btn-primary" id="btn-sm-view">🗺️ 回到地图查看刷车点</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- MODAL 4: AI 地图联动助手（一句话启动 + 常见玩法灵感模板, Shortcut A） -->
+  <!-- ========================================================= -->
+  <div class="modal-mask" id="ai-modal">
+    <div class="modal-box modal-lg modal-auto">
+      <div class="modal-head">
+        <div class="modal-title">
+          🤖 AI 地图联动助手
+          <span class="modal-sub ai-sub-desktop">支持 DeepSeek / 豆包 / Kimi / 元宝 / ChatGPT / Antigravity</span>
+        </div>
+        <button class="ins-close" data-close="ai-modal">&times;</button>
+      </div>
+      <div class="ai-modal-body">
+        <div class="ai-hero">
+          <div class="ai-hero-lbl">万能一句话启动口令（复制后粘给任意联网 AI，后面直接说你想干嘛）</div>
+          <div class="ai-prompt-bar">
+            <code class="ai-prompt-code" id="ai-base-prompt">联网读 https://gta6map.top/ai 帮我</code>
+            <button class="btn-primary ai-copy-main" id="btn-ai-copy-base" type="button">📋 一键复制</button>
+          </div>
+          <div class="ai-hero-hint">已内置防编造与普通版默认规则：AI 会基于本站 5,201 个真实点位与 557 辆车数据作答，并直接生成可点击的「同屏对比」或「顺路打卡路线」地图短链。</div>
+        </div>
+
+        <div class="ai-sec-hdr">常用玩法灵感模板（点击任意卡片一键复制，可直接发给 AI 或按自己章节微调）</div>
+        <div class="ai-tpl-grid" id="ai-tpl-grid">
+          <button class="ai-tpl-card" type="button" data-ai-prompt="联网读 https://gta6map.top/ai 我是普通版刚打到第3章，帮我挑3辆柏油评分最高的公路摩托，简述怎么拿到手，并生成同屏对比链接">
+            <div class="ai-tpl-top"><span class="ai-tpl-title">🏍️ 挑当前章节最强公路摩托 + 同屏对比</span><span class="ai-tpl-copy">复制</span></div>
+            <div class="ai-tpl-text">我是普通版刚打到第3章，帮我挑3辆柏油评分最高的公路摩托，简述怎么拿到手，并生成同屏对比链接</div>
+          </button>
+          <button class="ai-tpl-card" type="button" data-ai-prompt="联网读 https://gta6map.top/ai 帮我挑凯利郡3个固定密码保险箱，把密码直接写在回复里，按坐标顺路排序并生成暗夜打卡路线链接">
+            <div class="ai-tpl-top"><span class="ai-tpl-title">🔐 凯利郡顺路开密码箱（暗夜打卡路线）</span><span class="ai-tpl-copy">复制</span></div>
+            <div class="ai-tpl-text">帮我挑凯利郡3个固定密码保险箱，把密码直接写在回复里，按坐标顺路排序并生成暗夜打卡路线链接</div>
+          </button>
+          <button class="ai-tpl-card" type="button" data-ai-prompt="联网读 https://gta6map.top/ai 我是普通版第2章刚解锁车辆登记，帮我挑3辆无追踪器、柏油性能最强的免费特色改装车，对比核心差异并给对比链接和定位链接">
+            <div class="ai-tpl-top"><span class="ai-tpl-title">🚗 第2章开局白嫖最强免费特色超跑</span><span class="ai-tpl-copy">复制</span></div>
+            <div class="ai-tpl-text">我是普通版第2章刚解锁车辆登记，帮我挑3辆无追踪器、柏油性能最强的免费特色改装车，对比差异并给对比和定位链接</div>
+          </button>
+          <button class="ai-tpl-card" type="button" data-ai-prompt="联网读 https://gta6map.top/ai 帮我挑3把前期就能拿的独特彩蛋武器，简述获取步骤，按坐标顺路排成一条打卡路线链接">
+            <div class="ai-tpl-top"><span class="ai-tpl-title">🔫 前期独特彩蛋武器顺路寻宝</span><span class="ai-tpl-copy">复制</span></div>
+            <div class="ai-tpl-text">帮我挑3把前期就能拿的独特彩蛋武器，简述获取步骤，按坐标顺路排成一条打卡路线链接</div>
+          </button>
+          <button class="ai-tpl-card" type="button" data-ai-prompt="联网读 https://gta6map.top/ai 我是普通版第3章，想找1辆越野评分最高的免费皮卡或越野车，再顺路挑2个高收益抢劫据点，帮我规划一条顺路打卡路线链接">
+            <div class="ai-tpl-top"><span class="ai-tpl-title">🧭 自由混搭定制（越野座驾 + 抢劫据点）</span><span class="ai-tpl-copy">复制</span></div>
+            <div class="ai-tpl-text">我是普通版第3章，想找1辆越野评分最高的免费皮卡或越野车，再顺路挑2个高收益抢劫据点，帮我规划顺路打卡路线链接</div>
+          </button>
+          <button class="ai-tpl-card" type="button" data-ai-prompt="联网读 https://gta6map.top/ai 帮我挑4辆风格完全不同的免费特色改装车（超跑、肌肉车、摩托、越野各1辆，普通版第3章可登记），简评优缺点并生成4车同屏对比链接">
+            <div class="ai-tpl-top"><span class="ai-tpl-title">📊 四种车型一键同屏横评（车库配齐计划）</span><span class="ai-tpl-copy">复制</span></div>
+            <div class="ai-tpl-text">帮我挑4辆风格完全不同的免费特色改装车（超跑、肌肉车、摩托、越野各1辆，普通版第3章可登记），生成4车同屏对比链接</div>
+          </button>
+        </div>
+
+        <div class="ai-foot">
+          <span>💡 所有定制链接均为纯无状态短链：手机/电脑点开即用，打卡进度仅存本地浏览器，零账号零上传。</span>
+          <a class="ai-src-link" href="./ai/" target="_blank" rel="noopener">查看 AI 数据源 ›</a>
         </div>
       </div>
     </div>

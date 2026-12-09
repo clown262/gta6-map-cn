@@ -1,558 +1,558 @@
-vid	name_cn	name_en	class	kind	edition	tracker	reg	reg_cost	lock	drive	ovr_asphalt	ovr_offroad	stats_spd_acc_hnd_off_str	real_life	map_pin_or_spawn
-dantes-vitello	丹特的小牛	Pegassi Dante's Vitello	超级跑车	特色	standard	unknown	1		advanced	AWD	873	297	8.6/8.9/8.6/3.8/3	Lamborghini Aventador	j4at1yg2
-black-widow-emerus	黑寡妇艾梅鲁斯	Progen Black Widow Emerus	超级跑车	特色	standard	unknown	1		advanced	RWD	863	212	8.9/8.6/8.4/3.4/3.6	McLaren Senna	d5179vav
-seaspray-emerus	海洋喷涂艾梅鲁斯	Progen Seaspray Emerus	超级跑车	特色	standard	advanced	1	59900	advanced	RWD	863	213	8.9/8.6/8.4/3.4/3.6	McLaren Senna	n73wtkyg
-honeycomb-emerus	蜂窝艾梅鲁斯	Progen Honeycomb Emerus	超级跑车	特色	standard	unknown	1		advanced	RWD	862	213	8.9/8.6/8.4/3.4/3	McLaren Senna	jm2kyyjy
-purple-drank-emerus	紫水艾梅鲁斯	Progen Purple Drank Emerus	超级跑车	特色	standard	none	1	29900	advanced	RWD	862	157	8.5/8.4/8.8/2.8/3	McLaren Senna	e5394gkn
-royal-ruby-emerus	皇家红宝石艾梅鲁斯	Progen Royal Ruby Emerus	超级跑车	特色	standard	none	1	29900	advanced	RWD	852	213	8.6/8.4/8.4/3.4/3.6	McLaren Senna	ghh7r98j
-andrew-nodes-thrax	安德鲁·诺德的特拉克斯	Truffade Andrew Node's Thrax	超级跑车	特色	standard	none	1	70000	advanced	AWD	847	292	9.2/8.9/7.5/3.8/3	Bugatti Divo, Italdesign Zerouno	zw07e9sw
-splattered-vitello	喷溅小牛	Pegassi Splattered Vitello	超级跑车	特色	standard	advanced	1	43750	advanced	AWD	844	296	8.4/8.6/8.2/3.8/3	Lamborghini Aventador	fn7vaqqy
-emerus	培罗艾梅鲁斯	Progen Emerus	超级跑车	常规	standard	advanced	1	59900	none	RWD	837	210	8.3/8.3/8.4/3.4/3	McLaren Senna	emerus
-vitello	佩嘉西小牛	Pegassi Vitello	超级跑车	常规	standard	advanced	1	43750	modern	AWD	832	297	8.2/8.4/8.2/3.8/3	Lamborghini Aventador	yqsrexck
-lipgloss-vitello	唇彩小牛	Pegassi Lipgloss Vitello	超级跑车	特色	standard	unknown	1		advanced	AWD	832	297	8.2/8.4/8.2/3.8/3	Lamborghini Aventador	mmyc5q90
-thrax	特卢菲特拉克斯	Truffade Thrax	超级跑车	常规	standard	advanced	1	100000	none	AWD	824	286	8.7/8.6/7.5/3.8/3	Bugatti Divo, Italdesign Zerouno	
-status-rsx	状态RSX	Grotti Status RSX	超级跑车	特色	standard	unknown	1		advanced	AWD	811	270	8.7/8.7/7/3.8/3	Ferrari SF90 Stradale	gb_standout-vehicle-290
-dragon-gate-furia	龙门狂热	Piccia Dragon Gate Furia	超级跑车	特色	standard	unknown	1		advanced	RWD	810	239	8.5/8.6/7.3/3.6/3	Pininfarina Battista	x0waykpe
-tsunami-zorrusso	海啸佐路索	Granforma Tsunami Zorrusso	超级跑车	特色	standard	advanced	1	87400	advanced	AWD	810	302	8.3/8.6/7.3/3.8/4	Italdesign Zerouno	ggvmepm8
-dolce-vita-rsx	甜蜜生活RSX	Grotti Dolce Vita RSX	超级跑车	特色	standard	standard	1	40650	advanced	AWD	808	270	8.6/8.7/7/3.8/3	Ferrari SF90 Stradale	r5kb77k7
-mojito-tempesta	莫吉托风暴	Pegassi Mojito Tempesta	超级跑车	特色	standard	unknown	1		advanced	AWD	807	284	8.2/8.6/7.3/3.8/3.7	Lamborghini Huracán/Centenario,…	wpn14577
-burnished-alvino	磨光阿尔维诺	Principe Burnished Alvino	超级摩托	特色	standard	unknown	1		none	RWD	804	118	7.6/8.3/7.9/2.3/4	Ducati Panigale V2 Sport Bike	mmg0gt6v
-nagasaki-sfb-1000	长崎SFB 1000	Nagasaki SFB 1000	运动摩托车	常规	standard	none	1	10500	none	RWD	796	121	7.1/8.1/8.1/2.3/4	Suzuki GSX-R1000 (front) and Du…	
-kds-sfb-1000	KD的SFB 1000	Nagasaki KD's SFB 1000	运动摩托车	特色	standard	unknown	1		none	RWD	796	121	7.1/8.1/8.1/2.3/4	Suzuki GSX-R1000 (front) and Du…	
-furia	匹西亚狂热	Piccia Furia	超级跑车	常规	standard	advanced	1	66250	modern	RWD	781	239	7.8/8.2/7.3/3.6/3	Pininfarina Battista	gfdz46wm
-big-cat-furia	大猫狂热	Piccia Big Cat Furia	超级跑车	特色	standard	unknown	1		advanced	RWD	781	239	7.8/8.2/7.3/3.6/3	Pininfarina Battista	n09ccj9n
-comet-s2	菲斯特陆上彗星S2	Pfister Comet S2	跑车	常规	standard	advanced	1	31250	modern	RWD	780	240	7.7/8/7.6/3.6/3	Porsche 911 Turbo S Cabriolet	comet-s2
-gentrifier-comet	改良者陆上彗星	Pfister Gentrifier Comet	跑车	特色	standard	unknown	1		advanced	RWD	776	238	7.7/8/7.5/3.6/3	Porsche 911 Turbo S Cabriolet	bw57dq5x
-pixel-elegy	像素挽歌	Annis Pixel Elegy	轿跑车	特色	standard	unknown	1		modern	AWD	776	150	7.3/8.5/7.2/2.3/3	Nissan Skyline GT-R	m2xx1mdd
-emilios-lectro	艾米利欧的雷克卓	Principe Emilio's Lectro	运动摩托车	特色	standard	unknown	1		none	RWD	774	118	7.4/8.1/7.5/2.3/4	Ducati Streetfighter S, MV Agus…	xjeyk2w6
-alvino-v1	普林西比阿尔维诺V1	Principe Alvino V1	超级摩托	常规	standard	none	1	9150	none	RWD	771	120	6.9/7.9/7.9/2.3/4	Ducati Panigale V2 Sport Bike	alvino-v1
-smokescreen-carbon-rs	烟幕碳纤RS	Nagasaki Smokescreen Carbon RS	超级摩托	特色	standard	unknown	1		modern	RWD	768	120	7/8/7.6/2.3/4	Ducati 1199, EBR 1190RS	
-itali-rsx	古罗帝义塔力RSX	Grotti Itali RSX	超级跑车	常规	standard	advanced	1	40650	modern	AWD	762	270	7.5/8.1/7/3.8/3	Ferrari SF90 Stradale	itali-rsx
-devils-rope-gauntlet	铁丝网铁腕	Bravado Devil's Rope Gauntlet	肌肉车	特色	standard	none	1	8500	modern	RWD	761	169	8.3/8.3/6.4/2.9/3.5	2018 Dodge Challenger Demon, 5t…	q1rb4dv3
-rauls-tempesta	拉乌尔的风暴	Pegassi Raul's Tempesta	超级跑车	特色	standard	unknown	1		advanced	AWD	761	631	8.1/8.5/6.3/5.8/3	Lamborghini Huracán/Centenario,…	c74ssa6f
-class-act-comet	格调陆上彗星	Pfister Class Act Comet	跑车	特色	standard	advanced	1	34250	advanced	RWD	757	296	8.5/8.4/6.1/4/3	Rauh-Welt Porsche 911 930	fxdm11q0
-gold-rope-infernus	金线炼狱魔	Pegassi Gold Rope Infernus	超级跑车	特色	standard	advanced	1	34750	advanced	RWD	757	240	8.3/8/6.6/3.6/3	Lamborghini Diablo, Cizeta V16T…	xkmy41j0
-yagos-elegy	亚戈的挽歌	Annis Yago's Elegy	轿跑车	特色	standard	unknown	1		modern	AWD	757	208	7.4/8.4/6.7/2.9/3.7	Nissan Skyline GT-R	
-vice-vinyl-coquette	罪恶膜范艳妇	Invetero Vice Vinyl Coquette	跑车	特色	standard	unknown	1		advanced	RWD	753	245	8.2/8.1/6.4/3.6/3	Chevrolet Corvette C8	re742kf8
-carbon-rs	长崎碳纤RS	Nagasaki Carbon RS	超级摩托	常规	standard	none	1	8750	none	RWD	750	120	6.7/7.7/7.6/2.3/4	Ducati 1199, EBR 1190RS	carbon-rs
-hung-carbon-rs	上吊碳纤RS型	Nagasaki Hung Carbon RS	超级摩托	特色	standard	none	1	2600	modern	RWD	750	120	6.7/7.7/7.6/2.3/4	Ducati 1199, EBR 1190RS	qp1vmy41
-zorrusso	格兰馥玛佐路索	Granforma Zorrusso	超级跑车	常规	standard	none	1	87400	modern	AWD	749	301	7.5/7.8/7.1/3.8/3	Italdesign Zerouno	btz2cfjv
-tempesta	佩嘉西风暴	Pegassi Tempesta	超级跑车	常规	standard	none	1	38750	modern	AWD	748	284	7.6/7.8/6.9/3.8/3	Lamborghini Huracán/Centenario,…	ztmt87bh
-gold-rush-tempesta	金潮风暴	Pegassi Gold Rush Tempesta	超级跑车	特色	standard	unknown	1		advanced	AWD	748	284	7.6/7.8/6.9/3.8/3	Lamborghini Huracán/Centenario,…	x5k204ah
-valiant-tempesta	英勇风暴	Pegassi Valiant Tempesta	超级跑车	特色	standard	none	1	38750	modern	AWD	748	284	7.6/7.8/6.9/3.8/3	Lamborghini Huracán/Centenario,…	nawegxmc
-double-t	丁卡双T	Dinka Double-T	超级摩托	常规	standard	none	1	6250	none	RWD	744	120	6.3/7.9/7.4/2.3/4	Honda CBR	
-crushed-velvet-double-t	压花天鹅绒双T	Dinka Crushed Velvet Double-T	超级摩托	特色	standard	unknown	1		none	RWD	744	120	6.3/7.9/7.4/2.3/4	Honda CBR	t10eb0ra
-bloodless-jugular	无血扼喉	Ocelot Bloodless Jugular	轿车	特色	standard	standard	1	28550	modern	AWD	728	146	7.4/8.2/6.1/2.6/3	Jaguar XE SV Project 8	b1yways9
-lectro	普林西比雷克卓	Principe Lectro	运动摩托车	常规	standard	none	1	5400	none	RWD	726	117	6.4/7.4/7.5/2.3/4	Ducati Streetfighter S, MV Agus…	
-hornet-growler	大黄蜂嚎叫者	Pfister Hornet Growler	跑车	特色	standard	unknown	1		advanced	RWD	719	279	6.6/7.6/7/3.8/3	Porsche 718 Cayman	xkq1prcn
-1010-cheetah	1010猎豹	Grotti 1010 Cheetah	超级跑车	特色	standard	unknown	1		advanced	RWD	708	283	7.7/7.1/6.6/3.9/3	Ferrari Testarossa, 512 BB	m3byvtsn
-coquette-d10	非凡艳妇D10	Invetero Coquette D10	跑车	常规	standard	advanced	1	28150	modern	RWD	707	238	7/7.5/6.5/3.6/3	Chevrolet Corvette C8	k14cmdg8
-burning-cypher	燃烧塞弗	Übermacht Burning Cypher	轿跑车	特色	standard	unknown	1		modern	RWD	707	124	8/8.3/5.2/2.4/3	BMW M2 (F87) with some design c…	
-gauntlet-hellfire	冒险家铁腕地狱火	Bravado Gauntlet Hellfire	肌肉车	常规	standard	standard	1	28400	modern	RWD	705	240	7.8/7.8/5.7/3.6/3	2018 Dodge Challenger Demon, 5t…	r4t46e0v
-copperheads-gauntlet	铜头蛇铁腕	Bravado Copperheads Gauntlet	肌肉车	特色	standard	standard	1	28400	modern	RWD	703	324	7.8/7.8/5.7/4.2/3	2018 Dodge Challenger Demon, 5t…	mj92fq2c
-dogfight-fcr	空中缠斗FCR	Übermacht Dogfight FCR	运动摩托车	特色	standard	unknown	1		none	RWD	701	119	6.3/7.7/6.5/2.3/4	BMW R100	
-infernus-96	佩嘉西炼狱魔 '96	Pegassi Infernus '96	超级跑车	常规	standard	advanced	1	34750	modern	RWD	698	328	7.1/7.3/6.5/4.3/3	Lamborghini Diablo, Cizeta V16T…	xen1zxjb
-nightlight-schafter	夜光莎夫特	Benefactor Nightlight Schafter	轿车	特色	standard	none	1	3650	modern	RWD	698	187	7.2/7.5/6.2/2.9/3	Mercedes-Benz C Class (W205)	x13xpym6
-neon	菲斯特霓虹	Pfister Neon	跑车	常规	standard	advanced	1	24250	modern	AWD	683	357	7.1/7.4/5.9/3.9/3	Porsche Taycan, Porsche 918 Spy…	neon
-booty-fcr-1000	动人FCR 1000	Übermacht Booty FCR 1000	运动摩托车	特色	standard	unknown	1		none	RWD	681	119	5.9/7.4/6.5/2.3/4	BMW R100	rrbvymcx
-bermacht-fcr-1000	绝品FCR 1000	Übermacht FCR 1000	运动摩托车	常规	standard	none	1	4450	none	RWD	673	210	5.9/7.4/6.4/3.3/4	BMW R100	
-pop-art-cypher	流行艺术塞弗	Übermacht Pop Art Cypher	轿跑车	特色	standard	unknown	1		modern	RWD	669	272	7.1/7.8/5.2/3.9/3	BMW M2 (F87) with some design c…	qk9gvfft
-schutzen	贝飞特速神	Benefactor Schutzen	轿跑车	常规	standard	advanced	1	31750	none	RWD	662	243	6.7/7.1/5.9/3.6/3	Vision Mercedes-Maybach 6 Cabri…	schutzen
-jugular	欧斯洛扼喉	Ocelot Jugular	轿车	常规	standard	standard	1	28550	modern	AWD	661	394	6.5/7.3/5.8/4.5/3	Jaguar XE SV Project 8	jugular
-carbonizzare	古罗帝汗血宝马	Grotti Carbonizzare	跑车	常规	standard	advanced	1	28300	modern	RWD	657	236	6.3/7.1/6/3.6/3	V12 Zagato rear, Nissan GT-R, F…	carbonizzare
-driveshaft-banshee	《传动轴》女妖	Bravado DriveShaft Banshee	跑车	特色	standard	unknown	1		advanced	RWD	657	743	7.3/7.4/5.2/6.9/3.4	Dodge Viper	gfa2rsa8
-bareback-cypher	裸露塞弗	Übermacht Bareback Cypher	轿跑车	特色	standard	unknown	1		modern	RWD	656	574	7.2/7.8/4.9/5.7/3	BMW M2 (F87) with some design c…	y47bv47r
-dwnplys-schutzen	D调的速神	Benefactor DWNPLY's Schutzen	轿跑车	特色	standard	unknown	1		advanced	RWD	656	329	6.6/7.1/5.8/4.2/3	Vision Mercedes-Maybach 6 Cabri…	yy4xtraw
-twinstripe-vigero	双条纹活力够	Declasse Twinstripe Vigero	肌肉车	特色	standard	unknown	1		modern	RWD	656	219	7.1/7.1/5.6/3.4/3	Chevrolet Camaro Gen VI	zs3ct1w0
-queen-bee-paragon	蜂后帕拉贡	Ascot Queen Bee Paragon	轿跑车	特色	standard	unknown	1		advanced	AWD	654	316	6.2/7.2/5.9/3.9/3	2018 Bentley Continental GT	e01hvaft
-chameleon-elegy	变色龙挽歌	Annis Chameleon Elegy	轿跑车	特色	standard	unknown	1		modern	AWD	652	295	6.9/7.8/4.8/3.9/3	Nissan Skyline GT-R	tdn42f4t
-paragon	阿斯科帕拉贡	Ascot Paragon	轿跑车	常规	standard	advanced	1	31400	modern	AWD	650	316	6.2/7.2/5.8/3.9/3	2018 Bentley Continental GT	a3hxq38g
-esskey	普林西比爱时吉	Principe Esskey	运动摩托车	常规	standard	none	1	4250	none	RWD	649	188	5.7/6.8/6.5/3.1/4	Ducati Scrambler	esskey
-comet-88	菲斯特陆上彗星 '88	Pfister Comet '88	跑车	常规	standard	advanced	1	34250	none	RWD	640	279	6.1/6.4/6.5/4/3.7	Rauh-Welt Porsche 911 930	comet-88
-lagoon-schafter	泻湖莎夫特	Benefactor Lagoon Schafter	轿车	特色	standard	unknown	1		modern	RWD	639	278	7.6/7.5/4.5/3.9/3	Mercedes-Benz C Class (W205)	wm1eh4zr
-blue-drake-penumbra	蓝色德雷克半影使者	Maibatsu Blue Drake Penumbra	轿跑车	特色	standard	unknown	1		none	FWD	637	155	6.3/6.9/5.7/2.6/3	2nd Generation Mitsubishi Eclip…	hhxm0be6
-raiden	旋风雷电	Coil Raiden	轿车	常规	standard	standard	1	27750	modern	AWD	636	445	6.7/7.7/4.7/4.5/3	Tesla Model S	raiden
-growler	菲斯特嚎叫者	Pfister Growler	跑车	常规	standard	standard	1	29450	modern	RWD	635	280	5.5/6.3/6.8/3.9/3	Porsche 718 Cayman	growler
-murica-dominator	老美公路霸者	Vapid Murica Dominator	肌肉车	特色	standard	unknown	1		modern	RWD	635	219	6.5/7/5.5/2.8/3	Ford Mustang SVT Cobra R (New E…	v1vk236y
-firebug-dominator	火虫公路霸者	Vapid Firebug Dominator	肌肉车	特色	standard	none	1	2950	none	RWD	632	305	6.5/7.2/5.2/4.1/3	Ford Mustang	zthy8e8w
-dominator-gt	威皮公路霸者GT	Vapid Dominator GT	肌肉车	常规	standard	standard	1	10750	modern	RWD	631	283	6.3/6.8/5.7/3.9/3	2018-2023 Ford Mustang Converti…	dominator-gt
-vigero-zx-convertible	绝致活力够ZX敞篷版	Declasse Vigero ZX Convertible	肌肉车	常规	standard	advanced	1	28750	modern	RWD	627	272	6.6/6.8/5.4/3.9/3	Chevrolet Camaro Gen VI	vigero-zx-convertible
-darkling-dominator	暗灵公路霸者	Vapid Darkling Dominator	肌肉车	特色	standard	unknown	1		modern	RWD	626	280	6.7/7.3/4.9/3.9/3	Ford Mustang SVT Cobra R (New E…	q2chj96a
-buttermilk-comet-retro	酪乳陆上彗星怀旧版	Pfister Buttermilk Comet Retro	跑车	特色	standard	unknown	1		advanced	RWD	625	379	6.2/6.4/6.1/4.6/3	Rauh-Welt Porsche 911 930	cbkmv5y4
-charred-toros	焦黑奔牛	Pegassi Charred Toros	SUV	特色	standard	none	1	8950	advanced	AWD	623	525	6.8/7.9/4.1/5.2/3	Lamborghini Urus, Lamborghini A…	sred404t
-cypher	绝品塞弗	Übermacht Cypher	轿跑车	常规	standard	standard	1	23000	modern	RWD	622	369	6.5/7.2/4.9/4.5/3	BMW M2 (F87) with some design c…	cypher
-coquette	非凡艳妇	Invetero Coquette	跑车	常规	standard	standard	1	24000	none	RWD	621	272	6.1/6.8/5.5/3.9/3	Corvette C7, 2014 Corvette Stin…	coquette
-v-str	亚班尼V-STR	Albany V-STR	轿车	常规	standard	standard	1	14750	modern	RWD	616	373	7/7.2/4.5/4.5/3	2019 Cadillac CTS-V	v-str
-bubblegum-growler	泡泡糖嚎叫者	Pfister Bubblegum Growler	跑车	特色	standard	unknown	1		advanced	RWD	616	274	5.4/6.1/6.5/3.8/3	Porsche 718 Cayman	zb5t3fnk
-pacific-manchez	太平洋曼切兹	Maibatsu Pacific Manchez	越野摩托	特色	standard	unknown	1		none	RWD	616	134	5.2/7.5/5.2/2.5/4	500cc KTM	zs6bzk96
-vanessas-growler	凡妮莎的嚎叫者	Pfister Vanessa's Growler	跑车	特色	standard	unknown	1		advanced	RWD	616	274	5.4/6.1/6.5/3.8/3	Porsche 718 Cayman	wwe9xy4z
-driveshaft-sovereign	《传动轴》君主	Western DriveShaft Sovereign	Chopper 摩托	特色	standard	unknown	1		none	RWD	615	202	6.1/6.4/5.8/3.3/4	Harley Davidson Road King	nq00pdr1
-thicc-esskey	丰满爱时吉	Principe Thicc Esskey	运动摩托车	特色	standard	unknown	1		none	RWD	614	745	5.6/6.8/5.7/7.1/4	Ducati Scrambler	xr7sga4z
-banshee	冒险家女妖	Bravado Banshee	跑车	常规	standard	standard	1	24500	modern	RWD	611	279	6/6.3/5.8/3.8/3	Dodge Viper	gdyeg1mf
-blood-fever-sovereign	血液狂热君主	Western Blood Fever Sovereign	Chopper 摩托	特色	standard	unknown	1		none	RWD	611	199	5.9/6.3/5.8/3.3/4	Harley Davidson Road King	a68wepc8
-bourbon-windsor	波本温莎	Buckingham Bourbon Windsor	轿跑车	特色	standard	none	1	9500	advanced	RWD	607	389	7.3/7.3/4/4.6/4.8	Rolls-Royce Ghost & Rolls-Royce…	z4c9qyb7
-kinetic-dominator	力场公路霸者	Vapid Kinetic Dominator	肌肉车	特色	standard	unknown	1		modern	RWD	607	279	6.4/7/4.9/3.9/3	Ford Mustang SVT Cobra R (New E…	b9pr5fkc
-lustrous-toros	光泽动人奔牛	Pegassi Lustrous Toros	SUV	特色	standard	advanced	1	29900	advanced	AWD	604	396	6/7.1/4.8/4.5/3	Lamborghini Urus, Lamborghini A…	xtex1xey
-freddies-dubsta	弗雷迪的迪布达	Benefactor Freddie's Dubsta	SUV	特色	standard	unknown	1		modern	AWD	603	494	6.5/7.6/3.9/5/3	Mercedes-Benz G-Class	mhgb019d
-pharaoh-sanchez	法老桑切斯	Maibatsu Pharaoh Sanchez	越野摩托	特色	standard	unknown	1		none	RWD	603	129	5/7.3/5.2/2.4/4	2006-2009 Yamaha YZ450F, 2007 K…	x10wh744
-royal-sanchez	皇家桑切斯	Maibatsu Royal Sanchez	越野摩托	特色	standard	unknown	1		none	RWD	603	129	5/7.3/5.2/2.4/4	2006-2009 Yamaha YZ450F, 2007 K…	be3482gb
-emerald-zombie-bobber	翡翠鞭尸者	Western Emerald Zombie Bobber	Chopper 摩托	特色	standard	unknown	1		none	RWD	599	211	5.5/6.6/5.5/3.3/4	Bobber variant of Harley Davids…	c957kmjd
-malibu-zombie-bobber	马里布鞭尸者	Western Malibu Zombie Bobber	Chopper 摩托	特色	standard	unknown	1		none	RWD	598	214	5.7/6.4/5.5/3.3/4	Bobber variant of Harley Davids…	wax13b89
-toros	佩嘉西奔牛	Pegassi Toros	SUV	常规	standard	advanced	1	29900	modern	AWD	594	472	6/7/4.6/5.1/3	Lamborghini Urus, Lamborghini A…	toros
-windsor-drop	白金汉温莎敞篷版	Buckingham Windsor Drop	轿跑车	常规	standard	advanced	1	31650	modern	RWD	590	366	6/6.9/4.7/4.3/3	Rolls-Royce Ghost & Rolls-Royce…	windsor-drop
-searing-zombie-bobber	灼热鞭尸者	Western Searing Zombie Bobber	Chopper 摩托	特色	standard	none	1	3750	none	RWD	590	213	5.6/6.3/5.5/3.3/4	Bobber variant of Harley Davids…	vgpdg5xe
-gilf-windsor	熟妇温莎	Buckingham GILF Windsor	轿跑车	特色	standard	unknown	1		advanced	RWD	589	372	6/6.9/4.6/4.4/3	Rolls-Royce Ghost & Rolls-Royce…	yydwxgn3
-gold-scarab-windsor	金甲虫温莎	Buckingham Gold Scarab Windsor	轿跑车	特色	standard	unknown	1		advanced	RWD	588	369	6/6.9/4.6/4.3/3	Rolls-Royce Ghost & Rolls-Royce…	nyqwe3jc
-oxygen-zombie-bobber	氧气鞭尸者	Western Oxygen Zombie Bobber	Chopper 摩托	特色	standard	unknown	1	12500	none	RWD	585	207	5.4/6.3/5.5/3.3/4	Bobber variant of Harley Davids…	rpkvmp7q
-rampant-stallion	狂暴种马	Classique Rampant Stallion	肌肉车	特色	standard	unknown	1		modern	RWD	585	229	6.8/7.2/3.9/3.4/3	68 - '69 & '70 - '71 Oldsmobile…	fn17f7ar
-audacity-sanchez	大胆城桑切斯	Maibatsu AudaCity Sanchez	越野摩托	特色	standard	unknown	1		none	RWD	581	774	4.7/6.9/5.2/7.7/4	2006-2009 Yamaha YZ450F, 2007 K…	
-fatstaks-dubsta	多金迪布达	Benefactor Fatstaks Dubsta	SUV	特色	standard	unknown	1		modern	AWD	581	416	6.2/7.2/4/4.4/3	Mercedes-Benz G-Class	dkgv598m
-vectre	皇霸天韦柯特	Emperor Vectre	轿跑车	常规	standard	standard	1	14750	modern	RWD	579	345	5.6/6.5/5.1/4.5/3	Lexus RC F	vectre
-cultist-nightblade	邪教分子夜刃	Western Cultist Nightblade	Chopper 摩托	特色	standard	unknown	1		none	RWD	579	108	4.5/6/6.1/2.2/4	Harley Davidson Night Rod Speci…	hcrcd7s1
-diamond-jubilee	钻石吉伯力	Buckingham Diamond Jubilee	SUV	特色	standard	advanced	1	34900	advanced	AWD	577	383	5.9/6.8/4.5/4.5/3	Rolls-Royce Cullinan	cnz6vxwt
-pink-licorice-astron	粉色甘草宇航	Pfister Pink Licorice Astron	SUV	特色	standard	unknown	1		modern	AWD	577	353	5.3/6.5/5.1/4.5/3	Porsche Macan	tvy0b5bz
-tropical-manchez	热带曼切兹	Maibatsu Tropical Manchez	越野摩托	特色	standard	none	1	800	none	RWD	577	771	4.7/6.8/5.2/7.7/4	500cc KTM	s5nc8z82
-8f-drafter	奥北8F尾随者	Obey 8F Drafter	轿跑车	常规	standard	standard	1	18650	modern	AWD	576	370	5.3/6.6/5/4.5/3	2018 Audi RS5 Coupe	8f-drafter
-astron	菲斯特宇航	Pfister Astron	SUV	常规	standard	standard	1	15500	modern	AWD	576	352	5.3/6.5/5.1/4.5/3	Porsche Macan	astron
-sandblasted-cliffhanger	喷砂高潮	Western Sandblasted Cliffhanger	越野摩托	特色	standard	unknown	1		none	RWD	574	744	5.3/6.2/5.4/7.7/4	Harley Davidson XR-750	
-peacock-sovereign	孔雀君主	Western Peacock Sovereign	Chopper 摩托	特色	standard	unknown	1		none	RWD	573	186	4.9/5.9/5.8/3.1/4	Harley Davidson Road King	pr7jdpev
-schafter-v12	贝飞特莎夫特V12	Benefactor Schafter V12	跑车	常规	standard	standard	1	10650	modern	RWD	571	376	6/6.6/4.5/4.5/3	Brabus E V12	schafter-v12
-obsidian-sovereign	黑曜君主	Western Obsidian Sovereign	Chopper 摩托	特色	standard	unknown	1		none	RWD	571	186	4.9/5.8/5.8/3.1/4	Harley Davidson Road King	k8ynakxw
-elegy-90	爱尼仕挽歌 '90	Annis Elegy '90	轿跑车	常规	standard	standard	1	14250	none	AWD	568	285	5.5/6.4/4.9/3.9/3	Nissan Skyline GT-R	elegy-90
-venturas-blvd-elegy	文加斯大道挽歌	Annis Venturas BLVD Elegy	轿跑车	特色	standard	unknown	1		none	AWD	568	285	7.6/8.6/6.8/4/3.7	Nissan Skyline GT-R	gb_standout-vehicle-223
-nightblade	西部夜刃	Western Nightblade	Chopper 摩托	常规	standard	none	1	9250	none	RWD	560	176	4.4/5.9/5.8/3/4	Harley Davidson Night Rod Speci…	f6k20812
-bloodbath-phoenix	浴血不死鸟	Imponte Bloodbath Phoenix	肌肉车	特色	standard	none	1	3550	modern	RWD	560	402	6.2/6.7/3.9/4.8/3	Chevy Camaro, Pontiac Firebird …	xrg2984j
-buffalo-19	冒险家猛牛 '19	Bravado Buffalo '19	轿车	常规	standard	standard	1	11250	modern	RWD	557	358	5.5/6.4/4.7/4.4/3	2015 Dodge Charger	buffalo-19
-magma-cliffhanger	岩浆高潮	Western Magma Cliffhanger	越野摩托	特色	standard	none	1	9400	none	RWD	556	728	4.9/5.9/5.4/7.7/4	Harley Davidson XR-750	xmw2p34d
-cliffhanger-72	西部高潮 '72	Western Cliffhanger '72	越野摩托	常规	standard	none	1	9400	none	RWD	554	726	4.9/5.8/5.4/7.7/4	Harley Davidson XR-750	cliffhanger-72
-jackals-sanchez	胡狼桑切斯	Maibatsu Jackals Sanchez	越野摩托	特色	standard	unknown	1		none	RWD	553	747	4.2/6.5/5.2/7.7/4	2006-2009 Yamaha YZ450F, 2007 K…	adk64rwa
-dominator-asp	威皮公路霸者ASP	Vapid Dominator ASP	肌肉车	常规	standard	standard	1	11250	none	RWD	552	337	5.7/6.2/4.6/4.4/3	Ford Mustang SVT Cobra R (New E…	dominator-asp
-schyster-pmp-700	赛乐斯特PMP 700	Schyster PMP 700	轿车	常规	standard	standard	1	5400	none	RWD	551	353	5.8/6.4/4.3/4.5/3	Second-generation Chrysler 300 …	schyster-pmp-700
-caliente-picador	火辣斗牛士	Declasse Caliente Picador	肌肉车	特色	standard	none	1	2950	modern	RWD	549	369	6.6/6.7/3.5/4.4/3	Chevrolet El Camino	za56g5s9
-memorial-sanchez	纪念款桑切斯	Maibatsu Memorial Sanchez	越野摩托	特色	standard	unknown	1		none	RWD	548	739	4.2/6.3/5.2/7.7/4	2006-2009 Yamaha YZ450F, 2007 K…	gtc097bs
-sals-chino	萨尔的奇诺	Dundreary Sal's Chino	肌肉车	特色	standard	unknown	1		modern	RWD	544	208	6/6.6/3.8/2.5/3	1965 Lincoln Continental, 1965 …	c8wvpjdk
-emancipator-stallion	解放者种马	Classique Emancipator Stallion	肌肉车	特色	standard	none	1	10650	modern	RWD	541	364	6.3/6.4/3.8/4.5/5	68 - '69 & '70 - '71 Oldsmobile…	k903xd6f
-pink-sunset-baller	粉色日落行者	Gallivanter Pink Sunset Baller	SUV	特色	standard	unknown	1		none	AWD	541	353	5.1/6.2/4.6/4.5/3	Range Rover Evoque/Range Rover …	sfmvrszg
-spiderweb-coquette	蛛网艳妇	Invetero Spiderweb Coquette	肌肉车	特色	standard	unknown	1		modern	RWD	541	375	6.8/6.6/3.3/4.4/3	Chevrolet Corvette C2	epr8dmvy
-baller-st-d	悠游行者ST-D	Gallivanter Baller ST-D	SUV	常规	standard	standard	1	27600	modern	AWD	540	441	5.3/6.4/4.2/5/3	Fifth-generation Range Rover (L…	baller-st-d
-big-shot-baller-std	大人物行者STD	Gallivanter Big Shot Baller-STD	SUV	特色	standard	unknown	1		modern	AWD	540	439	5.3/6.4/4.2/5/3	Fifth-generation Range Rover (L…	m3d19hx2
-anarchist-dominator	无政府主义者公路霸者	Vapid Anarchist Dominator	肌肉车	特色	standard	unknown	1		none	RWD	539	126	5.9/6.4/3.9/2.4/3	Ford Mustang (1st Gen)	akq74p38
-jubilee	白金汉吉伯力	Buckingham Jubilee	SUV	常规	standard	advanced	1	34900	modern	AWD	538	440	5.4/6.1/4.4/5.1/3	Rolls-Royce Cullinan	jubilee
-dominator	威皮公路霸者	Vapid Dominator	肌肉车	常规	standard	none	1	9900	none	RWD	537	275	5.6/6/4.4/3.9/3	Ford Mustang	dominator
-cherry-bomb-chino	樱桃炸弹奇诺	Dundreary Cherry Bomb Chino	肌肉车	特色	standard	none	1	5300	modern	RWD	537	357	6/6.6/3.6/4.2/3	1965 Lincoln Continental, 1965 …	yqryamvp
-smuggler-caracara	走私贩卡拉卡拉	Vapid Smuggler Caracara	皮卡	特色	standard	none	1	5550	modern	AWD	537	814	5.9/7.3/3/7.6/4.2	2nd gen Ford F-150 Raptor (P552)	xc49rszr
-dirt-rocket-zombie-bobber	尘土火箭鞭尸者	Western Dirt Rocket Zombie Bobber	Chopper 摩托	特色	standard	unknown	1		none	RWD	534	702	4.8/6/4.8/7.1/4	Bobber variant of Harley Davids…	n50csvg1
-turbo-ruiner	涡轮增压灭世暴徒	Imponte Turbo Ruiner	轿跑车	特色	standard	unknown	1		none	RWD	534	376	5.9/6.4/3.8/4.4/3	Pontiac Trans Am/Chevrolet Cama…	xy8q1r1v
-baller	悠游行者	Gallivanter Baller	SUV	常规	standard	standard	1	10000	modern	AWD	533	423	5.1/6.2/4.4/5/3	Range Rover Evoque/Range Rover …	baller
-moses-sultan	摩西的王者	Emperor Moses' Sultan	跑车	特色	standard	unknown	1		none	AWD	533	352	4.9/6.1/4.6/4.5/3	Lexus IS, Mitsubishi Lancer Evo…	gb_standout-vehicle-200
-drifter-elegy	漂移手挽歌	Annis Drifter Elegy	轿跑车	特色	standard	standard	1	14250	modern	AWD	532	114	7.1/7/2.4/2.2/3.7	Nissan Skyline GT-R	esgpbazn
-driveshaft-gauntlet	《传动轴》铁腕	Bravado DriveShaft Gauntlet	肌肉车	特色	standard	unknown	1		modern	RWD	532	272	6.3/6.3/3.7/3.9/3	First generation Dodge Challeng…	bhhy0t4y
-revenant-gauntlet	亡魂铁腕	Bravado Revenant Gauntlet	肌肉车	特色	standard	unknown	1		modern	RWD	532	270	6.3/6.2/3.7/3.9/3	First generation Dodge Challeng…	xbxnbf1t
-sultan	皇霸天王者	Emperor Sultan	跑车	常规	standard	none	1	5400	none	AWD	528	352	4.9/6.1/4.4/4.5/3	Lexus IS, Mitsubishi Lancer Evo…	sultan
-zombie-bobber	西部鞭尸者	Western Zombie Bobber	Chopper 摩托	常规	standard	advanced	1	12500	none	RWD	526	164	4.4/5.3/5.5/2.9/4	Bobber variant of Harley Davids…	zombie-bobber
-oubliette-coquette	地牢艳妇	Invetero Oubliette Coquette	肌肉车	特色	standard	unknown	1		modern	RWD	525	368	6.5/6.3/3.3/4.4/3	Chevrolet Corvette C2	kb13s644
-sanchez	麦霸子桑切斯	Maibatsu Sanchez	越野摩托	常规	standard	none	1	3950	none	RWD	524	715	3.9/5.9/5.2/7.7/4	2006-2009 Yamaha YZ450F, 2007 K…	sanchez
-berserker-sanchez	狂战士桑切斯	Maibatsu Berserker Sanchez	越野摩托	特色	standard	unknown	1		none	RWD	524	715	3.9/5.9/5.2/7.7/4	2006-2009 Yamaha YZ450F, 2007 K…	gb_standout-vehicle-175
-highwayman-sanchez	响马桑切斯	Maibatsu Highwayman Sanchez	越野摩托	特色	standard	unknown	1		none	RWD	524	715	3.9/5.9/5.2/7.7/4	2006-2009 Yamaha YZ450F, 2007 K…	
-sunset-sanchez	日落桑切斯	Maibatsu Sunset Sanchez	越野摩托	特色	standard	unknown	1		none	RWD	523	728	3.9/5.9/5.2/8.1/4	2006-2009 Yamaha YZ450F, 2007 K…	q4mqgjez
-cheshire-rebel	柴郡叛逆男女	Karin Cheshire Rebel	皮卡	特色	standard	unknown	1		none	AWD	522	428	5.4/5.9/4.3/5.4/5	Toyota Hilux	qnms1tb9
-manchez	麦霸子曼切兹	Maibatsu Manchez	越野摩托	常规	standard	none	1	2700	none	RWD	521	712	3.9/5.8/5.2/7.7/4	500cc KTM	manchez
-myways-manchez	自我之路曼切兹	Maibatsu MyWays Manchez	越野摩托	特色	standard	none	1	2700	none	RWD	521	712	3.9/5.8/5.2/7.7/4	500cc KTM	xj8vmq51
-flipside-enduro	翻面恩斗罗	Dinka Flipside Enduro	越野摩托	特色	standard	unknown	1		none	RWD	519	706	3.9/5.7/5.2/7.6/4	Honda XL350, XR500 & CB Series	gb_standout-vehicle-303
-tailgater-s	奥北密探S	Obey Tailgater S	轿车	常规	standard	none	1	7650	none	RWD	516	344	4.8/5.9/4.4/4.5/3	Audi RS3 Sedan	tailgater-s
-ahol-blista	Ahol旅行家	Dinka Ahol Blista	轿跑车	特色	standard	unknown	1		none	FWD	516	310	5.6/6/3.9/4.2/3	Honda CRX 1st Gen	bse3abpd
-hermes-50	亚班尼赫耳墨斯 '50	Albany Hermes '50	肌肉车	常规	standard	standard	1	21650	none	RWD	515	346	5.5/6.1/3.8/4.5/3	Mercury Eight (1949)	
-cuban-hermes	古巴赫耳墨斯	Albany Cuban Hermes	肌肉车	特色	standard	standard	1	21650	modern	RWD	515	347	5.5/6.1/3.8/4.5/3	Mercury Eight (1949)	gb_standout-vehicle-298
-black-moth-kamacho	黑蛾卡马乔	Canis Black Moth Kamacho	SUV	特色	standard	none	1	6700	modern	AWD	514	814	5.4/6.9/3/8.3/3.7	Jeep Crew Chief 715 concept	bpkb5941
-soaring-phoenix	翱翔不死鸟	Imponte Soaring Phoenix	肌肉车	特色	standard	unknown	1		modern	RWD	513	275	5.8/6.3/3.4/3.8/3	Chevy Camaro, Pontiac Firebird …	tmx63ct4
-penumbra	麦霸子半影使者	Maibatsu Penumbra	轿跑车	常规	standard	none	1	4250	none	FWD	512	331	5.3/5.7/4.2/4.3/3	Mitsubishi Eclipse, Audi TT	penumbra
-apocalypse-stallion	末日种马	Classique Apocalypse Stallion	肌肉车	特色	standard	unknown	1		modern	RWD	512	702	6/6.4/3.2/6.9/3.7	68 - '69 & '70 - '71 Oldsmobile…	cbq1vvvv
-party-girl-penumbra	派对女郎半影使者	Maibatsu Party Girl Penumbra	轿跑车	特色	standard	unknown	1		none	FWD	512	331	5.3/5.7/4.2/4.3/3	Mitsubishi Eclipse, Audi TT	rpazbqp2
-princess-jubilee	公主吉伯力	Buckingham Princess Jubilee	SUV	特色	standard	unknown	1		advanced	AWD	512	663	5.1/6/4.1/6.7/3	Rolls-Royce Cullinan	vhea2165
-sugoi	丁卡斯国一	Dinka Sugoi	轿车	常规	standard	standard	1	11650	modern	FWD	511	317	5/5.8/4.3/4.3/3	Honda Civic Type R FK8	sugoi
-monarch-avarus	帝王阿瓦鲁斯	LCC Monarch Avarus	Chopper 摩托	特色	standard	none	1	2100	none	RWD	511	169	4.9/5.4/4.8/3.1/4	Generica mostly-naked chopper	hcmk3gbp
-fathom-fr36	深水FR36	Fathom FR36	轿跑车	常规	standard	none	1	3650	none	RWD	510	321	5.3/5.8/4.2/4.5/3	Infiniti G35 (V35)	fathom-fr36
-rebla-gts	绝品瑞巴GTS	Übermacht Rebla GTS	SUV	常规	standard	standard	1	19150	modern	AWD	510	404	4.7/5.8/4.5/5/3	Fourth generation BMW X5	rebla-gts
-hellraiser-avarus	混世魔王阿瓦鲁斯	LCC Hellraiser Avarus	Chopper 摩托	特色	standard	unknown	1		none	RWD	509	175	4.6/5.5/4.8/3.1/4	Generica mostly-naked chopper	pycbp72e
-lowline	威皮矮牛	Vapid Lowline	轿车	常规	standard	standard	1	4750	none	AWD	508	318	4.8/5.6/4.5/4.4/3	2013-2019 Ford Taurus	lowline
-sludge-wraith-injection	淤泥怨灵沙丘征服者	BF Sludge Wraith Injection	越野车	特色	standard	none	1	4650	none	RWD	508	765	5.2/6.2/3.7/7.9/3	VW "Baja Bugs"	jwrd9bdq
-schafter-s	贝飞特莎夫特S	Benefactor Schafter S	轿车	常规	standard	standard	1	12150	modern	RWD	507	330	4.8/5.7/4.4/4.5/3	Mercedes-Benz C Class (W205)	schafter-s
-battler-picador	战士斗牛士	Declasse Battler Picador	肌肉车	特色	standard	unknown	1		modern	RWD	506	329	5.8/5.5/4/4.4/3.7	Chevrolet El Camino	ekabbeh9
-injection-73	毕福沙丘征服者 '73	BF Injection '73	越野车	常规	standard	none	1	4650	none	RWD	505	676	5/6/3.9/7.3/3	VW "Baja Bugs"	injection-73
-penumbra-ff-97	麦霸子半影使者FF '97	Maibatsu Penumbra FF '97	轿跑车	常规	standard	standard	1	6750	none	FWD	504	314	5.1/5.5/4.4/4.3/3	2nd Generation Mitsubishi Eclip…	penumbra-ff-97
-diy-chavos	DIY查沃斯	Dinka DIY Chavos	轿车	特色	standard	unknown	1		none	FWD	504	315	5.4/5.8/3.9/4.2/3	Honda Accord (10th Gen)	agap4vfd
-cavalcade-xl	亚班尼骑兵XL	Albany Cavalcade XL	SUV	常规	standard	standard	1	28250	modern	AWD	503	409	4.7/5.8/4.2/5/3	2023 Cadillac Escalade-V	cavalcade-xl
-intruder	卡林入侵者	Karin Intruder	轿车	常规	standard	none	1	2750	none	RWD	503	353	5.5/5.8/3.8/4.5/3	Infiniti Q45/I30	intruder
-booty-bang-cavalcade	顶尻骑兵	Albany Booty Bang Cavalcade	SUV	特色	standard	unknown	1		modern	AWD	503	332	4.7/5.8/4.2/4.3/3	2023 Cadillac Escalade-V	eh3qsbr1
-narcos-cavalcade	篮枭骑兵	Albany Narcos Cavalcade	SUV	特色	standard	standard	1	28250	modern	AWD	503	332	4.7/5.8/4.2/4.3/3	2023 Cadillac Escalade-V	v3wy8j3n
-verdant-buccaneer	青翠风流海盗	Albany Verdant Buccaneer	肌肉车	特色	standard	none	1	2800	none	RWD	501	360	5.7/6.3/3.2/4.5/3	Ford Fairlane, Buick Riviera	j3nbvxa3
-animus	奥北安尼姆斯	Obey Animus	轿车	常规	standard	none	1	8650	none	AWD	499	333	4.6/5.6/4.4/4.4/3	Audi A7 RS7 (2nd Gen)	animus
-seafoam-picador	海沫斗牛士	Declasse Seafoam Picador	肌肉车	特色	standard	unknown	1		modern	RWD	499	333	6/5.8/3.4/4.4/3	Chevrolet El Camino	rz1q5gf3
-buffalo-07	冒险家猛牛 '07	Bravado Buffalo '07	轿车	常规	standard	none	1	8000	none	RWD	497	330	5.2/5.4/4.3/4.5/3	Dodge Charger	buffalo-07
-chavos-xs	丁卡查沃斯XS	Dinka Chavos XS	轿车	常规	standard	standard	1	4000	none	FWD	497	315	5.2/5.7/3.9/4.2/3	Honda Accord (10th Gen)	chavos-xs
-blood-moon-bandito	血月匪徒	BF Blood Moon Bandito	越野车	特色	standard	none	1	4750	none	RWD	497	755	3.9/6.8/3.5/7.6/3.5		tct93ghd
-stallion-68	卡拉斯科种马 '68	Classique Stallion '68	肌肉车	常规	standard	standard	1	10650	none	RWD	492	323	5.5/5.7/3.7/4.5/3	68 - '69 & '70 - '71 Oldsmobile…	stallion-68
-rauls-coquette-classic	拉乌尔的艳妇经典版	Invetero Raul's Coquette Classic	肌肉车	特色	standard	unknown	1		modern	RWD	492	362	5.9/5.8/3.3/4.4/3	Chevrolet Corvette C2	
-ghosts-exposed-parkland	幽灵曝光乐园	Declasse Ghosts Exposed Parkland	轿车	特色	standard	none	1	10500	none	RWD	489	189	4.8/5.1/4.6/2.9/3	Buick Estate (1971-1976)	p2ykjjgc
-gunrunner-kamacho	军火走私贩卡马乔	Canis Gunrunner Kamacho	SUV	特色	standard	none	1	6700	modern	AWD	489	727	5/6.2/3.3/7.2/5.4	Jeep Crew Chief 715 concept	dkwyg1g7
-trash-rebel	垃圾叛逆男女	Karin Trash Rebel	皮卡	特色	standard	unknown	1		none	AWD	489	389	4.9/5.3/4.3/5.3/4.7	Toyota Hilux	qsb9pda0
-coquette-64	非凡艳妇 '64	Invetero Coquette '64	肌肉车	常规	standard	standard	1	29150	none	RWD	488	354	5.9/5.7/3.3/4.4/3	Chevrolet Corvette C2	coquette-64
-apoc	绝品APOC	Übermacht APOC	轿跑车	常规	standard	standard	1	6000	none	RWD	488	292	4.8/5.4/4.3/4.1/3	BMW M6 E63	apoc
-glitterbomb-apoc	闪光弹APOC	Übermacht Glitterbomb APOC	轿跑车	特色	standard	unknown	1		none	RWD	488	292	4.8/5.4/4.3/4.1/3	BMW M6 E63	g2ema8da
-feroci-98	卡林超速 '98	Karin Feroci '98	轿车	常规	standard	none	1	3150	none	RWD	487	336	5/5.4/4/4.5/3	Lexus GS 300 (First-generation)	feroci-98
-marthas-vamos	玛莎的瓦魔狮	Declasse Martha's Vamos	肌肉车	特色	standard	none	1	1800	none	RWD	487	318	5.7/5.8/3.3/4.4/3	Chevrolet Nova	j76paf8w
-citrus-ganado	柑橘劲牛	Vapid Citrus Ganado	肌肉车	特色	standard	unknown	1		none	RWD	483	263	5/5.7/3.6/3.9/3	1970 Ford Ranchero and 1969–197…	tw065hrn
-dominator-65	威皮公路霸者 '65	Vapid Dominator '65	肌肉车	常规	standard	none	1	6900	none	RWD	481	343	5.1/5.6/3.7/4.5/3	Ford Mustang (1st Gen)	dominator-65
-red-queen-dubsta	红皇后迪布达	Benefactor Red Queen Dubsta	SUV	特色	standard	unknown	1		modern	AWD	480	399	4.7/5.5/3.9/5/3	Mercedes-Benz G-Class	ahbg11v4
-dubsta	贝飞特迪布达	Benefactor Dubsta	SUV	常规	standard	standard	1	20750	none	AWD	479	398	4.7/5.5/3.9/5/3	Mercedes-Benz G-Class	dubsta
-gilded-dubsta	镀金迪布达	Benefactor Gilded Dubsta	SUV	特色	standard	unknown	1		modern	AWD	479	398	4.7/5.5/3.9/5/3	Mercedes-Benz G-Class	wa8eqx1w
-gresley-xt	冒险家情欲猎手XT	Bravado Gresley XT	SUV	常规	standard	standard	1	14500	modern	AWD	476	391	4.3/5.6/4/4.9/3	Dodge Durango (3rd Gen)	gresley-xt
-teniente-manana	中尉明日之星	Albany Teniente Manana	肌肉车	特色	standard	standard	1	1450	none	RWD	475	182	4.8/5.2/4/2.6/3	Buick LeSabre, Cadillac Eldorado	ywpk2tn8
-xls	贝飞特XLS	Benefactor XLS	SUV	常规	standard	standard	1	16000	modern	AWD	474	376	4.4/5.3/4.2/4.8/3	Mercedes GL Class, BMW X5	xls
-riata	威皮利雅塔	Vapid Riata	皮卡	常规	standard	standard	1	11250	modern	AWD	474	631	4.4/5.7/3.8/6.6/3		
-bullion-gauntlet	金条铁腕	Bravado Bullion Gauntlet	肌肉车	特色	standard	unknown	1		modern	RWD	474	334	5.5/5.3/3.6/4.5/3	First generation Dodge Challeng…	
-jackals-caracara	胡狼卡拉卡拉	Vapid Jackals Caracara	皮卡	特色	standard	unknown	1		modern	AWD	473	656	4.9/5.9/3.3/6.7/3	2nd gen Ford F-150 Raptor (P552)	mqx5a51d
-impaler-20	绝致刺刑官 '20	Declasse Impaler '20	轿车	常规	standard	none	1	5400	none	FWD	467	312	4.6/5.3/3.9/4.3/3	Chevrolet Impala (10th Gen)	impaler-20
-aleutian	威皮阿留申	Vapid Aleutian	SUV	常规	standard	none	1	8150	none	AWD	467	367	4.3/5.1/4.3/4.8/3	Fourth generation Ford Expediti…	aleutian
-truth-justice-caracara	真相与正义卡拉卡拉	Vapid Truth & Justice Caracara	皮卡	特色	standard	none	1	5550	modern	AWD	467	777	5/6.1/2.9/8.4/6.3	2nd gen Ford F-150 Raptor (P552)	qpaxdrfy
-transient	威拉德瞬息	Willard Transient	轿车	常规	standard	none	1	7150	none		465	312	4.8/5.2/3.9/4.3/3	Buick Regal (6th Gen)	transient
-blazin-phoenix	烈焰不死鸟	Imponte Blazin' Phoenix	肌肉车	特色	standard	unknown	1		modern	RWD	464	259	5/5.5/3.4/3.8/3	Chevy Camaro, Pontiac Firebird …	cpzacbcw
-gauntlet-custom-69	冒险家铁腕改装版 '69	Bravado Gauntlet Custom '69	肌肉车	常规	standard	standard	1	23750	none	RWD	463	201	5.4/5/3.6/3.4/3	First generation Dodge Challeng…	gauntlet-custom-69
-getaway-grouse	脱身松鸡	Willard Getaway Grouse	轿车	特色	standard	unknown	1		none	FWD	463	312	4.9/5.3/3.7/4.5/3.8	Buick Skylark (6th Gen)	nvzvkn14
-sentinel-85	绝品卫士 '85	Übermacht Sentinel '85	跑车	常规	standard	none	1	6000	none	RWD	460	256	4.7/4.9/4.2/3.7/3	BMW E30 M3	sentinel-85
-busted-cheater-rebel	被抓包的出轨者叛逆男女	Karin Busted Cheater Rebel	皮卡	特色	standard	none	1	6750	none	AWD	460	639	4.6/5.7/3.4/6.5/4.7	Toyota Hilux	s9b37jcx
-bandito-77	毕福匪徒 '77	BF Bandito '77	越野车	常规	standard	none	1	4750	none	RWD	459	714	3.6/6/3.5/7.6/3.5		d17gps5z
-beer-buggy-bandito	酒鬼巴吉版匪徒	BF Beer Buggy Bandito	越野车	特色	standard	unknown	1		none	RWD	459	714	3.6/6/3.5/7.6/3.5		bac439kj
-muckspreader-bandito	施肥车匪徒	BF Muckspreader Bandito	越野车	特色	standard	unknown	1		none	RWD	459	713	3.6/6/3.5/7.5/3.5		jf61hf1k
-ganado-70	威皮劲牛 '70	Vapid Ganado '70	肌肉车	常规	standard	none	1	6500	none	RWD	458	330	4.7/5.3/3.6/4.5/3	1970 Ford Ranchero and 1969–197…	ganado-70
-landstalker-xl	敦追里追捕者XL	Dundreary Landstalker XL	SUV	常规	standard	standard	1	15500	modern	AWD	458	384	4.4/5.2/3.9/5/3	Fourth generation Lincoln Navig…	landstalker-xl
-smush-ganado	狂扁！劲牛	Vapid Smush! Ganado	肌肉车	特色	standard	none	1		none	RWD	458	330	4.7/5.3/3.6/4.5/3	1970 Ford Ranchero and 1969–197…	czs6f403
-avarus	LCC阿瓦鲁斯	LCC Avarus	Chopper 摩托	常规	standard	none	1	7000	none	RWD	457	146	3.6/4.7/4.8/2.7/4	Generica mostly-naked chopper	avarus
-final-chapter-avarus	终章帮阿瓦鲁斯	LCC Final Chapter Avarus	Chopper 摩托	特色	standard	unknown	1		none	RWD	457	146	3.6/4.7/4.8/2.7/4	Generica mostly-naked chopper	xqwaphsc
-midnight-sun-avarus	午夜烈日阿瓦鲁斯	LCC Midnight Sun Avarus	Chopper 摩托	特色	standard	none	1	7000	none	RWD	457	146	3.6/4.7/4.8/2.7/4	Generica mostly-naked chopper	rnwkqkw4
-contender	卡林争夺者	Karin Contender	皮卡	常规	standard	advanced	1	29150	modern	AWD	456	631	4.5/5.5/3.4/6.7/3	Toyota Tunder Devolro Diablo, F…	contender
-blue-silk-walton	蓝色丝绸瓦尔顿	Declasse Blue Silk Walton	皮卡	特色	standard	unknown	1		none	RWD	455	378	4.9/5.2/3.6/5.1/3	1991-1993 Chevrolet S-10	ht4g7jjp
-brets-rebel	布雷特的叛逆男女	Karin Bret's Rebel	皮卡	特色	standard	unknown	1		none	AWD	455	713	4.6/5.7/3.2/7.3/4.5	Toyota Hilux	
-stanier-g2	威皮史塔尼亚G2	Vapid Stanier G2	轿车	常规	standard	none	1	3650	none	RWD	450	294	4.5/4.7/4.2/4.3/3	Ford Crown Victoria	stanier-g2
-driveshaft-devanity	《传动轴》虚华	Albany DriveShaft Devanity	肌肉车	特色	standard	none	1	21750	modern	RWD	450	331	5.1/5.3/3.2/4.6/3	Cadillac Eldorado (1959)	anr75qwz
-peppermint-stanier	薄荷史塔尼亚	Vapid Peppermint Stanier	轿车	特色	standard	unknown	1		none	RWD	450	294	4.5/4.7/4.2/4.3/3	Ford Crown Victoria	tddqhp09
-beast-chino	猛兽奇诺	Dundreary Beast Chino	肌肉车	特色	standard	unknown	1		modern	RWD	447	321	4.8/5.3/3.3/4.5/4.9	1965 Lincoln Continental, 1965 …	
-driveshaft-hustler	《传动轴》赫斯勒	Vapid DriveShaft Hustler	轿跑车	特色	standard	unknown	1		modern	RWD	447	258	4/5.7/3.3/3.8/3	1932 Ford Coupe	qshtmp5q
-greta	毕福格蕾塔	BF Greta	轿车	常规	standard	none	1	2900	none	FWD	445	283	4.3/4.7/4.1/4.3/3	Volkswagen Jetta	greta
-lasso-90	威拉德套索 '90	Willard Lasso '90	轿跑车	常规	standard	standard	1	13750	none	FWD	444	291	4.7/4.9/3.7/4.2/3	Buick Reatta Convertible	lasso-90
-sojourn	冒险家旅居	Bravado Sojourn	厢式车	常规	standard	none	1	6500	none	FWD	444	279	4.5/4.8/3.9/4.1/3	Dodge Grand Caravan	sojourn
-gravekeeper-walton	守墓人瓦尔顿	Declasse Gravekeeper Walton	皮卡	特色	standard	none	1		none	RWD	444	328	4.6/4.4/4.2/5/5.5	1991-1993 Chevrolet S-10	fe8smybx
-arcturus-93	敦追里大角星 '93	Dundreary Arcturus '93	轿跑车	常规	standard	none	1	3250	none	RWD	443	316	4.7/5/3.6/4.4/3	Lincoln Mark VIII	arcturus-93
-springtime-sungrazer	春日噬日	Sirius Springtime Sungrazer	轿车	特色	standard	unknown	1		modern	RWD	443	307	4.7/5.2/3.3/4.5/3	1960-1961 Mercury Comet	nq9rwpha
-impaler-sz-95	绝致刺刑官SZ '95	Declasse Impaler SZ '95	轿车	常规	standard	standard	1	5400	none	RWD	441	285	4.5/4.8/3.8/4.2/3	1994-1996 Chevrolet Impala SS	impaler-sz-95
-mesa	卡尼斯炎魔	Canis Mesa	SUV	常规	standard	none	1	8000	none	AWD	441	623	4.4/5.4/3.2/6.7/3	Jeep Wrangler	mesa
-picador-72	绝致斗牛士 '72	Declasse Picador '72	肌肉车	常规	standard	none	1	9900	none	RWD	440	313	5.1/4.8/3.4/4.4/3	Chevrolet El Camino	picador-72
-trippin-picador	超嗨斗牛士	Declasse Trippin' Picador	肌肉车	特色	standard	unknown	1		modern	RWD	440	313	5.1/4.8/3.4/4.4/3	Chevrolet El Camino	r0yb5w3c
-tulip-72	绝致郁金 '72	Declasse Tulip '72	肌肉车	常规	standard	none	1	9400	none	RWD	439	250	5.1/4.8/3.4/3.9/3	1972 Chevelle Malibu, 1972 Olds…	tulip-72
-love-buggy-outlaw	爱越野不法之徒	Mer-Can Love Buggy Outlaw	越野车	特色	standard	unknown	1		none	AWD	439	694	3.4/5.8/3.3/8.2/3.5	Can-Am Maverick X3 Turbo	s1axy8n7
-stanier-98	威皮史塔尼亚 '98	Vapid Stanier '98	轿车	常规	standard	none	1	3400	none	RWD	438	284	4.5/4.6/4/4.2/3	Ford Crown Victoria	stanier-98
-blista-85	丁卡旅行家 '85	Dinka Blista '85	轿跑车	常规	standard	none	1	2750	none	FWD	437	291	4.5/4.7/3.8/4.2/3	Honda CRX 1st Gen	blista-85
-shes-all-that-blista	艳光四射旅行家	Dinka She's All That Blista	轿跑车	特色	standard	unknown	1		none	FWD	437	291	4.5/4.7/3.8/4.2/3	Honda CRX 1st Gen	a8mp76jc
-old-glory-caracara	旧时荣光卡拉卡拉	Vapid Old Glory Caracara	皮卡	特色	standard	unknown	1		modern	AWD	436	619	4.3/5.3/3.3/6.7/3.7	2nd gen Ford F-150 Raptor (P552)	kt3fyjr8
-rocket-slamvan	火箭大满贯皮卡	Vapid Rocket Slamvan	肌肉车	特色	standard	unknown	1	11500	modern	RWD	435	211	4/5.5/3.2/3.4/3	Rat Rodded 1953–1956 Ford F-Ser…	d2k50rfc
-outlaw	莫坎不法之徒	Mer-Can Outlaw	越野车	常规	standard	none	1	8150	none	AWD	433	727	3.3/5.8/3.2/8.4/3.5	Can-Am Maverick X3 Turbo	outlaw
-montagne	威皮岚山	Vapid Montagne	SUV	常规	standard	standard	1	2650	none	AWD	433	351	4/4.6/4/4.8/3	Ford Explorer (6th Gen)	montagne
-ruiner-82	英庞提灭世暴徒 '82	Imponte Ruiner '82	轿跑车	常规	standard	none	1	6400	none	RWD	431	280	4.5/4.6/3.7/4.1/3	Pontiac Trans Am/Chevrolet Cama…	ruiner-82
-akane	绝致阿卡尼	Declasse Akane	轿跑车	常规	standard	none	1	5250	none	FWD	431	296	4.3/5/3.5/4.3/3	Chevrolet Sonic	akane
-cousin-carlos-akane	卡洛表亲的阿卡尼	Declasse Cousin Carlo's Akane	轿跑车	特色	standard	none	1		none	FWD	431	296	4.3/5/3.5/4.3/3	Chevrolet Sonic	r71qdyp3
-reclaimer	威皮追索者	Vapid Reclaimer	皮卡	常规	standard	standard	1	10750	modern	AWD	430	613	4/5.3/3.2/6.7/3	2019-2023 Ford Ranger (T6)	reclaimer
-caracara-4x4	威皮卡拉卡拉四驱车	Vapid Caracara 4x4	皮卡	常规	standard	standard	1	18500	modern	AWD	428	611	4.2/5.1/3.3/6.7/3	2nd gen Ford F-150 Raptor (P552)	caracara-4x4
-donk-verus	巨轮维鲁斯	Dinka Donk Verus	四轮摩托	特色	standard	unknown	1		none	AWD	428	286	3.1/5.6/3.3/4.2/4	Polaris Sportsman MV850 and 570	
-red-hot-hustler	红色超劲赫斯勒	Vapid Red Hot Hustler	轿跑车	特色	standard	none	1	6550	modern	RWD	428	215	4/5.3/3.3/3.6/3	1932 Ford Coupe	wd1ynppb
-thirsty-grouse	饥渴松鸡	Willard Thirsty Grouse	轿车	特色	standard	unknown	1		none	FWD	428	257	4.6/4.6/3.7/3.9/3.8	Buick Skylark (6th Gen)	rez6qxcz
-bison	冒险家野牛	Bravado Bison	皮卡	常规	standard	none	1	9000	none	AWD	427	355	4.2/4.6/3.8/5/3	Dodge Ram Quad Cab (4th Gen)	bison
-nancys-crawler	南希的攀登者	Canis Nancy's Crawler	SUV	特色	standard	none	1	2350	none	AWD	426	688	3.3/5.7/3.1/7.3/3.9	Jeep Scrambler (CJ-8)	md2zy2mh
-vivanite	卡林维瓦尼特	Karin Vivanite	厢式车	常规	standard	none	1	9900	none	AWD	425	209	4.5/4.2/4/3.7/3	Fourth generation Toyota Sienna…	vivanite
-yosemite-1500	绝致约塞米蒂1500	Declasse Yosemite 1500	皮卡	常规	standard	none	1	5750	none	AWD	423	323	4.3/4.5/3.7/4.7/3	Chevrolet Silverado (1st Gen)	b0v8gy95
-pink-gin-tulip	粉色金酒郁金	Declasse Pink Gin Tulip	肌肉车	特色	standard	none	1	2450	modern	RWD	419	332	4.6/5.4/2.6/4.8/3	Fourth generation Chevrolet Mal…	j1x1ezny
-phoenix-77	英庞提不死鸟 '77	Imponte Phoenix '77	肌肉车	常规	standard	standard	1	11900	none	RWD	417	294	4.3/4.7/3.4/4.3/3	Chevy Camaro, Pontiac Firebird …	phoenix-77
-azalea-street-blazer	杜鹃街头烈焰	Nagasaki Azalea Street Blazer	四轮摩托	特色	standard	unknown	1		none	RWD	417	660	2.8/5.4/3.4/7.4/4	Yamaha YFZ450	a3cw5drj
-chrome-street-blazer	铬合金街头烈焰	Nagasaki Chrome Street Blazer	四轮摩托	特色	standard	unknown	1		none	RWD	417	665	2.8/5.4/3.4/7.5/4	Yamaha YFZ450	jpek8ttx
-granger-3600lx	绝致农夫3600LX	Declasse Granger 3600LX	SUV	常规	standard	standard	1	8150	none	AWD	416	319	4/4.5/3.8/4.4/3	2015 - 2020 Chevrolet Suburban	granger-3600lx
-street-blazer	长崎街头烈焰	Nagasaki Street Blazer	四轮摩托	常规	standard	unknown	1	4650	none	RWD	414	663	2.8/5.4/3.4/7.5/4	Yamaha YFZ450	street-blazer
-beach-candy-bobcat	海滩甜心山猫	Declasse Beach Candy Bobcat	皮卡	特色	standard	none	1	2150	modern	AWD	414	382	4.3/4.8/3.2/5.1/3.2	Fourth generation Chevrolet C/K	ez8hg7ph
-tormentor-street-blazer	折磨者街头烈焰	Nagasaki Tormentor Street Blazer	四轮摩托	特色	standard	unknown	1		none	RWD	414	663	2.8/5.4/3.4/7.5/4	Yamaha YFZ450	gb_standout-vehicle-143
-cotton-candy-devanity	棉花糖虚华	Albany Cotton Candy Devanity	肌肉车	特色	standard	unknown	1		modern	RWD	413	293	4.5/4.6/3.2/4.2/3	Cadillac Eldorado (1959)	vz9xxka5
-futo-85	卡林福多 '85	Karin Futo '85	轿跑车	常规	standard	none	1	4750	none	RWD	412	287	4.3/4.5/3.5/4.2/3	Toyota AE86 Levin	ajzws1g9
-asterope-gz	卡林爱硕普GZ	Karin Asterope GZ	轿车	常规	standard	none	1	1650	none	FWD	412	291	4.4/4.5/3.4/4.2/3	Toyota Camry (XV30)	asterope-gz
-applesauce-bobcat	苹果酱山猫	Declasse Applesauce Bobcat	肌肉车	特色	standard	unknown	1		modern	RWD	412	321	3.9/5.1/3.1/4.6/3		g2pfrtah
-allander	卡林致远	Karin Allander	SUV	常规	standard	none	1	2650	none	AWD	411	322	3.6/4.4/3.9/4.6/3	Toyota RAV4 (5th Gen)	allander
-kamacho	卡尼斯卡马乔	Canis Kamacho	SUV	常规	standard	standard	1	22250	none	AWD	409	580	3.7/4.7/3.4/6.7/3	Jeep Crew Chief 715 concept	kamacho
-devanity-59	亚班尼虚华 '59	Albany Devanity '59	肌肉车	常规	standard	standard	1	21750	none	RWD	407	287	4.4/4.5/3.2/4.2/3	Cadillac Eldorado (1959)	devanity-59
-bobcat-xl-84	绝致山猫XL '84	Declasse Bobcat XL '84	皮卡	常规	standard	none	1	7250	none	AWD	406	368	4.2/4.7/3.2/4.9/3.2	Fourth generation Chevrolet C/K	bobcat-xl-84
-bison-1800	冒险家野牛1800	Bravado Bison 1800	皮卡	常规	standard	standard	1	8250	none	AWD	406	352	4/4.7/3.2/4.7/3	Ram 1500 (DT)	bison-1800
-flamingo-bobcat	火烈鸟山猫	Declasse Flamingo Bobcat	皮卡	特色	standard	unknown	1		none	AWD	406	368	4.2/4.7/3.2/4.9/3	Fourth generation Chevrolet C/K	bd0wtqx6
-mountain-yosemite	山地约塞米蒂	Declasse Mountain Yosemite	肌肉车	特色	standard	standard	1	6250	modern	RWD	401	662	4.4/4.7/2.9/7.3/3	Chevrolet C10	s9tze1sp
-montagne-pickup	威皮岚山皮卡	Vapid Montagne Pickup	皮卡	常规	standard	none	1	5400	none	AWD	399	318	3.5/4.3/3.8/4.4/3	Ford Explorer Sport Trac	montagne-pickup
-broken-oak-bobcat	断橡山猫	Declasse Broken Oak Bobcat	肌肉车	特色	standard	unknown	1	14750	modern	RWD	397	306	3.7/4.7/3.1/4.5/3		mydte6we
-rebel-84	卡林叛逆男女 '84	Karin Rebel '84	皮卡	常规	standard	none	1	6750	none	AWD	391	557	3.8/4.4/3.4/6.5/3	Toyota Hilux	rebel-84
-shifter	威皮速达	Vapid Shifter	厢式车	常规	standard	standard	1	7250	none	RWD	391	206	3.6/4.2/3.6/3.3/3	Ford Transit Cargo (4th Gen)	shifter
-cultivator-sandking	耕种者大脚霸王	Vapid Cultivator Sandking	皮卡	特色	standard	none	1	6300	modern	AWD	391	645	3.7/4.9/2.9/7.2/4.2	Ford Super Duty (4th Gen)	qzqqemq2
-monster-futo	怪物福多	Karin Monster Futo	轿跑车	特色	standard	unknown	1		none	RWD	391	583	4/4.6/3/6.9/3.5	Toyota AE86 Levin	
-shrimp-and-save-shifter	虾省钱速达	Vapid Shrimp and Save Shifter	厢式车	特色	standard	unknown	1		none	RWD	391	206	3.6/4.2/3.6/3.3/3	Ford Transit Cargo (4th Gen)	zphmtfyb
-impaler-80	绝致刺刑官 '80	Declasse Impaler '80	轿车	常规	standard	none	1	3500	none	RWD	388	234	4.1/4/3.4/3.6/3	Sixth generation Chevrolet Impa…	impaler-80
-granger	绝致农夫	Declasse Granger	SUV	常规	standard	advanced	1	6400	none	AWD	388	289	3.6/4/3.7/4.2/3	Chevrolet Suburban	granger
-driveshaft-youga	《传动轴》游侠	Bravado DriveShaft Youga	厢式车	特色	standard	unknown	1		none	RWD	387	199	4.1/4.2/3.3/3.3/3	Dodge Ram Van (2nd Gen)	gb_standout-vehicle-160
-bison-900-95	冒险家野牛900 '95	Bravado Bison 900 '95	皮卡	常规	standard	none	1	7400	none	AWD	386	580	4.1/4.6/2.8/6.7/3	Dodge Ram (2nd Gen)	bison-900-95
-sandking-xl	威皮大脚霸王XL	Vapid Sandking XL	皮卡	常规	standard	standard	1	14750	modern	AWD	386	312	3.6/4.3/3.4/4.6/3	Ford Super Duty (3rd Gen)	sandking-xl
-gator-shack-bison	短吻鳄小屋野牛	Bravado Gator Shack Bison	皮卡	特色	standard	unknown	1		none	AWD	386	580	4.1/4.6/2.8/6.7/3	Dodge Ram (2nd Gen)	pc1xfjwf
-vamos-74	绝致瓦魔狮 '74	Declasse Vamos '74	肌肉车	常规	standard	none	1	6000	none	RWD	385	233	4.4/3.9/3.3/3.7/3	Chevrolet Nova	dgwj8fhd
-bogan	冒险家莽汉	Bravado Bogan	轿车	常规	standard	none	1	2150	none	FWD	385	253	4.2/4.1/3.3/4/3	Chrysler Sebring (2nd gen) and …	bogan
-buccaneer-65	亚班尼风流海盗 '65	Albany Buccaneer '65	肌肉车	常规	standard	none	1	9400	none	RWD	384	242	4.2/4.1/3.2/3.9/3	Ford Fairlane, Buick Riviera	
-chino-65	敦追里奇诺 '65	Dundreary Chino '65	肌肉车	常规	standard	standard	1	17750	none	RWD	384	265	3.9/4.2/3.3/4/3	1965 Lincoln Continental, 1965 …	chino-65
-beer-nuts-yosemite	啤酒狂人约塞米蒂	Declasse Beer Nuts Yosemite	皮卡	特色	standard	unknown	1		none	AWD	383	621	3.8/4.3/3.2/7.3/3.7	Chevrolet Silverado (1st Gen)	f2nyne8q
-walton-81	绝致瓦尔顿 '81	Declasse Walton '81	皮卡	常规	standard	none	1	3400	none	RWD	379	274	3.8/3.8/3.6/4.2/3	1991-1993 Chevrolet S-10	walton-81
-verus	丁卡维鲁斯	Dinka Verus	四轮摩托	常规	standard	none	1	3500	none	AWD	379	620	2.8/4.6/3.3/7.1/4	Polaris Sportsman MV850 and 570	dsf9y1cx
-fruit-outlet-walton	水果直销瓦尔顿	Declasse Fruit Outlet Walton	皮卡	特色	standard	none	1		none	RWD	379	274	3.8/3.8/3.6/4.2/3	1991-1993 Chevrolet S-10	szawpare
-tap-tap-walton	小巴瓦尔顿	Declasse Tap-Tap Walton	皮卡	特色	standard	unknown	1		none	RWD	379	274	3.8/3.8/3.6/4.2/4.7	1991-1993 Chevrolet S-10	prt8w5d9
-allegiance-dorado	忠诚剑鱼	Bravado Allegiance Dorado	SUV	特色	standard	unknown	1		none	AWD	373	314	4/3.8/3.3/4.7/3	1st generation Dodge Durango	edyceds3
-primo	亚班尼初代	Albany Primo	轿车	常规	standard	none	1	2250	none	FWD	372	266	4/4.1/3/4.1/3	Late 80's Pontiac Bonneville	primo
-bison-3800	冒险家野牛3800	Bravado Bison 3800	皮卡	常规	standard	standard	1	13500	modern	AWD	372	315	3.5/4.1/3.3/4.5/3	RAM 3500	bison-3800
-montagne-xl	威皮岚山XL	Vapid Montagne XL	SUV	常规	standard	none	1	3400	none	AWD	370	282	3.8/3.7/3.5/4.2/3	Ford Explorer (2nd Gen)	montagne-xl
-sandking-xt	威皮大脚霸王XT	Vapid Sandking XT	皮卡	常规	standard	standard	1	21000	none	AWD	370	311	3.6/4.3/3/4.6/3	Ford Super Duty (4th Gen)	sandking-xt
-holdout-sungrazer	据点噬日	Sirius Holdout Sungrazer	轿车	特色	standard	standard	1	15500	modern	RWD	369	209	3.8/3.8/3.3/3.4/3	1960-1961 Mercury Comet	ydbjn41z
-grouse-92	威拉德松鸡 '92	Willard Grouse '92	轿车	常规	standard	none	1	1400	none	FWD	365	214	4.1/3.8/3.1/3.6/3	Buick Skylark (6th Gen)	grouse-92
-manana-77	亚班尼明日之星 '77	Albany Manana '77	肌肉车	常规	standard	none	1	4900	none	RWD	364	190	3.7/3.6/3.4/3.2/3	Buick LeSabre, Cadillac Eldorado	manana-77
-cereza-manana	樱桃明日之星	Albany Cereza Manana	肌肉车	特色	standard	unknown	1		none	RWD	364	190	3.7/3.6/3.4/3.2/3	Buick LeSabre, Cadillac Eldorado	ada0xwjr
-sunrise-emperor	日出皇霸天	Albany Sunrise Emperor	轿车	特色	standard	unknown	1		none	RWD	362	244	4/4.1/2.7/3.8/3	1977-1980 Cadillac Sedan de Vil…	gcq515b0
-burrito-98	绝致小驴 '98	Declasse Burrito '98	厢式车	常规	standard	none	1	8000	none	RWD	361	203	3.4/3.8/3.4/3.3/3	1996-2002 Chevrolet Express	burrito-98
-bugstars-burrito	除虫大师小驴	Declasse Bugstars Burrito	厢式车	特色	standard	none	1	2400	none	RWD	361	203	3.4/3.8/3.4/3.3/3	1996-2002 Chevrolet Express	zf58906a
-truther-burrito	真言师小驴	Declasse Truther Burrito	厢式车	特色	standard	none	1	2400	none	RWD	361	203	3.4/3.8/3.4/3.3/3	1996-2002 Chevrolet Express	p309c5qy
-tulip-m-100-78	绝致郁金M-100 '78	Declasse Tulip M-100 '78	肌肉车	常规	standard	none	1	8200	none	RWD	358	246	3.7/3.7/3.2/3.8/3	Fourth generation Chevrolet Mal…	tulip-m-100-78
-audacity-sandking	大胆城大脚霸王	Vapid AudaCity Sandking	皮卡	特色	standard	none	1	4400	modern	AWD	358	544	3.3/4.1/3/6.7/3.2	Ford Super Duty (3rd Gen)	
-sungrazer-61	天狼星噬日 '61	Sirius Sungrazer '61	轿车	常规	standard	standard	1	15500	none	RWD	357	199	3.6/3.6/3.3/3.4/3	1960-1961 Mercury Comet	yhjc54n6
-driveshaft-marshall	《传动轴》马绍尔	Vapid DriveShaft Marshall	越野车	特色	standard	unknown	1		modern	AWD	357	615	3.5/4.3/2.7/7.1/3.2	Ford Super Duty (4th Gen)	nxz1vs25
-yosemite-67	绝致约塞米蒂 '67	Declasse Yosemite '67	肌肉车	常规	standard	standard	1	6250	none	RWD	355	269	3.7/3.5/3.4/4.2/3	Chevrolet C10	
-woodland-85	赛乐斯特林地 '85	Schyster Woodland '85	轿车	常规	standard	none	1	7400	none	FWD	352	188	3.8/3.4/3.3/3.4/3	Chrysler LeBaron Town & Country…	woodland-85
-flower-child-woodland	花之子林地	Schyster Flower Child Woodland	轿车	特色	standard	unknown	1		none	FWD	352	188	3.8/3.4/3.3/3.4/3	Chrysler LeBaron Town & Country…	kzcfspwg
-dorado	冒险家剑鱼	Bravado Dorado	SUV	常规	standard	none	1	4000	none	AWD	348	528	3.7/3.6/3.1/6.7/3	1st generation Dodge Durango	dorado
-rumpo	威皮澜波	Vapid Rumpo	厢式车	常规	standard	none	1	2500	none	RWD	345	203	3.2/3.7/3.1/3.3/3	Ford E-Series	cehc5vz4
-red-apple-orchard-rancher	红苹果园蓝彻	Declasse Red Apple Orchard Rancher	皮卡	特色	standard	none	1		none	AWD	345	516	3.5/3.6/3.1/6.6/3	Chevy Suburban	x2whsmc8
-ragno	塔西小蜘蛛	Taci Ragno	踏板车	常规	standard	none	1	2250	none	RWD	344	84	2.6/3.6/3.6/1.8/4	Piaggio Vespa LX and Primavera	d344z9bd
-marshall	威皮马绍尔	Vapid Marshall	越野车	常规	standard	standard	1	32150	modern	AWD	344	600	3.3/4.1/2.7/7.1/3	Ford Super Duty (4th Gen)	marshall
-beer-monster-marshall	啤酒怪马绍尔	Vapid Beer Monster Marshall	越野车	特色	standard	standard	1		modern	AWD	344	600	3.3/4.1/2.7/7.1/3	Ford Super Duty (4th Gen)	mjm8yfs8
-venomous-marshall	剧毒马绍尔	Vapid Venomous Marshall	越野车	特色	standard	unknown	1		modern	AWD	344	600	3.3/4.1/2.7/7.1/3	Ford Super Duty (4th Gen)	kj9nnch2
-speedo	威皮劲速	Vapid Speedo	厢式车	常规	standard	standard	1	6750	none	RWD	343	230	3.4/3.6/3.1/3.6/3	2003-present Chevrolet Express …	speedo
-nimbe	长崎光耀	Nagasaki Nimbe	踏板车	常规	standard	none	1	1700	none	RWD	338	81	2.6/3.5/3.6/1.7/4	Yamaha BWs 125	nimbe
-parkland-71	绝致乐园 '71	Declasse Parkland '71	轿车	常规	standard	none	1	10500	none	RWD	337	179	3.5/3.3/3.2/3.1/3	Buick Estate (1971-1976)	parkland-71
-gradys-slamvan	格雷迪杂货店大满贯皮卡	Vapid Grady's Slamvan	肌肉车	特色	standard	none	1	17500	modern	RWD	334	211	3.3/3.4/3.2/3.6/3	Rat Rodded 1953–1956 Ford F-Ser…	tk35em60
-wastelander	HVY拓荒者	HVY Wastelander	越野车	常规	standard	none	1	21250	none	AWD	328	535	3.1/3.8/2.6/7/3.5	Mongo (Fast & Furious)	wastelander
-hellion-95	爱尼仕恶人 '95	Annis Hellion '95	SUV	常规	standard	none	1	4400	none	AWD	326	506	3.1/3.4/3/6.7/3	Nissan Patrol Safari Y6, Jeep C…	erctcy1y
-flower-powered-rancher	花卉力量蓝彻	Declasse Flower Powered Rancher	皮卡	特色	standard	none	1	1400	none	AWD	326	390	3.3/3.2/3.2/5.4/3	Chevy Suburban	cvbha6gc
-slamvan-56	威皮大满贯皮卡 '56	Vapid Slamvan '56	肌肉车	常规	standard	none	1	17500	none	RWD	323	198	3.2/3.1/3.2/3.4/3	Rat Rodded 1953–1956 Ford F-Ser…	slamvan-56
-youga-xl-79	冒险家游侠XL '79	Bravado Youga XL '79	厢式车	常规	standard	none	1	10650	none	RWD	321	194	3.2/3.1/3.2/3.3/3	Dodge Ram Van (2nd Gen)	youga-xl-79
-acid-youga	毒邮票游侠	Bravado Acid Youga	厢式车	特色	standard	unknown	1		none	RWD	321	194	3.2/3.1/3.2/3.3/3	Dodge Ram Van (2nd Gen)	fdhjfk8m
-circles-of-hell-youga	地狱轮回游侠	Bravado Circles of Hell Youga	厢式车	特色	standard	none	1	3200	none	RWD	321	194	3.2/3.1/3.2/3.3/3	Dodge Ram Van (2nd Gen)	pbfm459j
-elven-queen-youga	精灵女王游侠	Bravado Elven Queen Youga	厢式车	特色	standard	none	1	3200	none	RWD	321	194	3.2/3.1/3.2/3.3/3	Dodge Ram Van (2nd Gen)	sx5gta0b
-tropic-dawn-youga	热带黎明游侠	Bravado Tropic Dawn Youga	厢式车	特色	standard	none	1	3200	none	RWD	321	194	3.2/3.1/3.2/3.3/3	Dodge Ram Van (2nd Gen)	hfsw1ad0
-rancher-86	绝致蓝彻 '86	Declasse Rancher '86	皮卡	常规	standard	none	1	4750	none	AWD	315	481	3.1/3.1/3.1/6.6/3	Chevy Suburban	rancher-86
-crawler-82	卡尼斯攀登者 '82	Canis Crawler '82	SUV	常规	standard	none	1	7900	none	AWD	313	475	2.7/3/3.3/6.6/3	Jeep Scrambler (CJ-8)	wxw0xgrm
-hustler-32	威皮赫斯勒 '32	Vapid Hustler '32	轿跑车	常规	standard	standard	1	21900	none	RWD	308	158	3.2/2.7/3.3/3/3	1932 Ford Coupe	hustler-32
-aphid	冒险家蚜虫	Bravado Aphid	越野摩托	常规	standard	none	1	900	none	RWD	308	530	2.1/3.6/2.9/6.8/4		aphid
-mud-crasher-rancher	泥地狂飙蓝彻	Declasse Mud Crasher Rancher	皮卡	特色	standard	unknown	1		none	AWD	307	547	3/3.1/2.9/7.2/3	Chevy Suburban	x3pgv24p
-emperor-85	亚班尼皇霸天 '85	Albany Emperor '85	轿车	常规	standard	none	1	5650	none	RWD	305	191	3.3/3/2.7/3.3/3	1977-1980 Cadillac Sedan de Vil…	emperor-85
-third-eye-youga	第三只眼游侠	Bravado Third Eye Youga	厢式车	特色	standard	none	1	5400	none	RWD	300	175	3.1/2.6/3.2/3.1/3	Ford Ecoline (2nd gen)	mwx3h9ga
-bobcat-500-55	绝致山猫500 '55	Declasse Bobcat 500 '55	肌肉车	常规	standard	standard	1	14750	none	RWD	296	152	3/2.6/3.1/2.8/3		bobcat-500-55
-youga-74	冒险家游侠 '74	Bravado Youga '74	厢式车	常规	standard	none	1	5400	none	RWD	296	173	3/2.6/3.2/3.1/3	Ford Ecoline (2nd gen)	youga-74
-interdimensional-youga	跨维度游侠	Bravado Interdimensional Youga	厢式车	特色	standard	unknown	1		none	RWD	296	173	3/2.6/3.2/3.1/3	Ford Ecoline (2nd gen)	
-king-of-swing-youga	摇摆之王游侠	Bravado King of Swing Youga	厢式车	特色	standard	unknown	1		none	RWD	296	173	3/2.6/3.2/3.1/3	Ford Ecoline (2nd gen)	dz5njj8j
-blast	莫坎爆轰	Mer-Can Blast	越野车	常规	standard	none	1	4650	none	AWD	283	516	2/3.4/2.5/6.5/3.5	Polaris Ranger	jcss1dr2
-boxville	威霸厢村	Brute Boxville	厢式车	常规	standard	none	1	7400	none	RWD	276	189	2.6/2.7/2.7/3.4/3	GMC Step Van	byzwsyrc
-cherry-popper-boxville	樱桃风暴厢村	Brute Cherry Popper Boxville	厢式车	特色	standard	none	1		none	RWD	276	189	2.6/2.7/2.7/3.4/3	GMC Step Van	bf5jmhhb
-reclaimer-70	威皮追索者 '70	Vapid Reclaimer '70	皮卡	常规	standard	none	1	7500	none	AWD	275	208	2.6/2.5/2.9/3.6/3	Ford F-Series (6th Gen)	reclaimer-70
-finns-reclaimer	芬恩追索者	Vapid Finns Reclaimer	皮卡	特色	standard	none	1	7500	none	AWD	275	208	2.6/2.5/2.9/3.6/3	Ford F-Series (6th Gen)	dm6ftqtd
-love-fist-youga	爱之拳游侠	Bravado Love Fist Youga	厢式车	特色	standard	unknown	1		none	RWD	252	392	2.4/2.2/2.8/5.7/3	Ford Ecoline (2nd gen)	vsbgb077
-swamp-blaster	冒险家泽地爆冲	Bravado Swamp Blaster	越野车	常规	standard	none	1	5000	none		240	459	1.7/2.9/2.1/5.9/3.5	Palm Beach Swamp Buggy	swamp-blaster
-trotter-95	威拉德迅走 '95	Willard Trotter '95	厢式车	常规	standard	none	1	30900	none	RWD	229	126	2.4/1.6/2.8/2.6/3	Rexhall Rose Air	trotter-95
-journey-78	鱼鹰安旅者 '78	Osprey Journey '78	厢式车	常规	standard	none	1	4250	none	RWD	227	114	2.4/1.8/2.5/2.3/3	1979–1981 Fleetwood Pace Arrow	journey-78
-driveshaft-journey	《传动轴》安旅者	Osprey DriveShaft Journey	厢式车	特色	standard	unknown	1		none	RWD	227	114	2.4/1.8/2.5/2.3/3	1979–1981 Fleetwood Pace Arrow	zbwfyxpg
-erotic-journey	情色安旅者	Osprey Erotic Journey	厢式车	特色	standard	unknown	1		none	RWD	227	114	2.4/1.8/2.5/2.3/3	1979–1981 Fleetwood Pace Arrow	nxec4kqe
-moocher-83	威拉德慕彻 '83	Willard Moocher '83	厢式车	常规	standard	standard	1	10750	none	RWD	224	124	2.5/1.4/2.8/2.6/3	1985 Fleetwood Southwind	moocher-83
-preachers-moocher	鼓吹者的慕彻	Willard Preacher's Moocher	厢式车	特色	standard	unknown	1		modern	RWD	224	124	2.5/1.4/2.8/2.6/3	1985 Fleetwood Southwind	c423h4er
-fan-e	E驰E帆	Shift-E FAN-E	踏板车	常规	standard	none	1	250	none	RWD	69	57	0.7/0.2/1.1/1.3/4	BIRD One rental e-scooter	
-speedy-boomazoom	迅捷宝玛速	Maibatsu Speedy Boomazoom	踏板车	特色	standard	none	1		none		42	90	0.6/0.1/0.7/2/4	Pride Maxima 3 Mobility Scooter	fkavd35h
-donk-boomazoom	巨轮宝玛速	Maibatsu Donk Boomazoom	踏板车	特色	standard	unknown	1		none		19	20	0.3/0.1/0.3/0.4/4	Pride Maxima 3 Mobility Scooter	w5hkchhm
-independence-boomazoom	独立宝玛速	Maibatsu Independence Boomazoom	踏板车	特色	standard	unknown	1		none		19	20	0.3/0.1/0.3/0.4/4	Pride Maxima 3 Mobility Scooter	fpp7j7dp
-nugget-boomazoom	金块宝玛速	Maibatsu Nugget Boomazoom	踏板车	特色	standard	unknown	1		none		19	20	0.3/0.1/0.3/0.4/4	Pride Maxima 3 Mobility Scooter	k30vnesv
-seashell-boomazoom	贝壳宝玛速	Maibatsu Seashell Boomazoom	踏板车	特色	standard	unknown	1		none		19	20	0.3/0.1/0.3/0.4/4	Pride Maxima 3 Mobility Scooter	r15xgysz
-yesteryear-boomazoom	往昔岁月宝玛速	Maibatsu Yesteryear Boomazoom	踏板车	特色	standard	unknown	1		none		19	20	0.3/0.1/0.3/0.4/4	Pride Maxima 3 Mobility Scooter	n95v9szz
-boomazoom	麦霸子宝玛速	Maibatsu Boomazoom	踏板车	常规	standard	unknown	1	300	none		17	31	0.2/0.1/0.2/0.7/4	Pride Maxima 3 Mobility Scooter	boomazoom
-lowrider-boomazoom	低底盘宝玛速	Maibatsu Lowrider Boomazoom	踏板车	特色	standard	unknown	1		none		17	31	0.2/0.1/0.2/0.7/4	Pride Maxima 3 Mobility Scooter	ddfqnc6x
-spec-ops-boomazoom	特种部队宝玛速	Maibatsu Spec Ops Boomazoom	踏板车	特色	standard	unknown	1		none		17	31	0.2/0.1/0.2/0.7/4	Pride Maxima 3 Mobility Scooter	yejp7z03
-kit-car	雷诺兹组装车	Reynolds Kit Car	跑车	常规	standard	standard	1		none	RWD	0	0	6/6.5/5.5/3.5/3	Kellison J4	
-enforcer-coquette	执法者艳妇	Invetero Enforcer Coquette	跑车	特色	standard	advanced	0		advanced	RWD	712	238	7.2/7.6/6.5/3.6/3	Chevrolet Corvette C8	xeqagz62
-sovereign-107	西部君主107	Western Sovereign 107	Chopper 摩托	常规	standard	unknown	0		none	RWD	568	183	4.9/5.8/5.8/3.1/4	Harley-Davidson Road King FLHP	sovereign-107
-alpha-bison	阿尔法野牛	Bravado Alpha Bison	皮卡	特色	standard	unknown	0		none	AWD	494	771	5.1/6.8/2.7/7.2/3.7	Ram 1500 (DT)	ppyyt4nm
-shuttle	威皮驳乐	Vapid Shuttle	厢式车	常规	standard	none	0		none	AWD	332	181	2.9/3.1/3.6/3.1/3	Ford Transit (4th Gen)	shuttle
-declasse-ambulance	绝致救护车	Declasse Ambulance	特种车	常规	standard	standard	0		none	RWD	287	158	3/2.6/2.9/2.9/3		declasse-ambulance
-declasse-d7700	绝致D7700	Declasse D7700	卡车	常规	standard	standard	0		modern	RWD	277	162	2.9/2.6/2.7/2.9/3	Chevrolet Kodiak/GMC Topkick	declasse-d7700
-interstate-ambulance	州际救护车	Interstate Ambulance	特种车	常规	standard	standard	0		none	RWD	276	144	2.8/2.3/3/2.8/3	Chevrolet Express 3500 cab-chas…	interstate-ambulance
-yankee-80	州际洋基 '80	Interstate Yankee '80	工程车	常规	standard	none	0		none	RWD	257	147	2.6/1.9/3.1/3/3	1980s International Harvester S…	yankee-80
-spritz	贝飞特史普兹	Benefactor Spritz	厢式车	常规	standard	standard	0		none	AWD	252	147	2.3/2.2/2.8/2.7/3	Mercedes-Benz Sprinter (2nd Gen)	spritz
-iota	麦霸子约塔	Maibatsu Iota	卡车	常规	standard	none	0		none	RWD	252	161	2.6/2.2/2.6/3/3	Isuzu Elf 250	iota
-rubble	乔氏砂通天	JoBuilt Rubble	卡车	常规	standard	none	0		none	RWD	250	145	2.4/2/2.9/2.8/3	Peterbilt 359 EXHD	rubble
-patriot-92	巨象爱国者 '92	Mammoth Patriot '92	军用载具	常规	standard	military	0		none	AWD	237	452	2.5/1.8/2.7/6.7/3	Hummer H1 SUV	patriot-92
-mule	麦霸子猛骡	Maibatsu Mule	卡车	常规	standard	none	0		none	RWD	235	146	2.6/1.9/2.5/2.8/3	Mitsubishi Fuso Canter (7th gen)	mule
-benson-97	州际班森 '97	Interstate Benson '97	卡车	常规	standard	none	0		none	RWD	228	128	2.4/1.7/2.6/2.5/3	International 4700 Delivery Tru…	benson-97
-stockade-99	州际拦截者 '99	Interstate Stockade '99	特种车	常规	standard	advanced	0		none	RWD	223	120	2.4/1.4/2.9/2.4/4.3	International 4700 Series	stockade-99
-cartright-biff	卡莱特倾卸车	Cartright Biff	卡车	常规	standard	none	0		none	RWD	223	136	2.2/1.7/2.7/2.7/3	Kenworth T800	cartright-biff
-packer	MTL车辆运送车	MTL Packer	卡车	常规	standard	none	0		none	AWD	214	129	2.6/1.7/2.2/2.5/3	1994 International 9000/9200	packer
-pumper	MTL泵浦消防车	MTL Pumper	特种车	常规	standard	standard	0		none	RWD	212	143	2.5/1.8/2.1/2.9/3	2012 Pierce Arrow XT Rescue Pum…	pumper
-cartright-hauler	卡莱特搬运者	Cartright Hauler	卡车	常规	standard	none	0		none	RWD	196	124	2.1/1.4/2.3/2.5/3	Freightliner and Kenworth	cartright-hauler
-phantom-custom-81	乔氏魅影改装版 '81	JoBuilt Phantom Custom '81	卡车	常规	standard	none	0		none	RWD	191	124	2/1.5/2.2/2.5/3	1984 GMC General with an Aerody…	phantom-custom-81
-1776-phantom	1776魅影	JoBuilt 1776 Phantom	卡车	特色	standard	unknown	0		none	RWD	191	124	2/1.5/2.2/2.5/3	1984 GMC General with an Aerody…	bgymr95f
-bus	威夫勒巴士	Whiffler Bus	交通载具	常规	standard	none	0		none	RWD	190	119	2.1/1.4/2.1/2.4/3	New Flyer Xcelsior	
-airport-bus	威夫勒机场巴士	Whiffler Airport Bus	交通载具	常规	standard	none	0		none	RWD	188	122	2.1/1.4/2.1/2.5/3		airport-bus
-jobuilt-mb2-10	乔氏MB2-10	JoBuilt MB2-10	卡车	常规	standard	none	0		none	RWD	187	111	1.8/1.4/2.2/2.2/3	Freightliner M2	
-dashound	威夫勒白狗巴士	Whiffler Dashound	交通载具	常规	standard	none	0		none	RWD	181	120	2/1.3/2.1/2.5/3	MCI Renaissance E series bus, G…	dashound
-apc	豪纳斯装甲运兵车	Hauners APC	军用载具	常规	standard	military	0		none	RWD	159	316	1.6/1/2.1/5.2/7.5		apc
-brigade	豪纳斯劲旅	Hauners Brigade	特种车	常规	standard	advanced	0		none	RWD	155	338	1.6/1.1/1.9/5.4/3.4		
-punk-putter-caddy	朋克推杆高尔夫球车	Maibatsu Punk Putter Caddy	工程车	特色	standard	unknown	0		none	RWD	128	251	1.1/1.3/1.2/3.6/3		vzhckhzr
-cellerica-caddy	塞勒丽卡高尔夫球车	Maibatsu Cellerica Caddy	工程车	特色	standard	unknown	0		none	RWD	110	171	1/0.9/1.2/3.2/3		
-donk-caddy	巨轮高尔夫球车	Maibatsu Donk Caddy	工程车	特色	standard	unknown	0		none	RWD	110	171	1/0.9/1.2/3.2/3		fk8v4p4q
-glamor-caddy	铅华高尔夫球车	Maibatsu Glamor Caddy	工程车	特色	standard	unknown	0		none	RWD	110	171	1/0.9/1.2/3.2/3		hsayz7nc
-lowrider-caddy	低底盘高尔夫球车	Maibatsu Lowrider Caddy	工程车	特色	standard	unknown	0		none	RWD	110	147	1/0.9/1.2/2.8/3		w5sps3sh
-partytime-caddy	派对时光高尔夫球车	Maibatsu Partytime Caddy	工程车	特色	standard	unknown	0		none	RWD	110	147	1/0.9/1.2/2.8/3		jbbrejy5
-pink-champagne-caddy	粉色香槟高尔夫球车	Maibatsu Pink Champagne Caddy	工程车	特色	standard	unknown	0		none	RWD	110	171	1/0.9/1.2/3.2/3		dv93f2aa
-swampy-sals-caddy	沼泽萨尔的高尔夫球车	Maibatsu Swampy Sal's Caddy	工程车	特色	standard	unknown	0		none	RWD	110	171	1/0.9/1.2/3.2/3		bn6xz6a9
-sweet-land-caddy	甜美土地高尔夫球车	Maibatsu Sweet Land Caddy	工程车	特色	standard	unknown	0		none	RWD	108	222	1/0.9/1.2/3.6/3		f3y05hms
-tactical-caddy	战术高尔夫球车	Maibatsu Tactical Caddy	工程车	特色	standard	unknown	0		none	RWD	108	222	1/0.9/1.2/3.6/3		gb_standout-vehicle-154
-caddy-82	麦霸子高尔夫球车 '82	Maibatsu Caddy '82	工程车	常规	standard	none	0		none	RWD	107	133	1/0.9/1.2/2.6/3.5		caddy-82
-caddy	麦霸子高尔夫球车	Maibatsu Caddy	工程车	常规	standard	none	0		none	RWD	107	133	1/0.9/1.2/2.6/3.5		caddy
-celebration-caddy	庆典高尔夫球车	Maibatsu Celebration Caddy	工程车	特色	standard	unknown	0		none	RWD	107	133	1/0.9/1.2/2.6/3.5		hsekk9sd
-camo-caddy	迷彩高尔夫球车	Maibatsu Camo Caddy	工程车	特色	standard	unknown	0		none	RWD	105	232	1/0.8/1.2/3.6/3		t6t7xea8
-furrow-tc-2350	斯坦利犁沟TC 2350	Stanley Furrow TC 2350	工业载具	常规	standard	unknown	0		none	AWD	75	166	1/0.3/1/3/3.5		furrow-tc-2350
-th42-telehandler	TH42伸缩臂叉车	TH42 Telehandler	工程车	常规	standard	none	0		none	AWD	75	107	0.9/0.2/1.1/2.2/7.5		th42-telehandler
-rhino-tank	豪纳斯犀牛坦克	Hauners Rhino Tank	军用载具	常规	standard	military	0		none	RWD	65	132	0.8/0.2/1/2.8/8	M1 Abrams and Leopard 2A5	rhino-tank
-airtug	HVY行李拖车	HVY Airtug	工程车	常规	standard	none	0		none	RWD	38	83	0.5/0.1/0.6/1.8/7.5	Clark CT30	airtug
-bulldozer	HVY推土车	HVY Bulldozer	工业载具	常规	standard	none	0		none	RWD	28	59	0.4/0.1/0.5/1.3/7.5	Caterpillar 963D	bulldozer
-mtl-cr5013	MTL CR5013		工业载具	常规	standard	unknown			none	RWD	24	41	0.3/0.1/0.4/0.9/7.5		mtl-cr5013
-lifta	叉它	Lifta	工程车	常规	standard	none	0		none	AWD	21	40	0.3/0.1/0.3/0.9/8	Yale Forklift truck model (Yale…	lifta
-golfer-32	威皮高小夫 '32	Vapid Golfer '32	工程车	常规	standard	none	0		none		0	0	0/0/0/0/0		
-jack-sheepe-fieldmaster-99	杰克西皮农耕机 '99	Jack Sheepe Fieldmaster '99	工业载具	常规	standard	none	0		none		0	0	0/0/0/0/0		jack-sheepe-fieldmaster-99
-airboat-09	风鳄风扇艇09	Airgator Airboat 09	河船	常规	standard	unknown	0		none		0	0	0/0/0/0/0	Diamondback Hunting & Fishing A…	airboat-09
-b3000-excavator	B3000挖掘机	B3000 Excavator	工业载具	常规	standard	none	0		none		0	0	0/0/0/0/0	Liebherr R954B HD-S and Samsung…	b3000-excavator
-blade-500	刀锋500	Blade 500	快艇	常规	standard	none	0		none		0	0	0/0/0/0/0	Skater 388	blade-500
-bombora-s23-ccs	潜浪S23 CCS	Bombora S23 CCS	河船	常规	standard	unknown	0		none		0	0	0/0/0/0/0	Contender 25 Bay	bombora-s23-ccs
-bottcher-015a	博彻015A	Bottcher 015A	喷气机	常规	standard	unknown	0		none	RWD	0	0	0/0/0/0/0		bottcher-015a
-bottcher-020	博彻020	Bottcher 020	喷气机	常规	standard	advanced	0		none	RWD	0	0	0/0/0/0/0	Boeing 747-400, 747-8I	
-buzzard	博彻秃鹰直升机	Bottcher Buzzard	军用载具	常规	standard	military	0		none	RWD	0	0	0/0/0/0/0	MD Helicopters AH-6 Little Bird	buzzard
-duster	博彻洒药机	Bottcher Duster	飞机	常规	standard	none	0		none	RWD	0	0	0/0/0/0/0	Stearman Model 75	duster
-police-riot	威霸警用防暴车	Brute Police Riot	特种车	常规	standard	advanced	0		modern	RWD	0	0	2.4/2/2.8/2.6/4.4	Lenco BEAR	police-riot
-rental-bus	威霸租赁巴士	Brute Rental Bus	交通载具	常规	standard	unknown	0		none		0	0	2.7/2.4/2.8/3/3		rental-bus
-ripley	威霸机场牵引车	Brute Ripley	工程车	常规	standard	military	0		none	RWD	0	0	0/0/0/0/0	SCHOPF F300	ripley
-taco-van	威霸玉米饼餐车	Brute Taco Van	工程车	常规	standard	none	0		none	RWD	0	0	0/0/0/0/0		taco-van
-maverick	白金汉小蛮牛	Buckingham Maverick	直升机	常规	standard	none	0		none		0	0	0/0/0/0/0	Bell 206L Longranger	maverick
-shamal	白金汉夏玛尔	Buckingham Shamal	喷气机	常规	standard	unknown	0		none	RWD	0	0	0/0/0/0/0	Learjet 45	shamal
-supervolito	白金汉超级沃利托	Buckingham SuperVolito	直升机	常规	standard	unknown	0		none		0	0	0/0/0/0/0	Eurocopter EC145	
-swift	白金汉斯威夫特	Buckingham Swift	直升机	常规	standard	none	0		none	RWD	0	0	0/0/0/0/0	AgustaWestland AW109, Bell 222	swift
-valkyrie	白金汉女武神	Buckingham Valkyrie	军用载具	常规	standard	military	0		none		0	0	0/0/0/0/0	Bell UH-1Y Venom/UH-1 Iroquois …	valkyrie
-volatus	白金汉弗拉图斯	Buckingham Volatus	直升机	常规	standard	none	0		none		0	0	0/0/0/0/0	Airbus Helicopters H160	z5qy89cg
-calder-cb69	惊涛CB69	Calder CB69	游艇	常规	standard	standard	0		modern		0	0	0/0/0/0/0	Horizon Power Catamarans PC60	calder-cb69
-dibnah	惊涛狄普娜	Calder Dibnah	游艇	常规	standard	standard	0		modern		0	0	0/0/0/0/0	Azimut 85	dibnah
-marquis	惊涛水上侯爵	Calder Marquis	动力艇	常规	standard	none	0		none		0	0	0/0/0/0/0	Adjutor Yachts	marquis
-shasa	惊涛珍水	Calder Shasa	动力艇	常规	standard	none	0		modern		0	0	0/0/0/0/0	Sea Ray 350 Sundancer	shasa
-torlan	惊涛托兰	Calder Torlan	动力艇	常规	standard	none	0		none		0	0	0/0/0/0/0	Azimut Atlantis 45	torlan
-yakuruna	惊涛水中灵	Calder Yakuruna	游艇	常规	standard	none	0		modern		0	0	0/0/0/0/0	Riva 86 Domino	yakuruna
-clarion	号角	Clarion	快艇	常规	standard	none	0		none		0	0	0/0/0/0/0	Cigarette 38 Top Gun and Cigare…	clarion
-crake	戴克苦恶鸟	Decker Crake	直升机	常规	standard	none	0		none	RWD	0	0	0/0/0/0/0		
-erode	佩罗易骑得	Del Perro Erode	自行车	常规	standard	none	0		none		0	0	0/0/0/0/0	Crestline RS 75/50 EEB	erode
-scorcher	佩罗先驱者	Del Perro Scorcher	自行车	常规	standard	none	0		none	RWD	0	0	0/0/0/0/0	Saracen Zen, Rockshox Domain 18…	n4jcz7q4
-como	丁格思柯摩	Dingus Como	动力艇	常规	standard	advanced	0		none		0	0	0/0/0/0/0	Rigid-hulled inflatable boat	como
-garda	丁格思海卫	Dingus Garda	特种车	常规	standard	advanced	0		none		0	0	0/0/0/0/0	RB-S and RB-S II	
-nepa	丁格思内帕	Dingus Nepa	作业船	常规	standard	none	0		none		0	0	0/0/0/0/0	Highfield Sport 900	nepa
-dump	矿石搬运车	Dump	工业载具	常规	standard	unknown	0		none		0	0	0/0/0/0/0	CAT 789C	dump
-aerobike	极限耐力气动自行车	Endurex Aerobike	自行车	常规	standard	none	0		none	RWD	0	0	0/0/0/0/0	Pinarello Dogma	aerobike
-cargobob	豪纳斯运兵直升机	Hauners Cargobob	军用载具	常规	standard	military	0		none		0	0	0/0/0/0/0		cargobob
-p-996-lazer	豪纳斯P-996天煞	Hauners P-996 LAZER	军用载具	常规	standard	military	0		none	RWD	0	0	0/0/0/0/0	F-16 Fighting Falcon	p-996-lazer
-ridgway	豪纳斯里奇威	Hauners Ridgway	军用载具	常规	standard	none	0		none	AWD	0	0	0/0/0/0/0		ad6mep9w
-flatdeck	航尔平板船	Hulls Flatdeck	作业船	常规	standard	none	0		none		0	0	0/0/0/0/0		flatdeck
-pontoon	航尔浮桥船	Hulls Pontoon	动力艇	常规	standard	none	0		none		0	0	0/0/0/0/0		pontoon
-sea-enchantress	航尔海上魔女	Hulls Sea Enchantress	动力艇	常规	standard	unknown	0		none		0	0	0/0/0/0/0	2005 34' Crusader Boats GFY and…	sea-enchantress
-seacab	航尔水上出租	Hulls Seacab	交通载具	常规	standard	none	0		none		0	0	0/0/0/0/0		seacab
-lapwing-300-h	麦鸡300-H	Lapwing 300-H	飞机	常规	standard	none	0		none	RWD	0	0	0/0/0/0/0		
-mallard	麦鸡野鸭	Lapwing Mallard	飞机	常规	standard	none	0		none	RWD	0	0	0/0/0/0/0	Extra EA-300	mallard
-mammatus	麦鸡天行巨兽	Lapwing Mammatus	飞机	常规	standard	none	0		none	RWD	0	0	0/0/0/0/0	Cessna 172 Skyhawk	mammatus
-nimbus	麦鸡灵气	Lapwing Nimbus	喷气机	常规	standard	unknown	0		none	RWD	0	0	0/0/0/0/0	Cessna Citation X	nimbus
-streamer-216-c	麦鸡流光216-C	Lapwing Streamer 216-C	飞机	常规	standard	unknown	0		none	RWD	0	0	0/0/0/0/0	de Havilland Canada DHC-6 Twin …	streamer-216-c
-lure-predator-l20s	猎饵追猎者L20S	Lure Predator L20S	河船	常规	standard	none	0		none		0	0	0/0/0/0/0		lure-predator-l20s
-lure-predator-l35p	猎饵追猎者L35P	Lure Predator L35P	动力艇	常规	standard	none	0		none		0	0	0/0/0/0/0	Contender 25T and Contender 24S…	lure-predator-l35p
-dodo	巨象嘟嘟鸟	Mammoth Dodo	飞机	常规	standard	none	0		none	RWD	0	0	0/0/0/0/0	De Havilland Canada DHC-2 Beaver	dodo
-sea-sparrow	长崎海雀	Nagasaki Sea Sparrow	直升机	常规	standard	none	0		none		0	0	0/0/0/0/0	Sikorsky S-300 (formerly Hughes…	sea-sparrow
-tao	长崎小淘	Nagasaki Tao	动力艇	常规	standard	none	0		none		0	0	0/0/0/0/0	Crownline 275 SS	tao
-cretacean	拉格尔白垩	Rugger Cretacean	作业船	常规	standard	none	0		none		0	0	0/0/0/0/0	Shrimp 82 IQF	cretacean
-fortune	拉格尔好运	Rugger Fortune	作业船	常规	standard	none	0		none		0	0	0/0/0/0/0		fortune
-hemming	拉格尔赫名	Rugger Hemming	动力艇	常规	standard	none	0		none		0	0	0/0/0/0/0	Steiger Craft 31 Miami	hemming
-rhode	拉格尔罗德	Rugger Rhode	动力艇	常规	standard	standard	0		none		0	0	0/0/0/0/0	Contender 39ST	rhode
-azure	小海鲨湛蓝	Seashark Azure	水上摩托	常规	standard	none	0		none		0	0	0/0/0/0/0	Sea-Doo Spark	azure
-hydroblast	小海鲨疾浪	Seashark Hydroblast	水上摩托	常规	standard	none	0		none		0	0	0/0/0/0/0	Sea Doo RXT	yy6zba05
-sedna	小海鲨赛德娜	Seashark Sedna	水上摩托	常规	standard	none	0		none		0	0	0/0/0/0/0	Sea-Doo RXT-X 300	sedna
-speeder-700-gt	飙速700GT	Speeder 700 GT	快艇	常规	standard	none	0		none		0	0	0/0/0/0/0	Frauscher 1017 GT	speeder-700-gt
-bmx	坚石BMX	Tuff BMX	自行车	常规	standard	none	0		none	RWD	0	0	0/0/0/0/0	BMX bike	bmx
-guardian-tx2	威皮守护者TX2	Vapid Guardian TX2	卡车	常规	standard	standard	0		none		0	0	2.6/2.1/2.6/3.4/3		guardian-tx2
-cruiser	沃尔特巡航者	Walter Cruiser	自行车	常规	standard	none	0		none	RWD	0	0	0/0/0/0/0	Beach Cruiser bike style, which…	cruiser
-crusher	沃尔特破路	Walter Crusher	自行车	常规	standard	none	0		none		0	0	0/0/0/0/0		crusher
-lombike	沃尔特隆班单车	Walter Lombike	自行车	常规	standard	none	0		none		0	0	0/0/0/0/0	CitiBike Miami E-Bikes	
-ambergris-torlan	龙涎香托兰	Calder Ambergris Torlan	动力艇	特色	standard	unknown	0		none		0	0	0/0/0/0/0	Azimut Atlantis 45	ztbdw9k3
-atlantic-volatus	大西洋弗拉图斯	Buckingham Atlantic Volatus	直升机	特色	standard	unknown	0		none		0	0	0/0/0/0/0	Airbus Helicopters H160	q1j9e9x5
-avalanche-supervolito	雪崩超级沃利托	Buckingham Avalanche Supervolito	直升机	特色	standard	unknown	0		none		0	0	0/0/0/0/0	Eurocopter EC145	
-big-game-airboat	大猎物风扇艇	Airgator Big Game Airboat	河船	特色	standard	unknown	0		none		0	0	0/0/0/0/0	Diamondback Hunting & Fishing A…	qvkpsk0y
-black-dragon-mallard	黑龙野鸭	Lapwing Black Dragon Mallard	飞机	特色	standard	unknown	0		none	RWD	0	0	0/0/0/0/0	Extra EA-300	gb_standout-vehicle-177
-black-dragon-maverick	黑龙小蛮牛	Buckingham Black Dragon Maverick	直升机	特色	standard	unknown	0		none		0	0	0/0/0/0/0	Bell 206L Longranger	gb_standout-vehicle-176
-blazing-mallard	炽烈野鸭	Lapwing Blazing Mallard	飞机	特色	standard	unknown	0		none	RWD	0	0	0/0/0/0/0	Extra EA-300	at10f09k
-bogskimmer-sea-sparrow	沼蜻蛉海雀	Nagasaki Bogskimmer Sea Sparrow	直升机	特色	standard	unknown	0		none		0	0	0/0/0/0/0	Sikorsky S-300 (formerly Hughes…	cxwnetaj
-booty-bang-nimbus	顶尻灵气	Lapwing Booty Bang Nimbus	喷气机	特色	standard	unknown	0		none	RWD	0	0	0/0/0/0/0	Cessna Citation X	rzv6tfne
-brimstone-golfer	地狱烈火高小夫	Vapid Brimstone Golfer	工程车	特色	standard	none	0		none		0	0	0/0/0/0/0		c5zgs0qy
-candyman-scorcher	糖人先驱者	Del Perro Candyman Scorcher	自行车	特色	standard	unknown	0		none	RWD	0	0	0/0/0/0/0	Saracen Zen, Rockshox Domain 18…	c6rm5xk3
-cellerica-shamal	塞勒丽卡夏玛尔	Buckingham Cellerica Shamal	喷气机	特色	standard	unknown	0		none	RWD	0	0	0/0/0/0/0	Learjet 45	cs77rqm2
-cold-case-l35p	悬案L35P	Lure Predator Cold Case L35P	动力艇	特色	standard	unknown	0		none		0	0	0/0/0/0/0	Contender 25T and Contender 24S…	s4923ca9
-dot-matrix-dibnah	点阵狄普娜	Calder Dot Matrix Dibnah	游艇	特色	standard	unknown	0		advanced		0	0	0/0/0/0/0	Azimut 85	n8qrkh2n
-dr-sheehans-airboat	希恩博士的风扇艇	Airgator Dr Sheehan's Airboat	河船	特色	standard	none	0		none		0	0	0/0/0/0/0	Diamondback Hunting & Fishing A…	xtvwzqvn
-dragonfly-volatus	蜻蜓弗拉图斯	Buckingham Dragonfly Volatus	直升机	特色	standard	unknown	0		none		0	0	0/0/0/0/0	Airbus Helicopters H160	gzejn8qw
-ghost-cruiser	幽灵巡航者	Walter Ghost Cruiser	自行车	特色	standard	none	0		none	RWD	0	0	0/0/0/0/0	Beach Cruiser bike style, which…	c90t43sa
-glacier-erode	冰川易骑得	Del Perro Glacier Erode	自行车	特色	standard	unknown	0		none		0	0	0/0/0/0/0	Crestline RS 75/50 EEB	pn8r81mg
-henshaw-rhode	亨肖罗德	Rugger Henshaw Rhode	动力艇	特色	standard	unknown	0		none		0	0	0/0/0/0/0	Contender 39ST	b1jnhkvf
-immortal-bmx	不朽BMX	Tuff Immortal BMX	自行车	特色	standard	none	0		none	RWD	0	0	0/0/0/0/0	BMX bike	m51a88fq
-kowaachobee-airboat	科瓦乔比风扇艇	Airgator Kowaachobee Airboat	河船	特色	standard	unknown	0		none		0	0	0/0/0/0/0	Diamondback Hunting & Fishing A…	fhnhnzvx
-kyles-mallard	凯尔的野鸭	Lapwing Kyle's Mallard	飞机	特色	standard	unknown	0		none	RWD	0	0	0/0/0/0/0	Extra EA-300	y0nwfzyd
-lacewing-maverick	草蛉小蛮牛	Buckingham Lacewing Maverick	直升机	特色	standard	unknown	0		none		0	0	0/0/0/0/0	Bell 206L Longranger	
-love-fist-shamal	爱之拳夏玛尔	Buckingham Love Fist Shamal	喷气机	特色	standard	unknown	0		none	RWD	0	0	0/0/0/0/0	Learjet 45	y9psrr6q
-meteor-duster	流星洒药机	Bottcher Meteor Duster	飞机	特色	standard	unknown	0		none	RWD	0	0	0/0/0/0/0	Stearman Model 75	cjwfnpxe
-midsummer-erode	盛夏易骑得	Del Perro Midsummer Erode	自行车	特色	standard	none	0		none		0	0	0/0/0/0/0	Crestline RS 75/50 EEB	nc4ajvs1
-millionaire-bmx	百万富翁BMX	Tuff Millionaire BMX	自行车	特色	standard	unknown	0		none	RWD	0	0	0/0/0/0/0	BMX bike	q9pb9xxf
-mosaic-dibnah	马赛克狄普娜	Calder Mosaic Dibnah	游艇	特色	standard	unknown	0		advanced		0	0	0/0/0/0/0	Azimut 85	pgee54dh
-naughty-boy-airboat	调皮男孩风扇艇	Airgator Naughty Boy Airboat	河船	特色	standard	none	0		none		0	0	0/0/0/0/0	Diamondback Hunting & Fishing A…	rzg0xkqz
-ocean-pearl-cb69	大洋珍珠CB69	Calder Ocean Pearl CB69	游艇	特色	standard	unknown	0		advanced		0	0	0/0/0/0/0	Horizon Power Catamarans PC60	f5m9653k
-pussycat-mammatus	小淫猫天行巨兽	Lapwing Pussycat Mammatus	飞机	特色	standard	unknown	0		none	RWD	0	0	0/0/0/0/0	Cessna 172 Skyhawk	whxby8cp
-rainbow-ripple-l20s	彩虹涟漪L20S	Lure Predator Rainbow Ripple L20S	河船	特色	standard	none	0		none		0	0	0/0/0/0/0		q4d1ca3k
-revolutionary-azure	革命湛蓝	Seashark Revolutionary Azure	水上摩托	特色	standard	unknown	0		none		0	0	0/0/0/0/0	Sea-Doo Spark	aq9mhfrj
-rudolph-tao	鲁道夫小淘	Nagasaki Rudolph Tao	动力艇	特色	standard	none	0		none		0	0	0/0/0/0/0	Crownline 275 SS	d6zg3swh
-shining-sea-squalo	闪耀大海思快乐	Shitzu Shining Sea Squalo	动力艇	特色	standard	unknown	0		none		0	0	0/0/0/0/0	Chris-Craft Stinger 390x	evr1rt84
-silver-bullet-mallard	银色子弹野鸭	Lapwing Silver Bullet Mallard	飞机	特色	standard	unknown	0		none	RWD	0	0	0/0/0/0/0	Extra EA-300	d7hxr5cv
-stolen-valor-300-h	沽名钓誉300-H	Lapwing Stolen Valor 300-H	飞机	特色	standard	none	0		none	RWD	0	0	0/0/0/0/0		j9aytbmr
-street-art-squalo	街头艺术思快乐	Shitzu Street Art Squalo	动力艇	特色	standard	unknown	0		none		0	0	0/0/0/0/0	Chris-Craft Stinger 390x	e68k6rs4
-westbound-azure	西向湛蓝	Seashark Westbound Azure	水上摩托	特色	standard	none	0		none		0	0	0/0/0/0/0	Sea-Doo Spark	vnn3vpm1
-will-o-the-wisp-airboat	鬼火风扇艇	Airgator Will O' The Wisp Airboat	河船	特色	standard	unknown	0		none		0	0	0/0/0/0/0	Diamondback Hunting & Fishing A…	tr9xec3a
-endurance-mamba-gt	耐力曼巴GT	Declasse Endurance Mamba GT	跑车	特色	ultimate	advanced	1		advanced	RWD	723	198	7.8/7.7/6.3/3.2/3	Shelby Daytona Coupe	gb_standout-vehicle-261
-mamba-gt-64	绝致曼巴GT '64	Declasse Mamba GT '64	跑车	常规	ultimate	advanced	1	29500	none	RWD	683	199	6.9/7.2/6.3/3.2/3	Shelby Daytona Coupe	
-revival-kit-car	翻新组装车	Reynolds Revival Kit Car	跑车	特色	ultimate	none	1		none	RWD	663	286	7/7.4/5.5/3.8/3	Kellison J4	gb_standout-vehicle-262
-cheetah-95	古罗帝猎豹 '95	Grotti Cheetah '95	超级跑车	常规	ultimate	advanced	1	32750	none	RWD	633	350	6.6/5.9/6.5/4.4/3	Ferrari Testarossa, 512 BB	
-preziosa-cheetah	珍贵的猎豹	Grotti Preziosa Cheetah	超级跑车	特色	ultimate	advanced	1	32750	advanced	RWD	633	350	6.6/5.9/6.5/4.4/3	Ferrari Testarossa, 512 BB	gb_standout-vehicle-268
-enduro-72	丁卡恩斗罗 '72	Dinka Enduro '72	越野摩托	常规	ultimate	none	1	2400	none	RWD	519	706	3.9/5.7/5.2/7.6/4	Honda XL350, XR500 & CB Series	enduro-72
-dominator-buggy-67	威皮公路霸者巴吉版 '67	Vapid Dominator Buggy '67	越野车	常规	ultimate	unknown	1	11000	none	RWD	493	672	5/6.1/3.5/6.7/3	Ford Mustang (1st Gen), with li…	
-wymans-67-dominator-buggy	怀曼的'67公路霸者巴吉版	Vapid Wyman's '67 Dominator Buggy	越野车	特色	ultimate	unknown	1		none	RWD	480	732	4.9/6/3.3/7.3/3	Ford Mustang (1st Gen), with li…	gb_standout-vehicle-276
-born-free-deviant	本真异类	Schyster Born Free Deviant	肌肉车	特色	ultimate	unknown	1		none	RWD	476	330	5.1/5.3/3.8/4.5/3	1972 AMC Javelin	gb_standout-vehicle-260
-axanthic-transgressor	色亏不羁	Sirius Axanthic Transgressor	肌肉车	特色	ultimate	none	1	21500	none		472	336	5.1/5.8/3.3/4.5/3	1970 Mercury Cougar	gb_standout-vehicle-259
-deviant-72	赛乐斯特异类 '72	Schyster Deviant '72	肌肉车	常规	ultimate	none	1	7400	none	RWD	468	323	5.1/5.2/3.7/4.5/3	1972 AMC Javelin	
-transgressor-67	天狼星不羁 '67	Sirius Transgressor '67	肌肉车	常规	ultimate	none	1	21500	none		429	299	4.5/5.1/3.3/3.1/3	1970 Mercury Cougar	
-survivor-riata	幸存者利雅塔	Vapid Survivor Riata	SUV	特色	ultimate	unknown	1		none	AWD	362	617	3.3/4.2/3/7.2/3	First-generation Ford Bronco	gb_standout-vehicle-263
-riata-70	威皮利雅塔 '70	Vapid Riata '70	SUV	常规	ultimate	standard	1	20000	none	AWD	294	453	2.8/2.6/3.2/6.6/3	First-generation Ford Bronco	
-stanier-55	威皮史塔尼亚 '55	Vapid Stanier '55	肌肉车	常规	preorder	none	1	14500	none	RWD	0	0	3.9/3.7/3.2/3.7/3	1956 Ford Fairlane Club Sedan; …	
-kayak	浪尖皮划艇	Crest Kayak	水上载具	常规	ultimate	none	0		none		0	0	0/0/0/0/0	Crescent Kayak, in several vari…	kayak
-squalo	诗津思快乐	Shitzu Squalo	动力艇	常规	ultimate	none	0		none		0	0	0/0/0/0/0	Chris-Craft Stinger 390x	squalo
-typhoon-squalo	台风思快乐	Shitzu Typhoon Squalo	动力艇	特色	ultimate	unknown	0		none		0	0	0/0/0/0/0	Chris-Craft Stinger 390x	gb_standout-vehicle-212
+vid	name_cn	name_en	class	kind	edition	tracker	reg	reg_cost	lock	drive	ovr_asphalt	ovr_offroad	stats_spd_acc_hnd_off_str	real_life	map_pin_or_spawn	acq_or_rel
+dantes-vitello	丹特的小牛	Pegassi Dante's Vitello	超级跑车	特色	standard	unknown	1		advanced	AWD	873	297	8.6/8.9/8.6/3.8/3	Lamborghini Aventador	j4at1yg2	同底盘已标点:佩嘉西小牛(vitello)
+black-widow-emerus	黑寡妇艾梅鲁斯	Progen Black Widow Emerus	超级跑车	特色	standard	unknown	1		advanced	RWD	863	212	8.9/8.6/8.4/3.4/3.6	McLaren Senna	d5179vav	同底盘已标点:培罗艾梅鲁斯(emerus)
+seaspray-emerus	海洋喷涂艾梅鲁斯	Progen Seaspray Emerus	超级跑车	特色	standard	advanced	1	59900	advanced	RWD	863	213	8.9/8.6/8.4/3.4/3.6	McLaren Senna	n73wtkyg	同底盘已标点:培罗艾梅鲁斯(emerus)
+honeycomb-emerus	蜂窝艾梅鲁斯	Progen Honeycomb Emerus	超级跑车	特色	standard	unknown	1		advanced	RWD	862	213	8.9/8.6/8.4/3.4/3	McLaren Senna	jm2kyyjy	同底盘已标点:培罗艾梅鲁斯(emerus)
+purple-drank-emerus	紫水艾梅鲁斯	Progen Purple Drank Emerus	超级跑车	特色	standard	none	1	29900	advanced	RWD	862	157	8.5/8.4/8.8/2.8/3	McLaren Senna	e5394gkn	同底盘已标点:培罗艾梅鲁斯(emerus)
+royal-ruby-emerus	皇家红宝石艾梅鲁斯	Progen Royal Ruby Emerus	超级跑车	特色	standard	none	1	29900	advanced	RWD	852	213	8.6/8.4/8.4/3.4/3.6	McLaren Senna	ghh7r98j	同底盘已标点:培罗艾梅鲁斯(emerus)
+andrew-nodes-thrax	安德鲁·诺德的特拉克斯	Truffade Andrew Node's Thrax	超级跑车	特色	standard	none	1	70000	advanced	AWD	847	292	9.2/8.9/7.5/3.8/3	Bugatti Divo, Italdesign Zerouno	zw07e9sw	
+splattered-vitello	喷溅小牛	Pegassi Splattered Vitello	超级跑车	特色	standard	advanced	1	43750	advanced	AWD	844	296	8.4/8.6/8.2/3.8/3	Lamborghini Aventador	fn7vaqqy	同底盘已标点:佩嘉西小牛(vitello)
+emerus	培罗艾梅鲁斯	Progen Emerus	超级跑车	常规	standard	advanced	1	59900	none	RWD	837	210	8.3/8.3/8.4/3.4/3	McLaren Senna	emerus	同底盘已标点:黑寡妇艾梅鲁斯(black-widow-emerus),蜂窝艾梅鲁斯(honeycomb-emerus)
+vitello	佩嘉西小牛	Pegassi Vitello	超级跑车	常规	standard	advanced	1	43750	modern	AWD	832	297	8.2/8.4/8.2/3.8/3	Lamborghini Aventador	yqsrexck	同底盘已标点:丹特的小牛(dantes-vitello),唇彩小牛(lipgloss-vitello)
+lipgloss-vitello	唇彩小牛	Pegassi Lipgloss Vitello	超级跑车	特色	standard	unknown	1		advanced	AWD	832	297	8.2/8.4/8.2/3.8/3	Lamborghini Aventador	mmyc5q90	同底盘已标点:佩嘉西小牛(vitello)
+thrax	特卢菲特拉克斯	Truffade Thrax	超级跑车	常规	standard	advanced	1	100000	none	AWD	824	286	8.7/8.6/7.5/3.8/3	Bugatti Divo, Italdesign Zerouno		【街车极稀有】常规版街头极难遇到，强烈建议直接点击下方同底盘特色车「安德鲁·诺德的特拉克斯」（地图已有精确坐标，且第 2 章无追踪器即可直接登记！）。 | 同底盘已标点:安德鲁·诺德的特拉克斯(andrew-nodes-thrax)
+status-rsx	状态RSX	Grotti Status RSX	超级跑车	特色	standard	unknown	1		advanced	AWD	811	270	8.7/8.7/7/3.8/3	Ferrari SF90 Stradale	gb_standout-vehicle-290	
+dragon-gate-furia	龙门狂热	Piccia Dragon Gate Furia	超级跑车	特色	standard	unknown	1		advanced	RWD	810	239	8.5/8.6/7.3/3.6/3	Pininfarina Battista	x0waykpe	同底盘已标点:匹西亚狂热(furia)
+tsunami-zorrusso	海啸佐路索	Granforma Tsunami Zorrusso	超级跑车	特色	standard	advanced	1	87400	advanced	AWD	810	302	8.3/8.6/7.3/3.8/4	Italdesign Zerouno	ggvmepm8	同底盘已标点:格兰馥玛佐路索(zorrusso)
+dolce-vita-rsx	甜蜜生活RSX	Grotti Dolce Vita RSX	超级跑车	特色	standard	standard	1	40650	advanced	AWD	808	270	8.6/8.7/7/3.8/3	Ferrari SF90 Stradale	r5kb77k7	
+mojito-tempesta	莫吉托风暴	Pegassi Mojito Tempesta	超级跑车	特色	standard	unknown	1		advanced	AWD	807	284	8.2/8.6/7.3/3.8/3.7	Lamborghini Huracán/Centenario,…	wpn14577	同底盘已标点:佩嘉西风暴(tempesta)
+burnished-alvino	磨光阿尔维诺	Principe Burnished Alvino	超级摩托	特色	standard	unknown	1		none	RWD	804	118	7.6/8.3/7.9/2.3/4	Ducati Panigale V2 Sport Bike	mmg0gt6v	
+nagasaki-sfb-1000	长崎SFB 1000	Nagasaki SFB 1000	运动摩托车	常规	standard	none	1	10500	none	RWD	796	121	7.1/8.1/8.1/2.3/4	Suzuki GSX-R1000 (front) and Du…		【高频街区刷新】罪恶城大洋海滩（Ocean Beach）汤普森大道 Endzone 服装店门前及对面多个摩托刷点高频刷新（未刷出可存档读档）；萨尔顿、牲畜场、盖尔霍恩国…
+kds-sfb-1000	KD的SFB 1000	Nagasaki KD's SFB 1000	运动摩托车	特色	standard	unknown	1		none	RWD	796	121	7.1/8.1/8.1/2.3/4	Suzuki GSX-R1000 (front) and Du…		【第 4 章支线奖励】完成德雷·泉（Dre'Quan）支线任务「Photo/Shoot」后解锁，可在珍珠区（La Perle）拆车厂获取并开去喷漆室登记（约 $3,15…
+furia	匹西亚狂热	Piccia Furia	超级跑车	常规	standard	advanced	1	66250	modern	RWD	781	239	7.8/8.2/7.3/3.6/3	Pininfarina Battista	gfdz46wm	同底盘已标点:大猫狂热(big-cat-furia),龙门狂热(dragon-gate-furia)
+big-cat-furia	大猫狂热	Piccia Big Cat Furia	超级跑车	特色	standard	unknown	1		advanced	RWD	781	239	7.8/8.2/7.3/3.6/3	Pininfarina Battista	n09ccj9n	同底盘已标点:匹西亚狂热(furia)
+comet-s2	菲斯特陆上彗星S2	Pfister Comet S2	跑车	常规	standard	advanced	1	31250	modern	RWD	780	240	7.7/8/7.6/3.6/3	Porsche 911 Turbo S Cabriolet	comet-s2	
+gentrifier-comet	改良者陆上彗星	Pfister Gentrifier Comet	跑车	特色	standard	unknown	1		advanced	RWD	776	238	7.7/8/7.5/3.6/3	Porsche 911 Turbo S Cabriolet	bw57dq5x	
+pixel-elegy	像素挽歌	Annis Pixel Elegy	轿跑车	特色	standard	unknown	1		modern	AWD	776	150	7.3/8.5/7.2/2.3/3	Nissan Skyline GT-R	m2xx1mdd	
+emilios-lectro	艾米利欧的雷克卓	Principe Emilio's Lectro	运动摩托车	特色	standard	unknown	1		none	RWD	774	118	7.4/8.1/7.5/2.3/4	Ducati Streetfighter S, MV Agus…	xjeyk2w6	
+alvino-v1	普林西比阿尔维诺V1	Principe Alvino V1	超级摩托	常规	standard	none	1	9150	none	RWD	771	120	6.9/7.9/7.9/2.3/4	Ducati Panigale V2 Sport Bike	alvino-v1	
+smokescreen-carbon-rs	烟幕碳纤RS	Nagasaki Smokescreen Carbon RS	超级摩托	特色	standard	unknown	1		modern	RWD	768	120	7/8/7.6/2.3/4	Ducati 1199, EBR 1190RS		【竞速摩托系列特色车】属于 Race Bikes 系列独特涂装版，传统钥匙无需破解器，发现后开至 Two Wheel Fury 改装店登记。 | 同底盘已标点:长崎碳纤RS(carbon-rs)
+itali-rsx	古罗帝义塔力RSX	Grotti Itali RSX	超级跑车	常规	standard	advanced	1	40650	modern	AWD	762	270	7.5/8.1/7/3.8/3	Ferrari SF90 Stradale	itali-rsx	
+devils-rope-gauntlet	铁丝网铁腕	Bravado Devil's Rope Gauntlet	肌肉车	特色	standard	none	1	8500	modern	RWD	761	169	8.3/8.3/6.4/2.9/3.5	2018 Dodge Challenger Demon, 5t…	q1rb4dv3	
+rauls-tempesta	拉乌尔的风暴	Pegassi Raul's Tempesta	超级跑车	特色	standard	unknown	1		advanced	AWD	761	631	8.1/8.5/6.3/5.8/3	Lamborghini Huracán/Centenario,…	c74ssa6f	同底盘已标点:佩嘉西风暴(tempesta)
+class-act-comet	格调陆上彗星	Pfister Class Act Comet	跑车	特色	standard	advanced	1	34250	advanced	RWD	757	296	8.5/8.4/6.1/4/3	Rauh-Welt Porsche 911 930	fxdm11q0	
+gold-rope-infernus	金线炼狱魔	Pegassi Gold Rope Infernus	超级跑车	特色	standard	advanced	1	34750	advanced	RWD	757	240	8.3/8/6.6/3.6/3	Lamborghini Diablo, Cizeta V16T…	xkmy41j0	
+yagos-elegy	亚戈的挽歌	Annis Yago's Elegy	轿跑车	特色	standard	unknown	1		modern	AWD	757	208	7.4/8.4/6.7/2.9/3.7	Nissan Skyline GT-R		【第 3 章支线奖励】推进至第 3 章触发「Join a Street Race」街头赛支线，完成亚戈（Yago）系列竞速任务后即可低价登记占为己有（约 $6,000）。
+vice-vinyl-coquette	罪恶膜范艳妇	Invetero Vice Vinyl Coquette	跑车	特色	standard	unknown	1		advanced	RWD	753	245	8.2/8.1/6.4/3.6/3	Chevrolet Corvette C8	re742kf8	同底盘已标点:非凡艳妇(coquette)
+carbon-rs	长崎碳纤RS	Nagasaki Carbon RS	超级摩托	常规	standard	none	1	8750	none	RWD	750	120	6.7/7.7/7.6/2.3/4	Ducati 1199, EBR 1190RS	carbon-rs	同底盘已标点:上吊碳纤RS型(hung-carbon-rs)
+hung-carbon-rs	上吊碳纤RS型	Nagasaki Hung Carbon RS	超级摩托	特色	standard	none	1	2600	modern	RWD	750	120	6.7/7.7/7.6/2.3/4	Ducati 1199, EBR 1190RS	qp1vmy41	同底盘已标点:长崎碳纤RS(carbon-rs)
+zorrusso	格兰馥玛佐路索	Granforma Zorrusso	超级跑车	常规	standard	none	1	87400	modern	AWD	749	301	7.5/7.8/7.1/3.8/3	Italdesign Zerouno	btz2cfjv	同底盘已标点:海啸佐路索(tsunami-zorrusso)
+tempesta	佩嘉西风暴	Pegassi Tempesta	超级跑车	常规	standard	none	1	38750	modern	AWD	748	284	7.6/7.8/6.9/3.8/3	Lamborghini Huracán/Centenario,…	ztmt87bh	同底盘已标点:金潮风暴(gold-rush-tempesta),莫吉托风暴(mojito-tempesta)
+gold-rush-tempesta	金潮风暴	Pegassi Gold Rush Tempesta	超级跑车	特色	standard	unknown	1		advanced	AWD	748	284	7.6/7.8/6.9/3.8/3	Lamborghini Huracán/Centenario,…	x5k204ah	同底盘已标点:佩嘉西风暴(tempesta)
+valiant-tempesta	英勇风暴	Pegassi Valiant Tempesta	超级跑车	特色	standard	none	1	38750	modern	AWD	748	284	7.6/7.8/6.9/3.8/3	Lamborghini Huracán/Centenario,…	nawegxmc	同底盘已标点:佩嘉西风暴(tempesta)
+double-t	丁卡双T	Dinka Double-T	超级摩托	常规	standard	none	1	6250	none	RWD	744	120	6.3/7.9/7.4/2.3/4	Honda CBR		【街区刷新】罪恶城城区主干道、商业停车场高频刷新；建议优先直接定位下方同底盘特色变体（固定停放无需碰运气）。 | 同底盘已标点:压花天鹅绒双T(crushed-velvet-double-t)
+crushed-velvet-double-t	压花天鹅绒双T	Dinka Crushed Velvet Double-T	超级摩托	特色	standard	unknown	1		none	RWD	744	120	6.3/7.9/7.4/2.3/4	Honda CBR	t10eb0ra	
+bloodless-jugular	无血扼喉	Ocelot Bloodless Jugular	轿车	特色	standard	standard	1	28550	modern	AWD	728	146	7.4/8.2/6.1/2.6/3	Jaguar XE SV Project 8	b1yways9	同底盘已标点:欧斯洛扼喉(jugular)
+lectro	普林西比雷克卓	Principe Lectro	运动摩托车	常规	standard	none	1	5400	none	RWD	726	117	6.4/7.4/7.5/2.3/4	Ducati Streetfighter S, MV Agus…		【街区刷新】罪恶城繁华商圈、海滨大道、大型停车场及赛车热点周边白天车流与车位中随机刷出；也可直接定位下方同底盘特色变体。 | 同底盘已标点:艾米利欧的雷克卓(emilios-lectro)
+hornet-growler	大黄蜂嚎叫者	Pfister Hornet Growler	跑车	特色	standard	unknown	1		advanced	RWD	719	279	6.6/7.6/7/3.8/3	Porsche 718 Cayman	xkq1prcn	同底盘已标点:菲斯特嚎叫者(growler)
+1010-cheetah	1010猎豹	Grotti 1010 Cheetah	超级跑车	特色	standard	unknown	1		advanced	RWD	708	283	7.7/7.1/6.6/3.9/3	Ferrari Testarossa, 512 BB	m3byvtsn	【全收集奖励】① 在手机 Snapmatic 找到艺术家「1010」帖子激活挑战；② 拍齐地图全部 5 幅「1010壁画」；③ 前往萨尔顿南区仓库输入密码 1010，解…
+coquette-d10	非凡艳妇D10	Invetero Coquette D10	跑车	常规	standard	advanced	1	28150	modern	RWD	707	238	7/7.5/6.5/3.6/3	Chevrolet Corvette C8	k14cmdg8	
+burning-cypher	燃烧塞弗	Übermacht Burning Cypher	轿跑车	特色	standard	unknown	1		modern	RWD	707	124	8/8.3/5.2/2.4/3	BMW M2 (F87) with some design c…		【第 3 章改装特色车】属于 Stock Car 稀有变体，通常锁在工业区集装箱/车库内，需第 3 章切割器或破解工具取得后前往 Vice Auto Customs 登… | 同底盘已标点:绝品塞弗(cypher)
+gauntlet-hellfire	冒险家铁腕地狱火	Bravado Gauntlet Hellfire	肌肉车	常规	standard	standard	1	28400	modern	RWD	705	240	7.8/7.8/5.7/3.6/3	2018 Dodge Challenger Demon, 5t…	r4t46e0v	
+copperheads-gauntlet	铜头蛇铁腕	Bravado Copperheads Gauntlet	肌肉车	特色	standard	standard	1	28400	modern	RWD	703	324	7.8/7.8/5.7/4.2/3	2018 Dodge Challenger Demon, 5t…	mj92fq2c	
+dogfight-fcr	空中缠斗FCR	Übermacht Dogfight FCR	运动摩托车	特色	standard	unknown	1		none	RWD	701	119	6.3/7.7/6.5/2.3/4	BMW R100		【特色改装摩托】复古咖啡赛车变体，多见于小型机场周边与复古改装聚点，也可先看常规 FCR 1000 或其他已标点变体。
+infernus-96	佩嘉西炼狱魔 '96	Pegassi Infernus '96	超级跑车	常规	standard	advanced	1	34750	modern	RWD	698	328	7.1/7.3/6.5/4.3/3	Lamborghini Diablo, Cizeta V16T…	xen1zxjb	
+nightlight-schafter	夜光莎夫特	Benefactor Nightlight Schafter	轿车	特色	standard	none	1	3650	modern	RWD	698	187	7.2/7.5/6.2/2.9/3	Mercedes-Benz C Class (W205)	x13xpym6	
+neon	菲斯特霓虹	Pfister Neon	跑车	常规	standard	advanced	1	24250	modern	AWD	683	357	7.1/7.4/5.9/3.9/3	Porsche Taycan, Porsche 918 Spy…	neon	
+booty-fcr-1000	动人FCR 1000	Übermacht Booty FCR 1000	运动摩托车	特色	standard	unknown	1		none	RWD	681	119	5.9/7.4/6.5/2.3/4	BMW R100	rrbvymcx	
+bermacht-fcr-1000	绝品FCR 1000	Übermacht FCR 1000	运动摩托车	常规	standard	none	1	4450	none	RWD	673	210	5.9/7.4/6.4/3.3/4	BMW R100		【街区刷新】罪恶城工业区、复古街区与郊区道路随机刷新；建议优先直接去地图定位下方同底盘特色变体。 | 同底盘已标点:动人FCR 1000(booty-fcr-1000)
+pop-art-cypher	流行艺术塞弗	Übermacht Pop Art Cypher	轿跑车	特色	standard	unknown	1		modern	RWD	669	272	7.1/7.8/5.2/3.9/3	BMW M2 (F87) with some design c…	qk9gvfft	同底盘已标点:绝品塞弗(cypher)
+schutzen	贝飞特速神	Benefactor Schutzen	轿跑车	常规	standard	advanced	1	31750	none	RWD	662	243	6.7/7.1/5.9/3.6/3	Vision Mercedes-Maybach 6 Cabri…	schutzen	同底盘已标点:D调的速神(dwnplys-schutzen)
+jugular	欧斯洛扼喉	Ocelot Jugular	轿车	常规	standard	standard	1	28550	modern	AWD	661	394	6.5/7.3/5.8/4.5/3	Jaguar XE SV Project 8	jugular	同底盘已标点:无血扼喉(bloodless-jugular)
+carbonizzare	古罗帝汗血宝马	Grotti Carbonizzare	跑车	常规	standard	advanced	1	28300	modern	RWD	657	236	6.3/7.1/6/3.6/3	V12 Zagato rear, Nissan GT-R, F…	carbonizzare	
+driveshaft-banshee	《传动轴》女妖	Bravado DriveShaft Banshee	跑车	特色	standard	unknown	1		advanced	RWD	657	743	7.3/7.4/5.2/6.9/3.4	Dodge Viper	gfa2rsa8	同底盘已标点:冒险家女妖(banshee)
+bareback-cypher	裸露塞弗	Übermacht Bareback Cypher	轿跑车	特色	standard	unknown	1		modern	RWD	656	574	7.2/7.8/4.9/5.7/3	BMW M2 (F87) with some design c…	y47bv47r	同底盘已标点:绝品塞弗(cypher)
+dwnplys-schutzen	D调的速神	Benefactor DWNPLY's Schutzen	轿跑车	特色	standard	unknown	1		advanced	RWD	656	329	6.6/7.1/5.8/4.2/3	Vision Mercedes-Maybach 6 Cabri…	yy4xtraw	同底盘已标点:贝飞特速神(schutzen)
+twinstripe-vigero	双条纹活力够	Declasse Twinstripe Vigero	肌肉车	特色	standard	unknown	1		modern	RWD	656	219	7.1/7.1/5.6/3.4/3	Chevrolet Camaro Gen VI	zs3ct1w0	
+queen-bee-paragon	蜂后帕拉贡	Ascot Queen Bee Paragon	轿跑车	特色	standard	unknown	1		advanced	AWD	654	316	6.2/7.2/5.9/3.9/3	2018 Bentley Continental GT	e01hvaft	同底盘已标点:阿斯科帕拉贡(paragon)
+chameleon-elegy	变色龙挽歌	Annis Chameleon Elegy	轿跑车	特色	standard	unknown	1		modern	AWD	652	295	6.9/7.8/4.8/3.9/3	Nissan Skyline GT-R	tdn42f4t	
+paragon	阿斯科帕拉贡	Ascot Paragon	轿跑车	常规	standard	advanced	1	31400	modern	AWD	650	316	6.2/7.2/5.8/3.9/3	2018 Bentley Continental GT	a3hxq38g	同底盘已标点:蜂后帕拉贡(queen-bee-paragon)
+esskey	普林西比爱时吉	Principe Esskey	运动摩托车	常规	standard	none	1	4250	none	RWD	649	188	5.7/6.8/6.5/3.1/4	Ducati Scrambler	esskey	同底盘已标点:丰满爱时吉(thicc-esskey)
+comet-88	菲斯特陆上彗星 '88	Pfister Comet '88	跑车	常规	standard	advanced	1	34250	none	RWD	640	279	6.1/6.4/6.5/4/3.7	Rauh-Welt Porsche 911 930	comet-88	
+lagoon-schafter	泻湖莎夫特	Benefactor Lagoon Schafter	轿车	特色	standard	unknown	1		modern	RWD	639	278	7.6/7.5/4.5/3.9/3	Mercedes-Benz C Class (W205)	wm1eh4zr	
+blue-drake-penumbra	蓝色德雷克半影使者	Maibatsu Blue Drake Penumbra	轿跑车	特色	standard	unknown	1		none	FWD	637	155	6.3/6.9/5.7/2.6/3	2nd Generation Mitsubishi Eclip…	hhxm0be6	同底盘已标点:麦霸子半影使者(penumbra)
+raiden	旋风雷电	Coil Raiden	轿车	常规	standard	standard	1	27750	modern	AWD	636	445	6.7/7.7/4.7/4.5/3	Tesla Model S	raiden	
+growler	菲斯特嚎叫者	Pfister Growler	跑车	常规	standard	standard	1	29450	modern	RWD	635	280	5.5/6.3/6.8/3.9/3	Porsche 718 Cayman	growler	同底盘已标点:泡泡糖嚎叫者(bubblegum-growler),大黄蜂嚎叫者(hornet-growler)
+murica-dominator	老美公路霸者	Vapid Murica Dominator	肌肉车	特色	standard	unknown	1		modern	RWD	635	219	6.5/7/5.5/2.8/3	Ford Mustang SVT Cobra R (New E…	v1vk236y	同底盘已标点:威皮公路霸者(dominator)
+firebug-dominator	火虫公路霸者	Vapid Firebug Dominator	肌肉车	特色	standard	none	1	2950	none	RWD	632	305	6.5/7.2/5.2/4.1/3	Ford Mustang	zthy8e8w	同底盘已标点:威皮公路霸者(dominator)
+dominator-gt	威皮公路霸者GT	Vapid Dominator GT	肌肉车	常规	standard	standard	1	10750	modern	RWD	631	283	6.3/6.8/5.7/3.9/3	2018-2023 Ford Mustang Converti…	dominator-gt	
+vigero-zx-convertible	绝致活力够ZX敞篷版	Declasse Vigero ZX Convertible	肌肉车	常规	standard	advanced	1	28750	modern	RWD	627	272	6.6/6.8/5.4/3.9/3	Chevrolet Camaro Gen VI	vigero-zx-convertible	
+darkling-dominator	暗灵公路霸者	Vapid Darkling Dominator	肌肉车	特色	standard	unknown	1		modern	RWD	626	280	6.7/7.3/4.9/3.9/3	Ford Mustang SVT Cobra R (New E…	q2chj96a	同底盘已标点:威皮公路霸者(dominator)
+buttermilk-comet-retro	酪乳陆上彗星怀旧版	Pfister Buttermilk Comet Retro	跑车	特色	standard	unknown	1		advanced	RWD	625	379	6.2/6.4/6.1/4.6/3	Rauh-Welt Porsche 911 930	cbkmv5y4	
+charred-toros	焦黑奔牛	Pegassi Charred Toros	SUV	特色	standard	none	1	8950	advanced	AWD	623	525	6.8/7.9/4.1/5.2/3	Lamborghini Urus, Lamborghini A…	sred404t	同底盘已标点:佩嘉西奔牛(toros)
+cypher	绝品塞弗	Übermacht Cypher	轿跑车	常规	standard	standard	1	23000	modern	RWD	622	369	6.5/7.2/4.9/4.5/3	BMW M2 (F87) with some design c…	cypher	同底盘已标点:裸露塞弗(bareback-cypher),流行艺术塞弗(pop-art-cypher)
+coquette	非凡艳妇	Invetero Coquette	跑车	常规	standard	standard	1	24000	none	RWD	621	272	6.1/6.8/5.5/3.9/3	Corvette C7, 2014 Corvette Stin…	coquette	同底盘已标点:执法者艳妇(enforcer-coquette),地牢艳妇(oubliette-coquette)
+v-str	亚班尼V-STR	Albany V-STR	轿车	常规	standard	standard	1	14750	modern	RWD	616	373	7/7.2/4.5/4.5/3	2019 Cadillac CTS-V	v-str	
+bubblegum-growler	泡泡糖嚎叫者	Pfister Bubblegum Growler	跑车	特色	standard	unknown	1		advanced	RWD	616	274	5.4/6.1/6.5/3.8/3	Porsche 718 Cayman	zb5t3fnk	同底盘已标点:菲斯特嚎叫者(growler)
+pacific-manchez	太平洋曼切兹	Maibatsu Pacific Manchez	越野摩托	特色	standard	unknown	1		none	RWD	616	134	5.2/7.5/5.2/2.5/4	500cc KTM	zs6bzk96	同底盘已标点:麦霸子曼切兹(manchez)
+vanessas-growler	凡妮莎的嚎叫者	Pfister Vanessa's Growler	跑车	特色	standard	unknown	1		advanced	RWD	616	274	5.4/6.1/6.5/3.8/3	Porsche 718 Cayman	wwe9xy4z	同底盘已标点:菲斯特嚎叫者(growler)
+driveshaft-sovereign	《传动轴》君主	Western DriveShaft Sovereign	Chopper 摩托	特色	standard	unknown	1		none	RWD	615	202	6.1/6.4/5.8/3.3/4	Harley Davidson Road King	nq00pdr1	
+thicc-esskey	丰满爱时吉	Principe Thicc Esskey	运动摩托车	特色	standard	unknown	1		none	RWD	614	745	5.6/6.8/5.7/7.1/4	Ducati Scrambler	xr7sga4z	同底盘已标点:普林西比爱时吉(esskey)
+banshee	冒险家女妖	Bravado Banshee	跑车	常规	standard	standard	1	24500	modern	RWD	611	279	6/6.3/5.8/3.8/3	Dodge Viper	gdyeg1mf	同底盘已标点:《传动轴》女妖(driveshaft-banshee)
+blood-fever-sovereign	血液狂热君主	Western Blood Fever Sovereign	Chopper 摩托	特色	standard	unknown	1		none	RWD	611	199	5.9/6.3/5.8/3.3/4	Harley Davidson Road King	a68wepc8	
+bourbon-windsor	波本温莎	Buckingham Bourbon Windsor	轿跑车	特色	standard	none	1	9500	advanced	RWD	607	389	7.3/7.3/4/4.6/4.8	Rolls-Royce Ghost & Rolls-Royce…	z4c9qyb7	
+kinetic-dominator	力场公路霸者	Vapid Kinetic Dominator	肌肉车	特色	standard	unknown	1		modern	RWD	607	279	6.4/7/4.9/3.9/3	Ford Mustang SVT Cobra R (New E…	b9pr5fkc	同底盘已标点:威皮公路霸者(dominator)
+lustrous-toros	光泽动人奔牛	Pegassi Lustrous Toros	SUV	特色	standard	advanced	1	29900	advanced	AWD	604	396	6/7.1/4.8/4.5/3	Lamborghini Urus, Lamborghini A…	xtex1xey	同底盘已标点:佩嘉西奔牛(toros)
+freddies-dubsta	弗雷迪的迪布达	Benefactor Freddie's Dubsta	SUV	特色	standard	unknown	1		modern	AWD	603	494	6.5/7.6/3.9/5/3	Mercedes-Benz G-Class	mhgb019d	同底盘已标点:贝飞特迪布达(dubsta)
+pharaoh-sanchez	法老桑切斯	Maibatsu Pharaoh Sanchez	越野摩托	特色	standard	unknown	1		none	RWD	603	129	5/7.3/5.2/2.4/4	2006-2009 Yamaha YZ450F, 2007 K…	x10wh744	同底盘已标点:麦霸子桑切斯(sanchez)
+royal-sanchez	皇家桑切斯	Maibatsu Royal Sanchez	越野摩托	特色	standard	unknown	1		none	RWD	603	129	5/7.3/5.2/2.4/4	2006-2009 Yamaha YZ450F, 2007 K…	be3482gb	同底盘已标点:麦霸子桑切斯(sanchez)
+emerald-zombie-bobber	翡翠鞭尸者	Western Emerald Zombie Bobber	Chopper 摩托	特色	standard	unknown	1		none	RWD	599	211	5.5/6.6/5.5/3.3/4	Bobber variant of Harley Davids…	c957kmjd	同底盘已标点:西部鞭尸者(zombie-bobber)
+malibu-zombie-bobber	马里布鞭尸者	Western Malibu Zombie Bobber	Chopper 摩托	特色	standard	unknown	1		none	RWD	598	214	5.7/6.4/5.5/3.3/4	Bobber variant of Harley Davids…	wax13b89	同底盘已标点:西部鞭尸者(zombie-bobber)
+toros	佩嘉西奔牛	Pegassi Toros	SUV	常规	standard	advanced	1	29900	modern	AWD	594	472	6/7/4.6/5.1/3	Lamborghini Urus, Lamborghini A…	toros	同底盘已标点:焦黑奔牛(charred-toros),光泽动人奔牛(lustrous-toros)
+windsor-drop	白金汉温莎敞篷版	Buckingham Windsor Drop	轿跑车	常规	standard	advanced	1	31650	modern	RWD	590	366	6/6.9/4.7/4.3/3	Rolls-Royce Ghost & Rolls-Royce…	windsor-drop	
+searing-zombie-bobber	灼热鞭尸者	Western Searing Zombie Bobber	Chopper 摩托	特色	standard	none	1	3750	none	RWD	590	213	5.6/6.3/5.5/3.3/4	Bobber variant of Harley Davids…	vgpdg5xe	同底盘已标点:西部鞭尸者(zombie-bobber)
+gilf-windsor	熟妇温莎	Buckingham GILF Windsor	轿跑车	特色	standard	unknown	1		advanced	RWD	589	372	6/6.9/4.6/4.4/3	Rolls-Royce Ghost & Rolls-Royce…	yydwxgn3	
+gold-scarab-windsor	金甲虫温莎	Buckingham Gold Scarab Windsor	轿跑车	特色	standard	unknown	1		advanced	RWD	588	369	6/6.9/4.6/4.3/3	Rolls-Royce Ghost & Rolls-Royce…	nyqwe3jc	
+oxygen-zombie-bobber	氧气鞭尸者	Western Oxygen Zombie Bobber	Chopper 摩托	特色	standard	unknown	1	12500	none	RWD	585	207	5.4/6.3/5.5/3.3/4	Bobber variant of Harley Davids…	rpkvmp7q	同底盘已标点:西部鞭尸者(zombie-bobber)
+rampant-stallion	狂暴种马	Classique Rampant Stallion	肌肉车	特色	standard	unknown	1		modern	RWD	585	229	6.8/7.2/3.9/3.4/3	68 - '69 & '70 - '71 Oldsmobile…	fn17f7ar	
+audacity-sanchez	大胆城桑切斯	Maibatsu AudaCity Sanchez	越野摩托	特色	standard	unknown	1		none	RWD	581	774	4.7/6.9/5.2/7.7/4	2006-2009 Yamaha YZ450F, 2007 K…		【第 3 章支线】前往大洋海滩南端公园紫色问号（黑粉帐篷）接取 Papa Audacity「The Unknown Stuntman」特技支线系列，期间/完成后在罪恶戴… | 同底盘已标点:麦霸子桑切斯(sanchez)
+fatstaks-dubsta	多金迪布达	Benefactor Fatstaks Dubsta	SUV	特色	standard	unknown	1		modern	AWD	581	416	6.2/7.2/4/4.4/3	Mercedes-Benz G-Class	dkgv598m	同底盘已标点:贝飞特迪布达(dubsta)
+vectre	皇霸天韦柯特	Emperor Vectre	轿跑车	常规	standard	standard	1	14750	modern	RWD	579	345	5.6/6.5/5.1/4.5/3	Lexus RC F	vectre	
+cultist-nightblade	邪教分子夜刃	Western Cultist Nightblade	Chopper 摩托	特色	standard	unknown	1		none	RWD	579	108	4.5/6/6.1/2.2/4	Harley Davidson Night Rod Speci…	hcrcd7s1	同底盘已标点:西部夜刃(nightblade)
+diamond-jubilee	钻石吉伯力	Buckingham Diamond Jubilee	SUV	特色	standard	advanced	1	34900	advanced	AWD	577	383	5.9/6.8/4.5/4.5/3	Rolls-Royce Cullinan	cnz6vxwt	同底盘已标点:白金汉吉伯力(jubilee)
+pink-licorice-astron	粉色甘草宇航	Pfister Pink Licorice Astron	SUV	特色	standard	unknown	1		modern	AWD	577	353	5.3/6.5/5.1/4.5/3	Porsche Macan	tvy0b5bz	同底盘已标点:菲斯特宇航(astron)
+tropical-manchez	热带曼切兹	Maibatsu Tropical Manchez	越野摩托	特色	standard	none	1	800	none	RWD	577	771	4.7/6.8/5.2/7.7/4	500cc KTM	s5nc8z82	同底盘已标点:麦霸子曼切兹(manchez)
+8f-drafter	奥北8F尾随者	Obey 8F Drafter	轿跑车	常规	standard	standard	1	18650	modern	AWD	576	370	5.3/6.6/5/4.5/3	2018 Audi RS5 Coupe	8f-drafter	
+astron	菲斯特宇航	Pfister Astron	SUV	常规	standard	standard	1	15500	modern	AWD	576	352	5.3/6.5/5.1/4.5/3	Porsche Macan	astron	同底盘已标点:粉色甘草宇航(pink-licorice-astron)
+sandblasted-cliffhanger	喷砂高潮	Western Sandblasted Cliffhanger	越野摩托	特色	standard	unknown	1		none	RWD	574	744	5.3/6.2/5.4/7.7/4	Harley Davidson XR-750		【第 3 章集装箱】马里亚纳郡防波堤采石场（Breakwater Quarry）边缘叠放的黄色 SCOOP 集装箱内，需第 3 章任务「Meet the Heders」…
+peacock-sovereign	孔雀君主	Western Peacock Sovereign	Chopper 摩托	特色	standard	unknown	1		none	RWD	573	186	4.9/5.9/5.8/3.1/4	Harley Davidson Road King	pr7jdpev	
+schafter-v12	贝飞特莎夫特V12	Benefactor Schafter V12	跑车	常规	standard	standard	1	10650	modern	RWD	571	376	6/6.6/4.5/4.5/3	Brabus E V12	schafter-v12	
+obsidian-sovereign	黑曜君主	Western Obsidian Sovereign	Chopper 摩托	特色	standard	unknown	1		none	RWD	571	186	4.9/5.8/5.8/3.1/4	Harley Davidson Road King	k8ynakxw	
+elegy-90	爱尼仕挽歌 '90	Annis Elegy '90	轿跑车	常规	standard	standard	1	14250	none	AWD	568	285	5.5/6.4/4.9/3.9/3	Nissan Skyline GT-R	elegy-90	
+venturas-blvd-elegy	文加斯大道挽歌	Annis Venturas BLVD Elegy	轿跑车	特色	standard	unknown	1		none	AWD	568	285	7.6/8.6/6.8/4/3.7	Nissan Skyline GT-R	gb_standout-vehicle-223	
+nightblade	西部夜刃	Western Nightblade	Chopper 摩托	常规	standard	none	1	9250	none	RWD	560	176	4.4/5.9/5.8/3/4	Harley Davidson Night Rod Speci…	f6k20812	同底盘已标点:邪教分子夜刃(cultist-nightblade)
+bloodbath-phoenix	浴血不死鸟	Imponte Bloodbath Phoenix	肌肉车	特色	standard	none	1	3550	modern	RWD	560	402	6.2/6.7/3.9/4.8/3	Chevy Camaro, Pontiac Firebird …	xrg2984j	
+buffalo-19	冒险家猛牛 '19	Bravado Buffalo '19	轿车	常规	standard	standard	1	11250	modern	RWD	557	358	5.5/6.4/4.7/4.4/3	2015 Dodge Charger	buffalo-19	
+magma-cliffhanger	岩浆高潮	Western Magma Cliffhanger	越野摩托	特色	standard	none	1	9400	none	RWD	556	728	4.9/5.9/5.4/7.7/4	Harley Davidson XR-750	xmw2p34d	
+cliffhanger-72	西部高潮 '72	Western Cliffhanger '72	越野摩托	常规	standard	none	1	9400	none	RWD	554	726	4.9/5.8/5.4/7.7/4	Harley Davidson XR-750	cliffhanger-72	
+jackals-sanchez	胡狼桑切斯	Maibatsu Jackals Sanchez	越野摩托	特色	standard	unknown	1		none	RWD	553	747	4.2/6.5/5.2/7.7/4	2006-2009 Yamaha YZ450F, 2007 K…	adk64rwa	同底盘已标点:麦霸子桑切斯(sanchez)
+dominator-asp	威皮公路霸者ASP	Vapid Dominator ASP	肌肉车	常规	standard	standard	1	11250	none	RWD	552	337	5.7/6.2/4.6/4.4/3	Ford Mustang SVT Cobra R (New E…	dominator-asp	
+schyster-pmp-700	赛乐斯特PMP 700	Schyster PMP 700	轿车	常规	standard	standard	1	5400	none	RWD	551	353	5.8/6.4/4.3/4.5/3	Second-generation Chrysler 300 …	schyster-pmp-700	
+caliente-picador	火辣斗牛士	Declasse Caliente Picador	肌肉车	特色	standard	none	1	2950	modern	RWD	549	369	6.6/6.7/3.5/4.4/3	Chevrolet El Camino	za56g5s9	
+memorial-sanchez	纪念款桑切斯	Maibatsu Memorial Sanchez	越野摩托	特色	standard	unknown	1		none	RWD	548	739	4.2/6.3/5.2/7.7/4	2006-2009 Yamaha YZ450F, 2007 K…	gtc097bs	同底盘已标点:麦霸子桑切斯(sanchez)
+sals-chino	萨尔的奇诺	Dundreary Sal's Chino	肌肉车	特色	standard	unknown	1		modern	RWD	544	208	6/6.6/3.8/2.5/3	1965 Lincoln Continental, 1965 …	c8wvpjdk	
+emancipator-stallion	解放者种马	Classique Emancipator Stallion	肌肉车	特色	standard	none	1	10650	modern	RWD	541	364	6.3/6.4/3.8/4.5/5	68 - '69 & '70 - '71 Oldsmobile…	k903xd6f	
+pink-sunset-baller	粉色日落行者	Gallivanter Pink Sunset Baller	SUV	特色	standard	unknown	1		none	AWD	541	353	5.1/6.2/4.6/4.5/3	Range Rover Evoque/Range Rover …	sfmvrszg	同底盘已标点:悠游行者(baller)
+spiderweb-coquette	蛛网艳妇	Invetero Spiderweb Coquette	肌肉车	特色	standard	unknown	1		modern	RWD	541	375	6.8/6.6/3.3/4.4/3	Chevrolet Corvette C2	epr8dmvy	同底盘已标点:非凡艳妇(coquette)
+baller-st-d	悠游行者ST-D	Gallivanter Baller ST-D	SUV	常规	standard	standard	1	27600	modern	AWD	540	441	5.3/6.4/4.2/5/3	Fifth-generation Range Rover (L…	baller-st-d	
+big-shot-baller-std	大人物行者STD	Gallivanter Big Shot Baller-STD	SUV	特色	standard	unknown	1		modern	AWD	540	439	5.3/6.4/4.2/5/3	Fifth-generation Range Rover (L…	m3d19hx2	
+anarchist-dominator	无政府主义者公路霸者	Vapid Anarchist Dominator	肌肉车	特色	standard	unknown	1		none	RWD	539	126	5.9/6.4/3.9/2.4/3	Ford Mustang (1st Gen)	akq74p38	同底盘已标点:威皮公路霸者(dominator)
+jubilee	白金汉吉伯力	Buckingham Jubilee	SUV	常规	standard	advanced	1	34900	modern	AWD	538	440	5.4/6.1/4.4/5.1/3	Rolls-Royce Cullinan	jubilee	同底盘已标点:钻石吉伯力(diamond-jubilee),公主吉伯力(princess-jubilee)
+dominator	威皮公路霸者	Vapid Dominator	肌肉车	常规	standard	none	1	9900	none	RWD	537	275	5.6/6/4.4/3.9/3	Ford Mustang	dominator	同底盘已标点:无政府主义者公路霸者(anarchist-dominator),暗灵公路霸者(darkling-dominator)
+cherry-bomb-chino	樱桃炸弹奇诺	Dundreary Cherry Bomb Chino	肌肉车	特色	standard	none	1	5300	modern	RWD	537	357	6/6.6/3.6/4.2/3	1965 Lincoln Continental, 1965 …	yqryamvp	
+smuggler-caracara	走私贩卡拉卡拉	Vapid Smuggler Caracara	皮卡	特色	standard	none	1	5550	modern	AWD	537	814	5.9/7.3/3/7.6/4.2	2nd gen Ford F-150 Raptor (P552)	xc49rszr	
+dirt-rocket-zombie-bobber	尘土火箭鞭尸者	Western Dirt Rocket Zombie Bobber	Chopper 摩托	特色	standard	unknown	1		none	RWD	534	702	4.8/6/4.8/7.1/4	Bobber variant of Harley Davids…	n50csvg1	同底盘已标点:西部鞭尸者(zombie-bobber)
+turbo-ruiner	涡轮增压灭世暴徒	Imponte Turbo Ruiner	轿跑车	特色	standard	unknown	1		none	RWD	534	376	5.9/6.4/3.8/4.4/3	Pontiac Trans Am/Chevrolet Cama…	xy8q1r1v	
+baller	悠游行者	Gallivanter Baller	SUV	常规	standard	standard	1	10000	modern	AWD	533	423	5.1/6.2/4.4/5/3	Range Rover Evoque/Range Rover …	baller	同底盘已标点:粉色日落行者(pink-sunset-baller)
+moses-sultan	摩西的王者	Emperor Moses' Sultan	跑车	特色	standard	unknown	1		none	AWD	533	352	4.9/6.1/4.6/4.5/3	Lexus IS, Mitsubishi Lancer Evo…	gb_standout-vehicle-200	同底盘已标点:皇霸天王者(sultan)
+drifter-elegy	漂移手挽歌	Annis Drifter Elegy	轿跑车	特色	standard	standard	1	14250	modern	AWD	532	114	7.1/7/2.4/2.2/3.7	Nissan Skyline GT-R	esgpbazn	
+driveshaft-gauntlet	《传动轴》铁腕	Bravado DriveShaft Gauntlet	肌肉车	特色	standard	unknown	1		modern	RWD	532	272	6.3/6.3/3.7/3.9/3	First generation Dodge Challeng…	bhhy0t4y	
+revenant-gauntlet	亡魂铁腕	Bravado Revenant Gauntlet	肌肉车	特色	standard	unknown	1		modern	RWD	532	270	6.3/6.2/3.7/3.9/3	First generation Dodge Challeng…	xbxnbf1t	
+sultan	皇霸天王者	Emperor Sultan	跑车	常规	standard	none	1	5400	none	AWD	528	352	4.9/6.1/4.4/4.5/3	Lexus IS, Mitsubishi Lancer Evo…	sultan	同底盘已标点:摩西的王者(moses-sultan)
+zombie-bobber	西部鞭尸者	Western Zombie Bobber	Chopper 摩托	常规	standard	advanced	1	12500	none	RWD	526	164	4.4/5.3/5.5/2.9/4	Bobber variant of Harley Davids…	zombie-bobber	同底盘已标点:尘土火箭鞭尸者(dirt-rocket-zombie-bobber),翡翠鞭尸者(emerald-zombie-bobber)
+oubliette-coquette	地牢艳妇	Invetero Oubliette Coquette	肌肉车	特色	standard	unknown	1		modern	RWD	525	368	6.5/6.3/3.3/4.4/3	Chevrolet Corvette C2	kb13s644	同底盘已标点:非凡艳妇(coquette)
+sanchez	麦霸子桑切斯	Maibatsu Sanchez	越野摩托	常规	standard	none	1	3950	none	RWD	524	715	3.9/5.9/5.2/7.7/4	2006-2009 Yamaha YZ450F, 2007 K…	sanchez	同底盘已标点:狂战士桑切斯(berserker-sanchez),胡狼桑切斯(jackals-sanchez)
+berserker-sanchez	狂战士桑切斯	Maibatsu Berserker Sanchez	越野摩托	特色	standard	unknown	1		none	RWD	524	715	3.9/5.9/5.2/7.7/4	2006-2009 Yamaha YZ450F, 2007 K…	gb_standout-vehicle-175	同底盘已标点:麦霸子桑切斯(sanchez)
+highwayman-sanchez	响马桑切斯	Maibatsu Highwayman Sanchez	越野摩托	特色	standard	unknown	1		none	RWD	524	715	3.9/5.9/5.2/7.7/4	2006-2009 Yamaha YZ450F, 2007 K…		【竞速摩托系列特色车】属于 Race Bikes 系列越野改装版，传统钥匙可直接骑走，开至盖尔霍恩港 Dirt Merchants 登记。 | 同底盘已标点:麦霸子桑切斯(sanchez)
+sunset-sanchez	日落桑切斯	Maibatsu Sunset Sanchez	越野摩托	特色	standard	unknown	1		none	RWD	523	728	3.9/5.9/5.2/8.1/4	2006-2009 Yamaha YZ450F, 2007 K…	q4mqgjez	同底盘已标点:麦霸子桑切斯(sanchez)
+cheshire-rebel	柴郡叛逆男女	Karin Cheshire Rebel	皮卡	特色	standard	unknown	1		none	AWD	522	428	5.4/5.9/4.3/5.4/5	Toyota Hilux	qnms1tb9	
+manchez	麦霸子曼切兹	Maibatsu Manchez	越野摩托	常规	standard	none	1	2700	none	RWD	521	712	3.9/5.8/5.2/7.7/4	500cc KTM	manchez	同底盘已标点:自我之路曼切兹(myways-manchez),太平洋曼切兹(pacific-manchez)
+myways-manchez	自我之路曼切兹	Maibatsu MyWays Manchez	越野摩托	特色	standard	none	1	2700	none	RWD	521	712	3.9/5.8/5.2/7.7/4	500cc KTM	xj8vmq51	同底盘已标点:麦霸子曼切兹(manchez)
+flipside-enduro	翻面恩斗罗	Dinka Flipside Enduro	越野摩托	特色	standard	unknown	1		none	RWD	519	706	3.9/5.7/5.2/7.6/4	Honda XL350, XR500 & CB Series	gb_standout-vehicle-303	
+tailgater-s	奥北密探S	Obey Tailgater S	轿车	常规	standard	none	1	7650	none	RWD	516	344	4.8/5.9/4.4/4.5/3	Audi RS3 Sedan	tailgater-s	
+ahol-blista	Ahol旅行家	Dinka Ahol Blista	轿跑车	特色	standard	unknown	1		none	FWD	516	310	5.6/6/3.9/4.2/3	Honda CRX 1st Gen	bse3abpd	【全收集奖励】收集齐地图全部 112 处「Ahol街头艺术」后收到短信，前往萨尔顿 Diablo Roofing 车库即可领取车辆与免费车库。
+hermes-50	亚班尼赫耳墨斯 '50	Albany Hermes '50	肌肉车	常规	standard	standard	1	21650	none	RWD	515	346	5.5/6.1/3.8/4.5/3	Mercury Eight (1949)		【街头车流刷新】罪恶城外围住宅区、小古巴/复古街区及郊区公路随机刷出（同底盘有古巴赫耳墨斯等特色改装变体）；社区暂未收录固定标点。
+cuban-hermes	古巴赫耳墨斯	Albany Cuban Hermes	肌肉车	特色	standard	standard	1	21650	modern	RWD	515	347	5.5/6.1/3.8/4.5/3	Mercury Eight (1949)	gb_standout-vehicle-298	
+black-moth-kamacho	黑蛾卡马乔	Canis Black Moth Kamacho	SUV	特色	standard	none	1	6700	modern	AWD	514	814	5.4/6.9/3/8.3/3.7	Jeep Crew Chief 715 concept	bpkb5941	同底盘已标点:卡尼斯卡马乔(kamacho)
+soaring-phoenix	翱翔不死鸟	Imponte Soaring Phoenix	肌肉车	特色	standard	unknown	1		modern	RWD	513	275	5.8/6.3/3.4/3.8/3	Chevy Camaro, Pontiac Firebird …	tmx63ct4	
+penumbra	麦霸子半影使者	Maibatsu Penumbra	轿跑车	常规	standard	none	1	4250	none	FWD	512	331	5.3/5.7/4.2/4.3/3	Mitsubishi Eclipse, Audi TT	penumbra	同底盘已标点:蓝色德雷克半影使者(blue-drake-penumbra),派对女郎半影使者(party-girl-penumbra)
+apocalypse-stallion	末日种马	Classique Apocalypse Stallion	肌肉车	特色	standard	unknown	1		modern	RWD	512	702	6/6.4/3.2/6.9/3.7	68 - '69 & '70 - '71 Oldsmobile…	cbq1vvvv	
+party-girl-penumbra	派对女郎半影使者	Maibatsu Party Girl Penumbra	轿跑车	特色	standard	unknown	1		none	FWD	512	331	5.3/5.7/4.2/4.3/3	Mitsubishi Eclipse, Audi TT	rpazbqp2	同底盘已标点:麦霸子半影使者(penumbra)
+princess-jubilee	公主吉伯力	Buckingham Princess Jubilee	SUV	特色	standard	unknown	1		advanced	AWD	512	663	5.1/6/4.1/6.7/3	Rolls-Royce Cullinan	vhea2165	同底盘已标点:白金汉吉伯力(jubilee)
+sugoi	丁卡斯国一	Dinka Sugoi	轿车	常规	standard	standard	1	11650	modern	FWD	511	317	5/5.8/4.3/4.3/3	Honda Civic Type R FK8	sugoi	
+monarch-avarus	帝王阿瓦鲁斯	LCC Monarch Avarus	Chopper 摩托	特色	standard	none	1	2100	none	RWD	511	169	4.9/5.4/4.8/3.1/4	Generica mostly-naked chopper	hcmk3gbp	同底盘已标点:LCC阿瓦鲁斯(avarus)
+fathom-fr36	深水FR36	Fathom FR36	轿跑车	常规	standard	none	1	3650	none	RWD	510	321	5.3/5.8/4.2/4.5/3	Infiniti G35 (V35)	fathom-fr36	
+rebla-gts	绝品瑞巴GTS	Übermacht Rebla GTS	SUV	常规	standard	standard	1	19150	modern	AWD	510	404	4.7/5.8/4.5/5/3	Fourth generation BMW X5	rebla-gts	
+hellraiser-avarus	混世魔王阿瓦鲁斯	LCC Hellraiser Avarus	Chopper 摩托	特色	standard	unknown	1		none	RWD	509	175	4.6/5.5/4.8/3.1/4	Generica mostly-naked chopper	pycbp72e	同底盘已标点:LCC阿瓦鲁斯(avarus)
+lowline	威皮矮牛	Vapid Lowline	轿车	常规	standard	standard	1	4750	none	AWD	508	318	4.8/5.6/4.5/4.4/3	2013-2019 Ford Taurus	lowline	
+sludge-wraith-injection	淤泥怨灵沙丘征服者	BF Sludge Wraith Injection	越野车	特色	standard	none	1	4650	none	RWD	508	765	5.2/6.2/3.7/7.9/3	VW "Baja Bugs"	jwrd9bdq	
+schafter-s	贝飞特莎夫特S	Benefactor Schafter S	轿车	常规	standard	standard	1	12150	modern	RWD	507	330	4.8/5.7/4.4/4.5/3	Mercedes-Benz C Class (W205)	schafter-s	
+battler-picador	战士斗牛士	Declasse Battler Picador	肌肉车	特色	standard	unknown	1		modern	RWD	506	329	5.8/5.5/4/4.4/3.7	Chevrolet El Camino	ekabbeh9	
+injection-73	毕福沙丘征服者 '73	BF Injection '73	越野车	常规	standard	none	1	4650	none	RWD	505	676	5/6/3.9/7.3/3	VW "Baja Bugs"	injection-73	
+penumbra-ff-97	麦霸子半影使者FF '97	Maibatsu Penumbra FF '97	轿跑车	常规	standard	standard	1	6750	none	FWD	504	314	5.1/5.5/4.4/4.3/3	2nd Generation Mitsubishi Eclip…	penumbra-ff-97	
+diy-chavos	DIY查沃斯	Dinka DIY Chavos	轿车	特色	standard	unknown	1		none	FWD	504	315	5.4/5.8/3.9/4.2/3	Honda Accord (10th Gen)	agap4vfd	
+cavalcade-xl	亚班尼骑兵XL	Albany Cavalcade XL	SUV	常规	standard	standard	1	28250	modern	AWD	503	409	4.7/5.8/4.2/5/3	2023 Cadillac Escalade-V	cavalcade-xl	
+intruder	卡林入侵者	Karin Intruder	轿车	常规	standard	none	1	2750	none	RWD	503	353	5.5/5.8/3.8/4.5/3	Infiniti Q45/I30	intruder	
+booty-bang-cavalcade	顶尻骑兵	Albany Booty Bang Cavalcade	SUV	特色	standard	unknown	1		modern	AWD	503	332	4.7/5.8/4.2/4.3/3	2023 Cadillac Escalade-V	eh3qsbr1	
+narcos-cavalcade	篮枭骑兵	Albany Narcos Cavalcade	SUV	特色	standard	standard	1	28250	modern	AWD	503	332	4.7/5.8/4.2/4.3/3	2023 Cadillac Escalade-V	v3wy8j3n	
+verdant-buccaneer	青翠风流海盗	Albany Verdant Buccaneer	肌肉车	特色	standard	none	1	2800	none	RWD	501	360	5.7/6.3/3.2/4.5/3	Ford Fairlane, Buick Riviera	j3nbvxa3	
+animus	奥北安尼姆斯	Obey Animus	轿车	常规	standard	none	1	8650	none	AWD	499	333	4.6/5.6/4.4/4.4/3	Audi A7 RS7 (2nd Gen)	animus	
+seafoam-picador	海沫斗牛士	Declasse Seafoam Picador	肌肉车	特色	standard	unknown	1		modern	RWD	499	333	6/5.8/3.4/4.4/3	Chevrolet El Camino	rz1q5gf3	
+buffalo-07	冒险家猛牛 '07	Bravado Buffalo '07	轿车	常规	standard	none	1	8000	none	RWD	497	330	5.2/5.4/4.3/4.5/3	Dodge Charger	buffalo-07	
+chavos-xs	丁卡查沃斯XS	Dinka Chavos XS	轿车	常规	standard	standard	1	4000	none	FWD	497	315	5.2/5.7/3.9/4.2/3	Honda Accord (10th Gen)	chavos-xs	
+blood-moon-bandito	血月匪徒	BF Blood Moon Bandito	越野车	特色	standard	none	1	4750	none	RWD	497	755	3.9/6.8/3.5/7.6/3.5		tct93ghd	
+stallion-68	卡拉斯科种马 '68	Classique Stallion '68	肌肉车	常规	standard	standard	1	10650	none	RWD	492	323	5.5/5.7/3.7/4.5/3	68 - '69 & '70 - '71 Oldsmobile…	stallion-68	
+rauls-coquette-classic	拉乌尔的艳妇经典版	Invetero Raul's Coquette Classic	肌肉车	特色	standard	unknown	1		modern	RWD	492	362	5.9/5.8/3.3/4.4/3	Chevrolet Corvette C2		同底盘已标点:非凡艳妇(coquette)
+ghosts-exposed-parkland	幽灵曝光乐园	Declasse Ghosts Exposed Parkland	轿车	特色	standard	none	1	10500	none	RWD	489	189	4.8/5.1/4.6/2.9/3	Buick Estate (1971-1976)	p2ykjjgc	
+gunrunner-kamacho	军火走私贩卡马乔	Canis Gunrunner Kamacho	SUV	特色	standard	none	1	6700	modern	AWD	489	727	5/6.2/3.3/7.2/5.4	Jeep Crew Chief 715 concept	dkwyg1g7	同底盘已标点:卡尼斯卡马乔(kamacho)
+trash-rebel	垃圾叛逆男女	Karin Trash Rebel	皮卡	特色	standard	unknown	1		none	AWD	489	389	4.9/5.3/4.3/5.3/4.7	Toyota Hilux	qsb9pda0	
+coquette-64	非凡艳妇 '64	Invetero Coquette '64	肌肉车	常规	standard	standard	1	29150	none	RWD	488	354	5.9/5.7/3.3/4.4/3	Chevrolet Corvette C2	coquette-64	
+apoc	绝品APOC	Übermacht APOC	轿跑车	常规	standard	standard	1	6000	none	RWD	488	292	4.8/5.4/4.3/4.1/3	BMW M6 E63	apoc	同底盘已标点:闪光弹APOC(glitterbomb-apoc)
+glitterbomb-apoc	闪光弹APOC	Übermacht Glitterbomb APOC	轿跑车	特色	standard	unknown	1		none	RWD	488	292	4.8/5.4/4.3/4.1/3	BMW M6 E63	g2ema8da	同底盘已标点:绝品APOC(apoc)
+feroci-98	卡林超速 '98	Karin Feroci '98	轿车	常规	standard	none	1	3150	none	RWD	487	336	5/5.4/4/4.5/3	Lexus GS 300 (First-generation)	feroci-98	
+marthas-vamos	玛莎的瓦魔狮	Declasse Martha's Vamos	肌肉车	特色	standard	none	1	1800	none	RWD	487	318	5.7/5.8/3.3/4.4/3	Chevrolet Nova	j76paf8w	
+citrus-ganado	柑橘劲牛	Vapid Citrus Ganado	肌肉车	特色	standard	unknown	1		none	RWD	483	263	5/5.7/3.6/3.9/3	1970 Ford Ranchero and 1969–197…	tw065hrn	
+dominator-65	威皮公路霸者 '65	Vapid Dominator '65	肌肉车	常规	standard	none	1	6900	none	RWD	481	343	5.1/5.6/3.7/4.5/3	Ford Mustang (1st Gen)	dominator-65	
+red-queen-dubsta	红皇后迪布达	Benefactor Red Queen Dubsta	SUV	特色	standard	unknown	1		modern	AWD	480	399	4.7/5.5/3.9/5/3	Mercedes-Benz G-Class	ahbg11v4	同底盘已标点:贝飞特迪布达(dubsta)
+dubsta	贝飞特迪布达	Benefactor Dubsta	SUV	常规	standard	standard	1	20750	none	AWD	479	398	4.7/5.5/3.9/5/3	Mercedes-Benz G-Class	dubsta	同底盘已标点:多金迪布达(fatstaks-dubsta),弗雷迪的迪布达(freddies-dubsta)
+gilded-dubsta	镀金迪布达	Benefactor Gilded Dubsta	SUV	特色	standard	unknown	1		modern	AWD	479	398	4.7/5.5/3.9/5/3	Mercedes-Benz G-Class	wa8eqx1w	同底盘已标点:贝飞特迪布达(dubsta)
+gresley-xt	冒险家情欲猎手XT	Bravado Gresley XT	SUV	常规	standard	standard	1	14500	modern	AWD	476	391	4.3/5.6/4/4.9/3	Dodge Durango (3rd Gen)	gresley-xt	
+teniente-manana	中尉明日之星	Albany Teniente Manana	肌肉车	特色	standard	standard	1	1450	none	RWD	475	182	4.8/5.2/4/2.6/3	Buick LeSabre, Cadillac Eldorado	ywpk2tn8	
+xls	贝飞特XLS	Benefactor XLS	SUV	常规	standard	standard	1	16000	modern	AWD	474	376	4.4/5.3/4.2/4.8/3	Mercedes GL Class, BMW X5	xls	
+riata	威皮利雅塔	Vapid Riata	皮卡	常规	standard	standard	1	11250	modern	AWD	474	631	4.4/5.7/3.8/6.6/3			同底盘已标点:幸存者利雅塔(survivor-riata)
+bullion-gauntlet	金条铁腕	Bravado Bullion Gauntlet	肌肉车	特色	standard	unknown	1		modern	RWD	474	334	5.5/5.3/3.6/4.5/3	First generation Dodge Challeng…		【第 3 章切割机集装箱】第 3 章完成主线「Meet the Headers」获得切割工具后，前往雷奥尼达东北部、塔拉洛科湖正东（鲁莫科斯郡南侧）货柜场，清理木托盘并…
+jackals-caracara	胡狼卡拉卡拉	Vapid Jackals Caracara	皮卡	特色	standard	unknown	1		modern	AWD	473	656	4.9/5.9/3.3/6.7/3	2nd gen Ford F-150 Raptor (P552)	mqx5a51d	
+impaler-20	绝致刺刑官 '20	Declasse Impaler '20	轿车	常规	standard	none	1	5400	none	FWD	467	312	4.6/5.3/3.9/4.3/3	Chevrolet Impala (10th Gen)	impaler-20	
+aleutian	威皮阿留申	Vapid Aleutian	SUV	常规	standard	none	1	8150	none	AWD	467	367	4.3/5.1/4.3/4.8/3	Fourth generation Ford Expediti…	aleutian	
+truth-justice-caracara	真相与正义卡拉卡拉	Vapid Truth & Justice Caracara	皮卡	特色	standard	none	1	5550	modern	AWD	467	777	5/6.1/2.9/8.4/6.3	2nd gen Ford F-150 Raptor (P552)	qpaxdrfy	
+transient	威拉德瞬息	Willard Transient	轿车	常规	standard	none	1	7150	none		465	312	4.8/5.2/3.9/4.3/3	Buick Regal (6th Gen)	transient	
+blazin-phoenix	烈焰不死鸟	Imponte Blazin' Phoenix	肌肉车	特色	standard	unknown	1		modern	RWD	464	259	5/5.5/3.4/3.8/3	Chevy Camaro, Pontiac Firebird …	cpzacbcw	
+gauntlet-custom-69	冒险家铁腕改装版 '69	Bravado Gauntlet Custom '69	肌肉车	常规	standard	standard	1	23750	none	RWD	463	201	5.4/5/3.6/3.4/3	First generation Dodge Challeng…	gauntlet-custom-69	
+getaway-grouse	脱身松鸡	Willard Getaway Grouse	轿车	特色	standard	unknown	1		none	FWD	463	312	4.9/5.3/3.7/4.5/3.8	Buick Skylark (6th Gen)	nvzvkn14	
+sentinel-85	绝品卫士 '85	Übermacht Sentinel '85	跑车	常规	standard	none	1	6000	none	RWD	460	256	4.7/4.9/4.2/3.7/3	BMW E30 M3	sentinel-85	
+busted-cheater-rebel	被抓包的出轨者叛逆男女	Karin Busted Cheater Rebel	皮卡	特色	standard	none	1	6750	none	AWD	460	639	4.6/5.7/3.4/6.5/4.7	Toyota Hilux	s9b37jcx	
+bandito-77	毕福匪徒 '77	BF Bandito '77	越野车	常规	standard	none	1	4750	none	RWD	459	714	3.6/6/3.5/7.6/3.5		d17gps5z	
+beer-buggy-bandito	酒鬼巴吉版匪徒	BF Beer Buggy Bandito	越野车	特色	standard	unknown	1		none	RWD	459	714	3.6/6/3.5/7.6/3.5		bac439kj	
+muckspreader-bandito	施肥车匪徒	BF Muckspreader Bandito	越野车	特色	standard	unknown	1		none	RWD	459	713	3.6/6/3.5/7.5/3.5		jf61hf1k	
+ganado-70	威皮劲牛 '70	Vapid Ganado '70	肌肉车	常规	standard	none	1	6500	none	RWD	458	330	4.7/5.3/3.6/4.5/3	1970 Ford Ranchero and 1969–197…	ganado-70	
+landstalker-xl	敦追里追捕者XL	Dundreary Landstalker XL	SUV	常规	standard	standard	1	15500	modern	AWD	458	384	4.4/5.2/3.9/5/3	Fourth generation Lincoln Navig…	landstalker-xl	
+smush-ganado	狂扁！劲牛	Vapid Smush! Ganado	肌肉车	特色	standard	none	1		none	RWD	458	330	4.7/5.3/3.6/4.5/3	1970 Ford Ranchero and 1969–197…	czs6f403	
+avarus	LCC阿瓦鲁斯	LCC Avarus	Chopper 摩托	常规	standard	none	1	7000	none	RWD	457	146	3.6/4.7/4.8/2.7/4	Generica mostly-naked chopper	avarus	同底盘已标点:终章帮阿瓦鲁斯(final-chapter-avarus),混世魔王阿瓦鲁斯(hellraiser-avarus)
+final-chapter-avarus	终章帮阿瓦鲁斯	LCC Final Chapter Avarus	Chopper 摩托	特色	standard	unknown	1		none	RWD	457	146	3.6/4.7/4.8/2.7/4	Generica mostly-naked chopper	xqwaphsc	同底盘已标点:LCC阿瓦鲁斯(avarus)
+midnight-sun-avarus	午夜烈日阿瓦鲁斯	LCC Midnight Sun Avarus	Chopper 摩托	特色	standard	none	1	7000	none	RWD	457	146	3.6/4.7/4.8/2.7/4	Generica mostly-naked chopper	rnwkqkw4	同底盘已标点:LCC阿瓦鲁斯(avarus)
+contender	卡林争夺者	Karin Contender	皮卡	常规	standard	advanced	1	29150	modern	AWD	456	631	4.5/5.5/3.4/6.7/3	Toyota Tunder Devolro Diablo, F…	contender	
+blue-silk-walton	蓝色丝绸瓦尔顿	Declasse Blue Silk Walton	皮卡	特色	standard	unknown	1		none	RWD	455	378	4.9/5.2/3.6/5.1/3	1991-1993 Chevrolet S-10	ht4g7jjp	
+brets-rebel	布雷特的叛逆男女	Karin Bret's Rebel	皮卡	特色	standard	unknown	1		none	AWD	455	713	4.6/5.7/3.2/7.3/4.5	Toyota Hilux		【支线全收集奖励】第 2 章以杰森推进并完成「Veteran Hunted」解锁布雷特狩猎合约后，完成全部狩猎目标套牌（含翡翠泉白狐等）并返回卡拉加山 Killtell…
+stanier-g2	威皮史塔尼亚G2	Vapid Stanier G2	轿车	常规	standard	none	1	3650	none	RWD	450	294	4.5/4.7/4.2/4.3/3	Ford Crown Victoria	stanier-g2	
+driveshaft-devanity	《传动轴》虚华	Albany DriveShaft Devanity	肌肉车	特色	standard	none	1	21750	modern	RWD	450	331	5.1/5.3/3.2/4.6/3	Cadillac Eldorado (1959)	anr75qwz	
+peppermint-stanier	薄荷史塔尼亚	Vapid Peppermint Stanier	轿车	特色	standard	unknown	1		none	RWD	450	294	4.5/4.7/4.2/4.3/3	Ford Crown Victoria	tddqhp09	
+beast-chino	猛兽奇诺	Dundreary Beast Chino	肌肉车	特色	standard	unknown	1		modern	RWD	447	321	4.8/5.3/3.3/4.5/4.9	1965 Lincoln Continental, 1965 …		【固定停放】拉莫克斯郡东侧塔拉洛科湖（Lake Tallaloko）西南岸 Evergreen 小屋车道（楼上密室密码 7304），可直接开走登记。
+driveshaft-hustler	《传动轴》赫斯勒	Vapid DriveShaft Hustler	轿跑车	特色	standard	unknown	1		modern	RWD	447	258	4/5.7/3.3/3.8/3	1932 Ford Coupe	qshtmp5q	
+greta	毕福格蕾塔	BF Greta	轿车	常规	standard	none	1	2900	none	FWD	445	283	4.3/4.7/4.1/4.3/3	Volkswagen Jetta	greta	
+lasso-90	威拉德套索 '90	Willard Lasso '90	轿跑车	常规	standard	standard	1	13750	none	FWD	444	291	4.7/4.9/3.7/4.2/3	Buick Reatta Convertible	lasso-90	
+sojourn	冒险家旅居	Bravado Sojourn	厢式车	常规	standard	none	1	6500	none	FWD	444	279	4.5/4.8/3.9/4.1/3	Dodge Grand Caravan	sojourn	
+gravekeeper-walton	守墓人瓦尔顿	Declasse Gravekeeper Walton	皮卡	特色	standard	none	1		none	RWD	444	328	4.6/4.4/4.2/5/5.5	1991-1993 Chevrolet S-10	fe8smybx	
+arcturus-93	敦追里大角星 '93	Dundreary Arcturus '93	轿跑车	常规	standard	none	1	3250	none	RWD	443	316	4.7/5/3.6/4.4/3	Lincoln Mark VIII	arcturus-93	
+springtime-sungrazer	春日噬日	Sirius Springtime Sungrazer	轿车	特色	standard	unknown	1		modern	RWD	443	307	4.7/5.2/3.3/4.5/3	1960-1961 Mercury Comet	nq9rwpha	
+impaler-sz-95	绝致刺刑官SZ '95	Declasse Impaler SZ '95	轿车	常规	standard	standard	1	5400	none	RWD	441	285	4.5/4.8/3.8/4.2/3	1994-1996 Chevrolet Impala SS	impaler-sz-95	
+mesa	卡尼斯炎魔	Canis Mesa	SUV	常规	standard	none	1	8000	none	AWD	441	623	4.4/5.4/3.2/6.7/3	Jeep Wrangler	mesa	
+picador-72	绝致斗牛士 '72	Declasse Picador '72	肌肉车	常规	standard	none	1	9900	none	RWD	440	313	5.1/4.8/3.4/4.4/3	Chevrolet El Camino	picador-72	
+trippin-picador	超嗨斗牛士	Declasse Trippin' Picador	肌肉车	特色	standard	unknown	1		modern	RWD	440	313	5.1/4.8/3.4/4.4/3	Chevrolet El Camino	r0yb5w3c	
+tulip-72	绝致郁金 '72	Declasse Tulip '72	肌肉车	常规	standard	none	1	9400	none	RWD	439	250	5.1/4.8/3.4/3.9/3	1972 Chevelle Malibu, 1972 Olds…	tulip-72	
+love-buggy-outlaw	爱越野不法之徒	Mer-Can Love Buggy Outlaw	越野车	特色	standard	unknown	1		none	AWD	439	694	3.4/5.8/3.3/8.2/3.5	Can-Am Maverick X3 Turbo	s1axy8n7	同底盘已标点:莫坎不法之徒(outlaw)
+stanier-98	威皮史塔尼亚 '98	Vapid Stanier '98	轿车	常规	standard	none	1	3400	none	RWD	438	284	4.5/4.6/4/4.2/3	Ford Crown Victoria	stanier-98	
+blista-85	丁卡旅行家 '85	Dinka Blista '85	轿跑车	常规	standard	none	1	2750	none	FWD	437	291	4.5/4.7/3.8/4.2/3	Honda CRX 1st Gen	blista-85	
+shes-all-that-blista	艳光四射旅行家	Dinka She's All That Blista	轿跑车	特色	standard	unknown	1		none	FWD	437	291	4.5/4.7/3.8/4.2/3	Honda CRX 1st Gen	a8mp76jc	
+old-glory-caracara	旧时荣光卡拉卡拉	Vapid Old Glory Caracara	皮卡	特色	standard	unknown	1		modern	AWD	436	619	4.3/5.3/3.3/6.7/3.7	2nd gen Ford F-150 Raptor (P552)	kt3fyjr8	
+rocket-slamvan	火箭大满贯皮卡	Vapid Rocket Slamvan	肌肉车	特色	standard	unknown	1	11500	modern	RWD	435	211	4/5.5/3.2/3.4/3	Rat Rodded 1953–1956 Ford F-Ser…	d2k50rfc	
+outlaw	莫坎不法之徒	Mer-Can Outlaw	越野车	常规	standard	none	1	8150	none	AWD	433	727	3.3/5.8/3.2/8.4/3.5	Can-Am Maverick X3 Turbo	outlaw	同底盘已标点:爱越野不法之徒(love-buggy-outlaw)
+montagne	威皮岚山	Vapid Montagne	SUV	常规	standard	standard	1	2650	none	AWD	433	351	4/4.6/4/4.8/3	Ford Explorer (6th Gen)	montagne	
+ruiner-82	英庞提灭世暴徒 '82	Imponte Ruiner '82	轿跑车	常规	standard	none	1	6400	none	RWD	431	280	4.5/4.6/3.7/4.1/3	Pontiac Trans Am/Chevrolet Cama…	ruiner-82	
+akane	绝致阿卡尼	Declasse Akane	轿跑车	常规	standard	none	1	5250	none	FWD	431	296	4.3/5/3.5/4.3/3	Chevrolet Sonic	akane	同底盘已标点:卡洛表亲的阿卡尼(cousin-carlos-akane)
+cousin-carlos-akane	卡洛表亲的阿卡尼	Declasse Cousin Carlo's Akane	轿跑车	特色	standard	none	1		none	FWD	431	296	4.3/5/3.5/4.3/3	Chevrolet Sonic	r71qdyp3	同底盘已标点:绝致阿卡尼(akane)
+reclaimer	威皮追索者	Vapid Reclaimer	皮卡	常规	standard	standard	1	10750	modern	AWD	430	613	4/5.3/3.2/6.7/3	2019-2023 Ford Ranger (T6)	reclaimer	同底盘已标点:芬恩追索者(finns-reclaimer)
+caracara-4x4	威皮卡拉卡拉四驱车	Vapid Caracara 4x4	皮卡	常规	standard	standard	1	18500	modern	AWD	428	611	4.2/5.1/3.3/6.7/3	2nd gen Ford F-150 Raptor (P552)	caracara-4x4	
+donk-verus	巨轮维鲁斯	Dinka Donk Verus	四轮摩托	特色	standard	unknown	1		none	AWD	428	286	3.1/5.6/3.3/4.2/4	Polaris Sportsman MV850 and 570		【第 3 章集装箱】北罪恶城洛克里奇（Rockridge）西北四大道水边废车场的黄色 SCOOP 集装箱内，需第 3 章切割器（Cut-Off Tool）切锁开走，再去… | 同底盘已标点:丁卡维鲁斯(verus)
+red-hot-hustler	红色超劲赫斯勒	Vapid Red Hot Hustler	轿跑车	特色	standard	none	1	6550	modern	RWD	428	215	4/5.3/3.3/3.6/3	1932 Ford Coupe	wd1ynppb	
+thirsty-grouse	饥渴松鸡	Willard Thirsty Grouse	轿车	特色	standard	unknown	1		none	FWD	428	257	4.6/4.6/3.7/3.9/3.8	Buick Skylark (6th Gen)	rez6qxcz	
+bison	冒险家野牛	Bravado Bison	皮卡	常规	standard	none	1	9000	none	AWD	427	355	4.2/4.6/3.8/5/3	Dodge Ram Quad Cab (4th Gen)	bison	同底盘已标点:阿尔法野牛(alpha-bison),短吻鳄小屋野牛(gator-shack-bison)
+nancys-crawler	南希的攀登者	Canis Nancy's Crawler	SUV	特色	standard	none	1	2350	none	AWD	426	688	3.3/5.7/3.1/7.3/3.9	Jeep Scrambler (CJ-8)	md2zy2mh	
+vivanite	卡林维瓦尼特	Karin Vivanite	厢式车	常规	standard	none	1	9900	none	AWD	425	209	4.5/4.2/4/3.7/3	Fourth generation Toyota Sienna…	vivanite	
+yosemite-1500	绝致约塞米蒂1500	Declasse Yosemite 1500	皮卡	常规	standard	none	1	5750	none	AWD	423	323	4.3/4.5/3.7/4.7/3	Chevrolet Silverado (1st Gen)	b0v8gy95	
+pink-gin-tulip	粉色金酒郁金	Declasse Pink Gin Tulip	肌肉车	特色	standard	none	1	2450	modern	RWD	419	332	4.6/5.4/2.6/4.8/3	Fourth generation Chevrolet Mal…	j1x1ezny	
+phoenix-77	英庞提不死鸟 '77	Imponte Phoenix '77	肌肉车	常规	standard	standard	1	11900	none	RWD	417	294	4.3/4.7/3.4/4.3/3	Chevy Camaro, Pontiac Firebird …	phoenix-77	
+azalea-street-blazer	杜鹃街头烈焰	Nagasaki Azalea Street Blazer	四轮摩托	特色	standard	unknown	1		none	RWD	417	660	2.8/5.4/3.4/7.4/4	Yamaha YFZ450	a3cw5drj	同底盘已标点:长崎街头烈焰(street-blazer)
+chrome-street-blazer	铬合金街头烈焰	Nagasaki Chrome Street Blazer	四轮摩托	特色	standard	unknown	1		none	RWD	417	665	2.8/5.4/3.4/7.5/4	Yamaha YFZ450	jpek8ttx	同底盘已标点:长崎街头烈焰(street-blazer)
+granger-3600lx	绝致农夫3600LX	Declasse Granger 3600LX	SUV	常规	standard	standard	1	8150	none	AWD	416	319	4/4.5/3.8/4.4/3	2015 - 2020 Chevrolet Suburban	granger-3600lx	
+street-blazer	长崎街头烈焰	Nagasaki Street Blazer	四轮摩托	常规	standard	unknown	1	4650	none	RWD	414	663	2.8/5.4/3.4/7.5/4	Yamaha YFZ450	street-blazer	同底盘已标点:杜鹃街头烈焰(azalea-street-blazer),铬合金街头烈焰(chrome-street-blazer)
+beach-candy-bobcat	海滩甜心山猫	Declasse Beach Candy Bobcat	皮卡	特色	standard	none	1	2150	modern	AWD	414	382	4.3/4.8/3.2/5.1/3.2	Fourth generation Chevrolet C/K	ez8hg7ph	
+tormentor-street-blazer	折磨者街头烈焰	Nagasaki Tormentor Street Blazer	四轮摩托	特色	standard	unknown	1		none	RWD	414	663	2.8/5.4/3.4/7.5/4	Yamaha YFZ450	gb_standout-vehicle-143	同底盘已标点:长崎街头烈焰(street-blazer)
+cotton-candy-devanity	棉花糖虚华	Albany Cotton Candy Devanity	肌肉车	特色	standard	unknown	1		modern	RWD	413	293	4.5/4.6/3.2/4.2/3	Cadillac Eldorado (1959)	vz9xxka5	
+futo-85	卡林福多 '85	Karin Futo '85	轿跑车	常规	standard	none	1	4750	none	RWD	412	287	4.3/4.5/3.5/4.2/3	Toyota AE86 Levin	ajzws1g9	
+asterope-gz	卡林爱硕普GZ	Karin Asterope GZ	轿车	常规	standard	none	1	1650	none	FWD	412	291	4.4/4.5/3.4/4.2/3	Toyota Camry (XV30)	asterope-gz	
+applesauce-bobcat	苹果酱山猫	Declasse Applesauce Bobcat	肌肉车	特色	standard	unknown	1		modern	RWD	412	321	3.9/5.1/3.1/4.6/3		g2pfrtah	
+allander	卡林致远	Karin Allander	SUV	常规	standard	none	1	2650	none	AWD	411	322	3.6/4.4/3.9/4.6/3	Toyota RAV4 (5th Gen)	allander	
+kamacho	卡尼斯卡马乔	Canis Kamacho	SUV	常规	standard	standard	1	22250	none	AWD	409	580	3.7/4.7/3.4/6.7/3	Jeep Crew Chief 715 concept	kamacho	同底盘已标点:黑蛾卡马乔(black-moth-kamacho),军火走私贩卡马乔(gunrunner-kamacho)
+devanity-59	亚班尼虚华 '59	Albany Devanity '59	肌肉车	常规	standard	standard	1	21750	none	RWD	407	287	4.4/4.5/3.2/4.2/3	Cadillac Eldorado (1959)	devanity-59	
+bobcat-xl-84	绝致山猫XL '84	Declasse Bobcat XL '84	皮卡	常规	standard	none	1	7250	none	AWD	406	368	4.2/4.7/3.2/4.9/3.2	Fourth generation Chevrolet C/K	bobcat-xl-84	
+bison-1800	冒险家野牛1800	Bravado Bison 1800	皮卡	常规	standard	standard	1	8250	none	AWD	406	352	4/4.7/3.2/4.7/3	Ram 1500 (DT)	bison-1800	
+flamingo-bobcat	火烈鸟山猫	Declasse Flamingo Bobcat	皮卡	特色	standard	unknown	1		none	AWD	406	368	4.2/4.7/3.2/4.9/3	Fourth generation Chevrolet C/K	bd0wtqx6	
+mountain-yosemite	山地约塞米蒂	Declasse Mountain Yosemite	肌肉车	特色	standard	standard	1	6250	modern	RWD	401	662	4.4/4.7/2.9/7.3/3	Chevrolet C10	s9tze1sp	
+montagne-pickup	威皮岚山皮卡	Vapid Montagne Pickup	皮卡	常规	standard	none	1	5400	none	AWD	399	318	3.5/4.3/3.8/4.4/3	Ford Explorer Sport Trac	montagne-pickup	
+broken-oak-bobcat	断橡山猫	Declasse Broken Oak Bobcat	肌肉车	特色	standard	unknown	1	14750	modern	RWD	397	306	3.7/4.7/3.1/4.5/3		mydte6we	
+rebel-84	卡林叛逆男女 '84	Karin Rebel '84	皮卡	常规	standard	none	1	6750	none	AWD	391	557	3.8/4.4/3.4/6.5/3	Toyota Hilux	rebel-84	
+shifter	威皮速达	Vapid Shifter	厢式车	常规	standard	standard	1	7250	none	RWD	391	206	3.6/4.2/3.6/3.3/3	Ford Transit Cargo (4th Gen)	shifter	同底盘已标点:虾省钱速达(shrimp-and-save-shifter)
+cultivator-sandking	耕种者大脚霸王	Vapid Cultivator Sandking	皮卡	特色	standard	none	1	6300	modern	AWD	391	645	3.7/4.9/2.9/7.2/4.2	Ford Super Duty (4th Gen)	qzqqemq2	
+monster-futo	怪物福多	Karin Monster Futo	轿跑车	特色	standard	unknown	1		none	RWD	391	583	4/4.6/3/6.9/3.5	Toyota AE86 Levin		【第 3 章切割机集装箱】第 3 章完成主线「Meet the Headers」拿到切割工具后，前往盖尔霍恩港摩西车库附近的货柜堆场，找到上锁的黄色 SCOOP 集装箱…
+shrimp-and-save-shifter	虾省钱速达	Vapid Shrimp and Save Shifter	厢式车	特色	standard	unknown	1		none	RWD	391	206	3.6/4.2/3.6/3.3/3	Ford Transit Cargo (4th Gen)	zphmtfyb	同底盘已标点:威皮速达(shifter)
+impaler-80	绝致刺刑官 '80	Declasse Impaler '80	轿车	常规	standard	none	1	3500	none	RWD	388	234	4.1/4/3.4/3.6/3	Sixth generation Chevrolet Impa…	impaler-80	
+granger	绝致农夫	Declasse Granger	SUV	常规	standard	advanced	1	6400	none	AWD	388	289	3.6/4/3.7/4.2/3	Chevrolet Suburban	granger	
+driveshaft-youga	《传动轴》游侠	Bravado DriveShaft Youga	厢式车	特色	standard	unknown	1		none	RWD	387	199	4.1/4.2/3.3/3.3/3	Dodge Ram Van (2nd Gen)	gb_standout-vehicle-160	
+bison-900-95	冒险家野牛900 '95	Bravado Bison 900 '95	皮卡	常规	standard	none	1	7400	none	AWD	386	580	4.1/4.6/2.8/6.7/3	Dodge Ram (2nd Gen)	bison-900-95	
+sandking-xl	威皮大脚霸王XL	Vapid Sandking XL	皮卡	常规	standard	standard	1	14750	modern	AWD	386	312	3.6/4.3/3.4/4.6/3	Ford Super Duty (3rd Gen)	sandking-xl	
+gator-shack-bison	短吻鳄小屋野牛	Bravado Gator Shack Bison	皮卡	特色	standard	unknown	1		none	AWD	386	580	4.1/4.6/2.8/6.7/3	Dodge Ram (2nd Gen)	pc1xfjwf	同底盘已标点:冒险家野牛(bison)
+vamos-74	绝致瓦魔狮 '74	Declasse Vamos '74	肌肉车	常规	standard	none	1	6000	none	RWD	385	233	4.4/3.9/3.3/3.7/3	Chevrolet Nova	dgwj8fhd	
+bogan	冒险家莽汉	Bravado Bogan	轿车	常规	standard	none	1	2150	none	FWD	385	253	4.2/4.1/3.3/4/3	Chrysler Sebring (2nd gen) and …	bogan	
+buccaneer-65	亚班尼风流海盗 '65	Albany Buccaneer '65	肌肉车	常规	standard	none	1	9400	none	RWD	384	242	4.2/4.1/3.2/3.9/3	Ford Fairlane, Buick Riviera		【街头车流刷新】罪恶城外围街区、小城镇住宅车道与夜间改装聚点周边随机出现，社区暂未收录固定标点。
+chino-65	敦追里奇诺 '65	Dundreary Chino '65	肌肉车	常规	standard	standard	1	17750	none	RWD	384	265	3.9/4.2/3.3/4/3	1965 Lincoln Continental, 1965 …	chino-65	
+beer-nuts-yosemite	啤酒狂人约塞米蒂	Declasse Beer Nuts Yosemite	皮卡	特色	standard	unknown	1		none	AWD	383	621	3.8/4.3/3.2/7.3/3.7	Chevrolet Silverado (1st Gen)	f2nyne8q	
+walton-81	绝致瓦尔顿 '81	Declasse Walton '81	皮卡	常规	standard	none	1	3400	none	RWD	379	274	3.8/3.8/3.6/4.2/3	1991-1993 Chevrolet S-10	walton-81	
+verus	丁卡维鲁斯	Dinka Verus	四轮摩托	常规	standard	none	1	3500	none	AWD	379	620	2.8/4.6/3.3/7.1/4	Polaris Sportsman MV850 and 570	dsf9y1cx	
+fruit-outlet-walton	水果直销瓦尔顿	Declasse Fruit Outlet Walton	皮卡	特色	standard	none	1		none	RWD	379	274	3.8/3.8/3.6/4.2/3	1991-1993 Chevrolet S-10	szawpare	
+tap-tap-walton	小巴瓦尔顿	Declasse Tap-Tap Walton	皮卡	特色	standard	unknown	1		none	RWD	379	274	3.8/3.8/3.6/4.2/4.7	1991-1993 Chevrolet S-10	prt8w5d9	
+allegiance-dorado	忠诚剑鱼	Bravado Allegiance Dorado	SUV	特色	standard	unknown	1		none	AWD	373	314	4/3.8/3.3/4.7/3	1st generation Dodge Durango	edyceds3	同底盘已标点:冒险家剑鱼(dorado)
+primo	亚班尼初代	Albany Primo	轿车	常规	standard	none	1	2250	none	FWD	372	266	4/4.1/3/4.1/3	Late 80's Pontiac Bonneville	primo	
+bison-3800	冒险家野牛3800	Bravado Bison 3800	皮卡	常规	standard	standard	1	13500	modern	AWD	372	315	3.5/4.1/3.3/4.5/3	RAM 3500	bison-3800	
+montagne-xl	威皮岚山XL	Vapid Montagne XL	SUV	常规	standard	none	1	3400	none	AWD	370	282	3.8/3.7/3.5/4.2/3	Ford Explorer (2nd Gen)	montagne-xl	
+sandking-xt	威皮大脚霸王XT	Vapid Sandking XT	皮卡	常规	standard	standard	1	21000	none	AWD	370	311	3.6/4.3/3/4.6/3	Ford Super Duty (4th Gen)	sandking-xt	
+holdout-sungrazer	据点噬日	Sirius Holdout Sungrazer	轿车	特色	standard	standard	1	15500	modern	RWD	369	209	3.8/3.8/3.3/3.4/3	1960-1961 Mercury Comet	ydbjn41z	
+grouse-92	威拉德松鸡 '92	Willard Grouse '92	轿车	常规	standard	none	1	1400	none	FWD	365	214	4.1/3.8/3.1/3.6/3	Buick Skylark (6th Gen)	grouse-92	
+manana-77	亚班尼明日之星 '77	Albany Manana '77	肌肉车	常规	standard	none	1	4900	none	RWD	364	190	3.7/3.6/3.4/3.2/3	Buick LeSabre, Cadillac Eldorado	manana-77	
+cereza-manana	樱桃明日之星	Albany Cereza Manana	肌肉车	特色	standard	unknown	1		none	RWD	364	190	3.7/3.6/3.4/3.2/3	Buick LeSabre, Cadillac Eldorado	ada0xwjr	
+sunrise-emperor	日出皇霸天	Albany Sunrise Emperor	轿车	特色	standard	unknown	1		none	RWD	362	244	4/4.1/2.7/3.8/3	1977-1980 Cadillac Sedan de Vil…	gcq515b0	
+burrito-98	绝致小驴 '98	Declasse Burrito '98	厢式车	常规	standard	none	1	8000	none	RWD	361	203	3.4/3.8/3.4/3.3/3	1996-2002 Chevrolet Express	burrito-98	
+bugstars-burrito	除虫大师小驴	Declasse Bugstars Burrito	厢式车	特色	standard	none	1	2400	none	RWD	361	203	3.4/3.8/3.4/3.3/3	1996-2002 Chevrolet Express	zf58906a	
+truther-burrito	真言师小驴	Declasse Truther Burrito	厢式车	特色	standard	none	1	2400	none	RWD	361	203	3.4/3.8/3.4/3.3/3	1996-2002 Chevrolet Express	p309c5qy	
+tulip-m-100-78	绝致郁金M-100 '78	Declasse Tulip M-100 '78	肌肉车	常规	standard	none	1	8200	none	RWD	358	246	3.7/3.7/3.2/3.8/3	Fourth generation Chevrolet Mal…	tulip-m-100-78	
+audacity-sandking	大胆城大脚霸王	Vapid AudaCity Sandking	皮卡	特色	standard	none	1	4400	modern	AWD	358	544	3.3/4.1/3/6.7/3.2	Ford Super Duty (3rd Gen)		【第 3 章支线】前往大洋海滩南端公园紫色问号接取 Papa Audacity 特技支线系列，在罪恶戴尔郡与南雷奥尼达特技点附近获取并登记。
+sungrazer-61	天狼星噬日 '61	Sirius Sungrazer '61	轿车	常规	standard	standard	1	15500	none	RWD	357	199	3.6/3.6/3.3/3.4/3	1960-1961 Mercury Comet	yhjc54n6	
+driveshaft-marshall	《传动轴》马绍尔	Vapid DriveShaft Marshall	越野车	特色	standard	unknown	1		modern	AWD	357	615	3.5/4.3/2.7/7.1/3.2	Ford Super Duty (4th Gen)	nxz1vs25	同底盘已标点:威皮马绍尔(marshall)
+yosemite-67	绝致约塞米蒂 '67	Declasse Yosemite '67	肌肉车	常规	standard	standard	1	6250	none	RWD	355	269	3.7/3.5/3.4/4.2/3	Chevrolet C10		【街头车流刷新】郊区、港口周边与工业区常见皮卡/经典肌车，社区暂未收录固定标点。
+woodland-85	赛乐斯特林地 '85	Schyster Woodland '85	轿车	常规	standard	none	1	7400	none	FWD	352	188	3.8/3.4/3.3/3.4/3	Chrysler LeBaron Town & Country…	woodland-85	
+flower-child-woodland	花之子林地	Schyster Flower Child Woodland	轿车	特色	standard	unknown	1		none	FWD	352	188	3.8/3.4/3.3/3.4/3	Chrysler LeBaron Town & Country…	kzcfspwg	
+dorado	冒险家剑鱼	Bravado Dorado	SUV	常规	standard	none	1	4000	none	AWD	348	528	3.7/3.6/3.1/6.7/3	1st generation Dodge Durango	dorado	同底盘已标点:忠诚剑鱼(allegiance-dorado)
+rumpo	威皮澜波	Vapid Rumpo	厢式车	常规	standard	none	1	2500	none	RWD	345	203	3.2/3.7/3.1/3.3/3	Ford E-Series	cehc5vz4	
+red-apple-orchard-rancher	红苹果园蓝彻	Declasse Red Apple Orchard Rancher	皮卡	特色	standard	none	1		none	AWD	345	516	3.5/3.6/3.1/6.6/3	Chevy Suburban	x2whsmc8	
+ragno	塔西小蜘蛛	Taci Ragno	踏板车	常规	standard	none	1	2250	none	RWD	344	84	2.6/3.6/3.6/1.8/4	Piaggio Vespa LX and Primavera	d344z9bd	
+marshall	威皮马绍尔	Vapid Marshall	越野车	常规	standard	standard	1	32150	modern	AWD	344	600	3.3/4.1/2.7/7.1/3	Ford Super Duty (4th Gen)	marshall	同底盘已标点:啤酒怪马绍尔(beer-monster-marshall),《传动轴》马绍尔(driveshaft-marshall)
+beer-monster-marshall	啤酒怪马绍尔	Vapid Beer Monster Marshall	越野车	特色	standard	standard	1		modern	AWD	344	600	3.3/4.1/2.7/7.1/3	Ford Super Duty (4th Gen)	mjm8yfs8	同底盘已标点:威皮马绍尔(marshall)
+venomous-marshall	剧毒马绍尔	Vapid Venomous Marshall	越野车	特色	standard	unknown	1		modern	AWD	344	600	3.3/4.1/2.7/7.1/3	Ford Super Duty (4th Gen)	kj9nnch2	同底盘已标点:威皮马绍尔(marshall)
+speedo	威皮劲速	Vapid Speedo	厢式车	常规	standard	standard	1	6750	none	RWD	343	230	3.4/3.6/3.1/3.6/3	2003-present Chevrolet Express …	speedo	
+nimbe	长崎光耀	Nagasaki Nimbe	踏板车	常规	standard	none	1	1700	none	RWD	338	81	2.6/3.5/3.6/1.7/4	Yamaha BWs 125	nimbe	
+parkland-71	绝致乐园 '71	Declasse Parkland '71	轿车	常规	standard	none	1	10500	none	RWD	337	179	3.5/3.3/3.2/3.1/3	Buick Estate (1971-1976)	parkland-71	
+gradys-slamvan	格雷迪杂货店大满贯皮卡	Vapid Grady's Slamvan	肌肉车	特色	standard	none	1	17500	modern	RWD	334	211	3.3/3.4/3.2/3.6/3	Rat Rodded 1953–1956 Ford F-Ser…	tk35em60	
+wastelander	HVY拓荒者	HVY Wastelander	越野车	常规	standard	none	1	21250	none	AWD	328	535	3.1/3.8/2.6/7/3.5	Mongo (Fast & Furious)	wastelander	
+hellion-95	爱尼仕恶人 '95	Annis Hellion '95	SUV	常规	standard	none	1	4400	none	AWD	326	506	3.1/3.4/3/6.7/3	Nissan Patrol Safari Y6, Jeep C…	erctcy1y	
+flower-powered-rancher	花卉力量蓝彻	Declasse Flower Powered Rancher	皮卡	特色	standard	none	1	1400	none	AWD	326	390	3.3/3.2/3.2/5.4/3	Chevy Suburban	cvbha6gc	
+slamvan-56	威皮大满贯皮卡 '56	Vapid Slamvan '56	肌肉车	常规	standard	none	1	17500	none	RWD	323	198	3.2/3.1/3.2/3.4/3	Rat Rodded 1953–1956 Ford F-Ser…	slamvan-56	
+youga-xl-79	冒险家游侠XL '79	Bravado Youga XL '79	厢式车	常规	standard	none	1	10650	none	RWD	321	194	3.2/3.1/3.2/3.3/3	Dodge Ram Van (2nd Gen)	youga-xl-79	
+acid-youga	毒邮票游侠	Bravado Acid Youga	厢式车	特色	standard	unknown	1		none	RWD	321	194	3.2/3.1/3.2/3.3/3	Dodge Ram Van (2nd Gen)	fdhjfk8m	
+circles-of-hell-youga	地狱轮回游侠	Bravado Circles of Hell Youga	厢式车	特色	standard	none	1	3200	none	RWD	321	194	3.2/3.1/3.2/3.3/3	Dodge Ram Van (2nd Gen)	pbfm459j	
+elven-queen-youga	精灵女王游侠	Bravado Elven Queen Youga	厢式车	特色	standard	none	1	3200	none	RWD	321	194	3.2/3.1/3.2/3.3/3	Dodge Ram Van (2nd Gen)	sx5gta0b	
+tropic-dawn-youga	热带黎明游侠	Bravado Tropic Dawn Youga	厢式车	特色	standard	none	1	3200	none	RWD	321	194	3.2/3.1/3.2/3.3/3	Dodge Ram Van (2nd Gen)	hfsw1ad0	
+rancher-86	绝致蓝彻 '86	Declasse Rancher '86	皮卡	常规	standard	none	1	4750	none	AWD	315	481	3.1/3.1/3.1/6.6/3	Chevy Suburban	rancher-86	
+crawler-82	卡尼斯攀登者 '82	Canis Crawler '82	SUV	常规	standard	none	1	7900	none	AWD	313	475	2.7/3/3.3/6.6/3	Jeep Scrambler (CJ-8)	wxw0xgrm	
+hustler-32	威皮赫斯勒 '32	Vapid Hustler '32	轿跑车	常规	standard	standard	1	21900	none	RWD	308	158	3.2/2.7/3.3/3/3	1932 Ford Coupe	hustler-32	
+aphid	冒险家蚜虫	Bravado Aphid	越野摩托	常规	standard	none	1	900	none	RWD	308	530	2.1/3.6/2.9/6.8/4		aphid	
+mud-crasher-rancher	泥地狂飙蓝彻	Declasse Mud Crasher Rancher	皮卡	特色	standard	unknown	1		none	AWD	307	547	3/3.1/2.9/7.2/3	Chevy Suburban	x3pgv24p	
+emperor-85	亚班尼皇霸天 '85	Albany Emperor '85	轿车	常规	standard	none	1	5650	none	RWD	305	191	3.3/3/2.7/3.3/3	1977-1980 Cadillac Sedan de Vil…	emperor-85	
+third-eye-youga	第三只眼游侠	Bravado Third Eye Youga	厢式车	特色	standard	none	1	5400	none	RWD	300	175	3.1/2.6/3.2/3.1/3	Ford Ecoline (2nd gen)	mwx3h9ga	
+bobcat-500-55	绝致山猫500 '55	Declasse Bobcat 500 '55	肌肉车	常规	standard	standard	1	14750	none	RWD	296	152	3/2.6/3.1/2.8/3		bobcat-500-55	
+youga-74	冒险家游侠 '74	Bravado Youga '74	厢式车	常规	standard	none	1	5400	none	RWD	296	173	3/2.6/3.2/3.1/3	Ford Ecoline (2nd gen)	youga-74	
+interdimensional-youga	跨维度游侠	Bravado Interdimensional Youga	厢式车	特色	standard	unknown	1		none	RWD	296	173	3/2.6/3.2/3.1/3	Ford Ecoline (2nd gen)		【特色改装厢车】属于特色改装车，暂未收录固定地图坐标；常规款绝致/冒失鬼游侠在工业区与郊区常见，社区后续确认精确坐标后将第一时间补充。
+king-of-swing-youga	摇摆之王游侠	Bravado King of Swing Youga	厢式车	特色	standard	unknown	1		none	RWD	296	173	3/2.6/3.2/3.1/3	Ford Ecoline (2nd gen)	dz5njj8j	
+blast	莫坎爆轰	Mer-Can Blast	越野车	常规	standard	none	1	4650	none	AWD	283	516	2/3.4/2.5/6.5/3.5	Polaris Ranger	jcss1dr2	
+boxville	威霸厢村	Brute Boxville	厢式车	常规	standard	none	1	7400	none	RWD	276	189	2.6/2.7/2.7/3.4/3	GMC Step Van	byzwsyrc	同底盘已标点:樱桃风暴厢村(cherry-popper-boxville)
+cherry-popper-boxville	樱桃风暴厢村	Brute Cherry Popper Boxville	厢式车	特色	standard	none	1		none	RWD	276	189	2.6/2.7/2.7/3.4/3	GMC Step Van	bf5jmhhb	同底盘已标点:威霸厢村(boxville)
+reclaimer-70	威皮追索者 '70	Vapid Reclaimer '70	皮卡	常规	standard	none	1	7500	none	AWD	275	208	2.6/2.5/2.9/3.6/3	Ford F-Series (6th Gen)	reclaimer-70	
+finns-reclaimer	芬恩追索者	Vapid Finns Reclaimer	皮卡	特色	standard	none	1	7500	none	AWD	275	208	2.6/2.5/2.9/3.6/3	Ford F-Series (6th Gen)	dm6ftqtd	同底盘已标点:威皮追索者(reclaimer)
+love-fist-youga	爱之拳游侠	Bravado Love Fist Youga	厢式车	特色	standard	unknown	1		none	RWD	252	392	2.4/2.2/2.8/5.7/3	Ford Ecoline (2nd gen)	vsbgb077	
+swamp-blaster	冒险家泽地爆冲	Bravado Swamp Blaster	越野车	常规	standard	none	1	5000	none		240	459	1.7/2.9/2.1/5.9/3.5	Palm Beach Swamp Buggy	swamp-blaster	
+trotter-95	威拉德迅走 '95	Willard Trotter '95	厢式车	常规	standard	none	1	30900	none	RWD	229	126	2.4/1.6/2.8/2.6/3	Rexhall Rose Air	trotter-95	
+journey-78	鱼鹰安旅者 '78	Osprey Journey '78	厢式车	常规	standard	none	1	4250	none	RWD	227	114	2.4/1.8/2.5/2.3/3	1979–1981 Fleetwood Pace Arrow	journey-78	
+driveshaft-journey	《传动轴》安旅者	Osprey DriveShaft Journey	厢式车	特色	standard	unknown	1		none	RWD	227	114	2.4/1.8/2.5/2.3/3	1979–1981 Fleetwood Pace Arrow	zbwfyxpg	
+erotic-journey	情色安旅者	Osprey Erotic Journey	厢式车	特色	standard	unknown	1		none	RWD	227	114	2.4/1.8/2.5/2.3/3	1979–1981 Fleetwood Pace Arrow	nxec4kqe	
+moocher-83	威拉德慕彻 '83	Willard Moocher '83	厢式车	常规	standard	standard	1	10750	none	RWD	224	124	2.5/1.4/2.8/2.6/3	1985 Fleetwood Southwind	moocher-83	
+preachers-moocher	鼓吹者的慕彻	Willard Preacher's Moocher	厢式车	特色	standard	unknown	1		modern	RWD	224	124	2.5/1.4/2.8/2.6/3	1985 Fleetwood Southwind	c423h4er	
+fan-e	E驰E帆	Shift-E FAN-E	踏板车	常规	standard	none	1	250	none	RWD	69	57	0.7/0.2/1.1/1.3/4	BIRD One rental e-scooter		【随处可骑】共享电动滑板车，罪恶城海滩木栈道、商业街人行道随处可见，无需解锁直接骑走。
+speedy-boomazoom	迅捷宝玛速	Maibatsu Speedy Boomazoom	踏板车	特色	standard	none	1		none		42	90	0.6/0.1/0.7/2/4	Pride Maxima 3 Mobility Scooter	fkavd35h	同底盘已标点:麦霸子宝玛速(boomazoom)
+donk-boomazoom	巨轮宝玛速	Maibatsu Donk Boomazoom	踏板车	特色	standard	unknown	1		none		19	20	0.3/0.1/0.3/0.4/4	Pride Maxima 3 Mobility Scooter	w5hkchhm	同底盘已标点:麦霸子宝玛速(boomazoom)
+independence-boomazoom	独立宝玛速	Maibatsu Independence Boomazoom	踏板车	特色	standard	unknown	1		none		19	20	0.3/0.1/0.3/0.4/4	Pride Maxima 3 Mobility Scooter	fpp7j7dp	同底盘已标点:麦霸子宝玛速(boomazoom)
+nugget-boomazoom	金块宝玛速	Maibatsu Nugget Boomazoom	踏板车	特色	standard	unknown	1		none		19	20	0.3/0.1/0.3/0.4/4	Pride Maxima 3 Mobility Scooter	k30vnesv	同底盘已标点:麦霸子宝玛速(boomazoom)
+seashell-boomazoom	贝壳宝玛速	Maibatsu Seashell Boomazoom	踏板车	特色	standard	unknown	1		none		19	20	0.3/0.1/0.3/0.4/4	Pride Maxima 3 Mobility Scooter	r15xgysz	同底盘已标点:麦霸子宝玛速(boomazoom)
+yesteryear-boomazoom	往昔岁月宝玛速	Maibatsu Yesteryear Boomazoom	踏板车	特色	standard	unknown	1		none		19	20	0.3/0.1/0.3/0.4/4	Pride Maxima 3 Mobility Scooter	n95v9szz	同底盘已标点:麦霸子宝玛速(boomazoom)
+boomazoom	麦霸子宝玛速	Maibatsu Boomazoom	踏板车	常规	standard	unknown	1	300	none		17	31	0.2/0.1/0.2/0.7/4	Pride Maxima 3 Mobility Scooter	boomazoom	同底盘已标点:巨轮宝玛速(donk-boomazoom),独立宝玛速(independence-boomazoom)
+lowrider-boomazoom	低底盘宝玛速	Maibatsu Lowrider Boomazoom	踏板车	特色	standard	unknown	1		none		17	31	0.2/0.1/0.2/0.7/4	Pride Maxima 3 Mobility Scooter	ddfqnc6x	同底盘已标点:麦霸子宝玛速(boomazoom)
+spec-ops-boomazoom	特种部队宝玛速	Maibatsu Spec Ops Boomazoom	踏板车	特色	standard	unknown	1		none		17	31	0.2/0.1/0.2/0.7/4	Pride Maxima 3 Mobility Scooter	yejp7z03	同底盘已标点:麦霸子宝玛速(boomazoom)
+kit-car	雷诺兹组装车	Reynolds Kit Car	跑车	常规	standard	standard	1		none	RWD	0	0	6/6.5/5.5/3.5/3	Kellison J4		同底盘已标点:翻新组装车(revival-kit-car)
+enforcer-coquette	执法者艳妇	Invetero Enforcer Coquette	跑车	特色	standard	advanced	0		advanced	RWD	712	238	7.2/7.6/6.5/3.6/3	Chevrolet Corvette C8	xeqagz62	同底盘已标点:非凡艳妇(coquette)
+sovereign-107	西部君主107	Western Sovereign 107	Chopper 摩托	常规	standard	unknown	0		none	RWD	568	183	4.9/5.8/5.8/3.1/4	Harley-Davidson Road King FLHP	sovereign-107	
+alpha-bison	阿尔法野牛	Bravado Alpha Bison	皮卡	特色	standard	unknown	0		none	AWD	494	771	5.1/6.8/2.7/7.2/3.7	Ram 1500 (DT)	ppyyt4nm	同底盘已标点:冒险家野牛(bison)
+shuttle	威皮驳乐	Vapid Shuttle	厢式车	常规	standard	none	0		none	AWD	332	181	2.9/3.1/3.6/3.1/3	Ford Transit (4th Gen)	shuttle	
+declasse-ambulance	绝致救护车	Declasse Ambulance	特种车	常规	standard	standard	0		none	RWD	287	158	3/2.6/2.9/2.9/3		declasse-ambulance	
+declasse-d7700	绝致D7700	Declasse D7700	卡车	常规	standard	standard	0		modern	RWD	277	162	2.9/2.6/2.7/2.9/3	Chevrolet Kodiak/GMC Topkick	declasse-d7700	
+interstate-ambulance	州际救护车	Interstate Ambulance	特种车	常规	standard	standard	0		none	RWD	276	144	2.8/2.3/3/2.8/3	Chevrolet Express 3500 cab-chas…	interstate-ambulance	
+yankee-80	州际洋基 '80	Interstate Yankee '80	工程车	常规	standard	none	0		none	RWD	257	147	2.6/1.9/3.1/3/3	1980s International Harvester S…	yankee-80	
+spritz	贝飞特史普兹	Benefactor Spritz	厢式车	常规	standard	standard	0		none	AWD	252	147	2.3/2.2/2.8/2.7/3	Mercedes-Benz Sprinter (2nd Gen)	spritz	
+iota	麦霸子约塔	Maibatsu Iota	卡车	常规	standard	none	0		none	RWD	252	161	2.6/2.2/2.6/3/3	Isuzu Elf 250	iota	
+rubble	乔氏砂通天	JoBuilt Rubble	卡车	常规	standard	none	0		none	RWD	250	145	2.4/2/2.9/2.8/3	Peterbilt 359 EXHD	rubble	
+patriot-92	巨象爱国者 '92	Mammoth Patriot '92	军用载具	常规	standard	military	0		none	AWD	237	452	2.5/1.8/2.7/6.7/3	Hummer H1 SUV	patriot-92	
+mule	麦霸子猛骡	Maibatsu Mule	卡车	常规	standard	none	0		none	RWD	235	146	2.6/1.9/2.5/2.8/3	Mitsubishi Fuso Canter (7th gen)	mule	
+benson-97	州际班森 '97	Interstate Benson '97	卡车	常规	standard	none	0		none	RWD	228	128	2.4/1.7/2.6/2.5/3	International 4700 Delivery Tru…	benson-97	
+stockade-99	州际拦截者 '99	Interstate Stockade '99	特种车	常规	standard	advanced	0		none	RWD	223	120	2.4/1.4/2.9/2.4/4.3	International 4700 Series	stockade-99	
+cartright-biff	卡莱特倾卸车	Cartright Biff	卡车	常规	standard	none	0		none	RWD	223	136	2.2/1.7/2.7/2.7/3	Kenworth T800	cartright-biff	
+packer	MTL车辆运送车	MTL Packer	卡车	常规	standard	none	0		none	AWD	214	129	2.6/1.7/2.2/2.5/3	1994 International 9000/9200	packer	
+pumper	MTL泵浦消防车	MTL Pumper	特种车	常规	standard	standard	0		none	RWD	212	143	2.5/1.8/2.1/2.9/3	2012 Pierce Arrow XT Rescue Pum…	pumper	
+cartright-hauler	卡莱特搬运者	Cartright Hauler	卡车	常规	standard	none	0		none	RWD	196	124	2.1/1.4/2.3/2.5/3	Freightliner and Kenworth	cartright-hauler	
+phantom-custom-81	乔氏魅影改装版 '81	JoBuilt Phantom Custom '81	卡车	常规	standard	none	0		none	RWD	191	124	2/1.5/2.2/2.5/3	1984 GMC General with an Aerody…	phantom-custom-81	
+1776-phantom	1776魅影	JoBuilt 1776 Phantom	卡车	特色	standard	unknown	0		none	RWD	191	124	2/1.5/2.2/2.5/3	1984 GMC General with an Aerody…	bgymr95f	
+bus	威夫勒巴士	Whiffler Bus	交通载具	常规	standard	none	0		none	RWD	190	119	2.1/1.4/2.1/2.4/3	New Flyer Xcelsior		【公交线路刷新】城市主干道与公交枢纽站日常车流中高频出现，社区暂未收录固定标点。
+airport-bus	威夫勒机场巴士	Whiffler Airport Bus	交通载具	常规	standard	none	0		none	RWD	188	122	2.1/1.4/2.1/2.5/3		airport-bus	
+jobuilt-mb2-10	乔氏MB2-10	JoBuilt MB2-10	卡车	常规	standard	none	0		none	RWD	187	111	1.8/1.4/2.2/2.2/3	Freightliner M2		【高速公路/工业区刷新】货运卡车，在高速公路、港口货场及工业区车流中常见，社区暂未收录固定标点。
+dashound	威夫勒白狗巴士	Whiffler Dashound	交通载具	常规	standard	none	0		none	RWD	181	120	2/1.3/2.1/2.5/3	MCI Renaissance E series bus, G…	dashound	
+apc	豪纳斯装甲运兵车	Hauners APC	军用载具	常规	standard	military	0		none	RWD	159	316	1.6/1/2.1/5.2/7.5		apc	
+brigade	豪纳斯劲旅	Hauners Brigade	特种车	常规	standard	advanced	0		none	RWD	155	338	1.6/1.1/1.9/5.4/3.4			【特种勤务载具】高警戒/特种勤务车辆（带高级追踪器），社区暂未收录固定标点。
+punk-putter-caddy	朋克推杆高尔夫球车	Maibatsu Punk Putter Caddy	工程车	特色	standard	unknown	0		none	RWD	128	251	1.1/1.3/1.2/3.6/3		vzhckhzr	同底盘已标点:麦霸子高尔夫球车(caddy)
+cellerica-caddy	塞勒丽卡高尔夫球车	Maibatsu Cellerica Caddy	工程车	特色	standard	unknown	0		none	RWD	110	171	1/0.9/1.2/3.2/3			同底盘已标点:麦霸子高尔夫球车(caddy)
+donk-caddy	巨轮高尔夫球车	Maibatsu Donk Caddy	工程车	特色	standard	unknown	0		none	RWD	110	171	1/0.9/1.2/3.2/3		fk8v4p4q	同底盘已标点:麦霸子高尔夫球车(caddy)
+glamor-caddy	铅华高尔夫球车	Maibatsu Glamor Caddy	工程车	特色	standard	unknown	0		none	RWD	110	171	1/0.9/1.2/3.2/3		hsayz7nc	同底盘已标点:麦霸子高尔夫球车(caddy)
+lowrider-caddy	低底盘高尔夫球车	Maibatsu Lowrider Caddy	工程车	特色	standard	unknown	0		none	RWD	110	147	1/0.9/1.2/2.8/3		w5sps3sh	同底盘已标点:麦霸子高尔夫球车(caddy)
+partytime-caddy	派对时光高尔夫球车	Maibatsu Partytime Caddy	工程车	特色	standard	unknown	0		none	RWD	110	147	1/0.9/1.2/2.8/3		jbbrejy5	同底盘已标点:麦霸子高尔夫球车(caddy)
+pink-champagne-caddy	粉色香槟高尔夫球车	Maibatsu Pink Champagne Caddy	工程车	特色	standard	unknown	0		none	RWD	110	171	1/0.9/1.2/3.2/3		dv93f2aa	同底盘已标点:麦霸子高尔夫球车(caddy)
+swampy-sals-caddy	沼泽萨尔的高尔夫球车	Maibatsu Swampy Sal's Caddy	工程车	特色	standard	unknown	0		none	RWD	110	171	1/0.9/1.2/3.2/3		bn6xz6a9	同底盘已标点:麦霸子高尔夫球车(caddy)
+sweet-land-caddy	甜美土地高尔夫球车	Maibatsu Sweet Land Caddy	工程车	特色	standard	unknown	0		none	RWD	108	222	1/0.9/1.2/3.6/3		f3y05hms	同底盘已标点:麦霸子高尔夫球车(caddy)
+tactical-caddy	战术高尔夫球车	Maibatsu Tactical Caddy	工程车	特色	standard	unknown	0		none	RWD	108	222	1/0.9/1.2/3.6/3		gb_standout-vehicle-154	同底盘已标点:麦霸子高尔夫球车(caddy)
+caddy-82	麦霸子高尔夫球车 '82	Maibatsu Caddy '82	工程车	常规	standard	none	0		none	RWD	107	133	1/0.9/1.2/2.6/3.5		caddy-82	
+caddy	麦霸子高尔夫球车	Maibatsu Caddy	工程车	常规	standard	none	0		none	RWD	107	133	1/0.9/1.2/2.6/3.5		caddy	同底盘已标点:迷彩高尔夫球车(camo-caddy),庆典高尔夫球车(celebration-caddy)
+celebration-caddy	庆典高尔夫球车	Maibatsu Celebration Caddy	工程车	特色	standard	unknown	0		none	RWD	107	133	1/0.9/1.2/2.6/3.5		hsekk9sd	同底盘已标点:麦霸子高尔夫球车(caddy)
+camo-caddy	迷彩高尔夫球车	Maibatsu Camo Caddy	工程车	特色	standard	unknown	0		none	RWD	105	232	1/0.8/1.2/3.6/3		t6t7xea8	同底盘已标点:麦霸子高尔夫球车(caddy)
+furrow-tc-2350	斯坦利犁沟TC 2350	Stanley Furrow TC 2350	工业载具	常规	standard	unknown	0		none	AWD	75	166	1/0.3/1/3/3.5		furrow-tc-2350	
+th42-telehandler	TH42伸缩臂叉车	TH42 Telehandler	工程车	常规	standard	none	0		none	AWD	75	107	0.9/0.2/1.1/2.2/7.5		th42-telehandler	
+rhino-tank	豪纳斯犀牛坦克	Hauners Rhino Tank	军用载具	常规	standard	military	0		none	RWD	65	132	0.8/0.2/1/2.8/8	M1 Abrams and Leopard 2A5	rhino-tank	
+airtug	HVY行李拖车	HVY Airtug	工程车	常规	standard	none	0		none	RWD	38	83	0.5/0.1/0.6/1.8/7.5	Clark CT30	airtug	
+bulldozer	HVY推土车	HVY Bulldozer	工业载具	常规	standard	none	0		none	RWD	28	59	0.4/0.1/0.5/1.3/7.5	Caterpillar 963D	bulldozer	
+mtl-cr5013	MTL CR5013		工业载具	常规	standard	unknown			none	RWD	24	41	0.3/0.1/0.4/0.9/7.5		mtl-cr5013	
+lifta	叉它	Lifta	工程车	常规	standard	none	0		none	AWD	21	40	0.3/0.1/0.3/0.9/8	Yale Forklift truck model (Yale…	lifta	
+golfer-32	威皮高小夫 '32	Vapid Golfer '32	工程车	常规	standard	none	0		none		0	0	0/0/0/0/0			【区域街头刷新】高尔夫球场（如绿叶高尔夫 Leaf Links）、度假村与富人社区内部道路常见，社区暂未收录单独固定标点。
+jack-sheepe-fieldmaster-99	杰克西皮农耕机 '99	Jack Sheepe Fieldmaster '99	工业载具	常规	standard	none	0		none		0	0	0/0/0/0/0		jack-sheepe-fieldmaster-99	
+airboat-09	风鳄风扇艇09	Airgator Airboat 09	河船	常规	standard	unknown	0		none		0	0	0/0/0/0/0	Diamondback Hunting & Fishing A…	airboat-09	
+b3000-excavator	B3000挖掘机	B3000 Excavator	工业载具	常规	standard	none	0		none		0	0	0/0/0/0/0	Liebherr R954B HD-S and Samsung…	b3000-excavator	
+blade-500	刀锋500	Blade 500	快艇	常规	standard	none	0		none		0	0	0/0/0/0/0	Skater 388	blade-500	
+bombora-s23-ccs	潜浪S23 CCS	Bombora S23 CCS	河船	常规	standard	unknown	0		none		0	0	0/0/0/0/0	Contender 25 Bay	bombora-s23-ccs	
+bottcher-015a	博彻015A	Bottcher 015A	喷气机	常规	standard	unknown	0		none	RWD	0	0	0/0/0/0/0		bottcher-015a	
+bottcher-020	博彻020	Bottcher 020	喷气机	常规	standard	advanced	0		none	RWD	0	0	0/0/0/0/0	Boeing 747-400, 747-8I		【机场停机坪刷新】多见于罪恶城国际机场（VCIA）等大型机场跑道与停机坪，高级追踪器机型，社区暂未收录固定标点。
+buzzard	博彻秃鹰直升机	Bottcher Buzzard	军用载具	常规	standard	military	0		none	RWD	0	0	0/0/0/0/0	MD Helicopters AH-6 Little Bird	buzzard	
+duster	博彻洒药机	Bottcher Duster	飞机	常规	standard	none	0		none	RWD	0	0	0/0/0/0/0	Stearman Model 75	duster	同底盘已标点:流星洒药机(meteor-duster)
+police-riot	威霸警用防暴车	Brute Police Riot	特种车	常规	standard	advanced	0		modern	RWD	0	0	2.4/2/2.8/2.6/4.4	Lenco BEAR	police-riot	
+rental-bus	威霸租赁巴士	Brute Rental Bus	交通载具	常规	standard	unknown	0		none		0	0	2.7/2.4/2.8/3/3		rental-bus	
+ripley	威霸机场牵引车	Brute Ripley	工程车	常规	standard	military	0		none	RWD	0	0	0/0/0/0/0	SCHOPF F300	ripley	
+taco-van	威霸玉米饼餐车	Brute Taco Van	工程车	常规	standard	none	0		none	RWD	0	0	0/0/0/0/0		taco-van	
+maverick	白金汉小蛮牛	Buckingham Maverick	直升机	常规	standard	none	0		none		0	0	0/0/0/0/0	Bell 206L Longranger	maverick	同底盘已标点:黑龙小蛮牛(black-dragon-maverick)
+shamal	白金汉夏玛尔	Buckingham Shamal	喷气机	常规	standard	unknown	0		none	RWD	0	0	0/0/0/0/0	Learjet 45	shamal	同底盘已标点:塞勒丽卡夏玛尔(cellerica-shamal),爱之拳夏玛尔(love-fist-shamal)
+supervolito	白金汉超级沃利托	Buckingham SuperVolito	直升机	常规	standard	unknown	0		none		0	0	0/0/0/0/0	Eurocopter EC145		【停机坪概率刷新】常刷新于哈姆雷特（Hamlet）停机坪、特科斯塔 Neo Paloma 公寓屋顶及罪恶城市中心部分高档写字楼/住宅楼顶停机坪（部分需从大堂乘电梯上顶楼…
+swift	白金汉斯威夫特	Buckingham Swift	直升机	常规	standard	none	0		none	RWD	0	0	0/0/0/0/0	AgustaWestland AW109, Bell 222	swift	
+valkyrie	白金汉女武神	Buckingham Valkyrie	军用载具	常规	standard	military	0		none		0	0	0/0/0/0/0	Bell UH-1Y Venom/UH-1 Iroquois …	valkyrie	
+volatus	白金汉弗拉图斯	Buckingham Volatus	直升机	常规	standard	none	0		none		0	0	0/0/0/0/0	Airbus Helicopters H160	z5qy89cg	同底盘已标点:大西洋弗拉图斯(atlantic-volatus),蜻蜓弗拉图斯(dragonfly-volatus)
+calder-cb69	惊涛CB69	Calder CB69	游艇	常规	standard	standard	0		modern		0	0	0/0/0/0/0	Horizon Power Catamarans PC60	calder-cb69	同底盘已标点:大洋珍珠CB69(ocean-pearl-cb69)
+dibnah	惊涛狄普娜	Calder Dibnah	游艇	常规	standard	standard	0		modern		0	0	0/0/0/0/0	Azimut 85	dibnah	同底盘已标点:点阵狄普娜(dot-matrix-dibnah),马赛克狄普娜(mosaic-dibnah)
+marquis	惊涛水上侯爵	Calder Marquis	动力艇	常规	standard	none	0		none		0	0	0/0/0/0/0	Adjutor Yachts	marquis	
+shasa	惊涛珍水	Calder Shasa	动力艇	常规	standard	none	0		modern		0	0	0/0/0/0/0	Sea Ray 350 Sundancer	shasa	
+torlan	惊涛托兰	Calder Torlan	动力艇	常规	standard	none	0		none		0	0	0/0/0/0/0	Azimut Atlantis 45	torlan	
+yakuruna	惊涛水中灵	Calder Yakuruna	游艇	常规	standard	none	0		modern		0	0	0/0/0/0/0	Riva 86 Domino	yakuruna	
+clarion	号角	Clarion	快艇	常规	standard	none	0		none		0	0	0/0/0/0/0	Cigarette 38 Top Gun and Cigare…	clarion	
+crake	戴克苦恶鸟	Decker Crake	直升机	常规	standard	none	0		none	RWD	0	0	0/0/0/0/0			【停机坪/机场刷新】轻型直升机，多见于小型机场与民用停机坪，社区暂未收录固定标点。
+erode	佩罗易骑得	Del Perro Erode	自行车	常规	standard	none	0		none		0	0	0/0/0/0/0	Crestline RS 75/50 EEB	erode	
+scorcher	佩罗先驱者	Del Perro Scorcher	自行车	常规	standard	none	0		none	RWD	0	0	0/0/0/0/0	Saracen Zen, Rockshox Domain 18…	n4jcz7q4	
+como	丁格思柯摩	Dingus Como	动力艇	常规	standard	advanced	0		none		0	0	0/0/0/0/0	Rigid-hulled inflatable boat	como	
+garda	丁格思海卫	Dingus Garda	特种车	常规	standard	advanced	0		none		0	0	0/0/0/0/0	RB-S and RB-S II		【特种勤务载具】高警戒/特殊勤务场景或特定区域出现（带高级追踪器），社区暂未收录固定标点。
+nepa	丁格思内帕	Dingus Nepa	作业船	常规	standard	none	0		none		0	0	0/0/0/0/0	Highfield Sport 900	nepa	
+dump	矿石搬运车	Dump	工业载具	常规	standard	unknown	0		none		0	0	0/0/0/0/0	CAT 789C	dump	
+aerobike	极限耐力气动自行车	Endurex Aerobike	自行车	常规	standard	none	0		none	RWD	0	0	0/0/0/0/0	Pinarello Dogma	aerobike	
+cargobob	豪纳斯运兵直升机	Hauners Cargobob	军用载具	常规	standard	military	0		none		0	0	0/0/0/0/0		cargobob	
+p-996-lazer	豪纳斯P-996天煞	Hauners P-996 LAZER	军用载具	常规	standard	military	0		none	RWD	0	0	0/0/0/0/0	F-16 Fighting Falcon	p-996-lazer	
+ridgway	豪纳斯里奇威	Hauners Ridgway	军用载具	常规	standard	none	0		none	AWD	0	0	0/0/0/0/0		ad6mep9w	
+flatdeck	航尔平板船	Hulls Flatdeck	作业船	常规	standard	none	0		none		0	0	0/0/0/0/0		flatdeck	
+pontoon	航尔浮桥船	Hulls Pontoon	动力艇	常规	standard	none	0		none		0	0	0/0/0/0/0		pontoon	
+sea-enchantress	航尔海上魔女	Hulls Sea Enchantress	动力艇	常规	standard	unknown	0		none		0	0	0/0/0/0/0	2005 34' Crusader Boats GFY and…	sea-enchantress	
+seacab	航尔水上出租	Hulls Seacab	交通载具	常规	standard	none	0		none		0	0	0/0/0/0/0		seacab	
+lapwing-300-h	麦鸡300-H	Lapwing 300-H	飞机	常规	standard	none	0		none	RWD	0	0	0/0/0/0/0			同底盘已标点:沽名钓誉300-H(stolen-valor-300-h)
+mallard	麦鸡野鸭	Lapwing Mallard	飞机	常规	standard	none	0		none	RWD	0	0	0/0/0/0/0	Extra EA-300	mallard	同底盘已标点:黑龙野鸭(black-dragon-mallard),炽烈野鸭(blazing-mallard)
+mammatus	麦鸡天行巨兽	Lapwing Mammatus	飞机	常规	standard	none	0		none	RWD	0	0	0/0/0/0/0	Cessna 172 Skyhawk	mammatus	同底盘已标点:小淫猫天行巨兽(pussycat-mammatus)
+nimbus	麦鸡灵气	Lapwing Nimbus	喷气机	常规	standard	unknown	0		none	RWD	0	0	0/0/0/0/0	Cessna Citation X	nimbus	同底盘已标点:顶尻灵气(booty-bang-nimbus)
+streamer-216-c	麦鸡流光216-C	Lapwing Streamer 216-C	飞机	常规	standard	unknown	0		none	RWD	0	0	0/0/0/0/0	de Havilland Canada DHC-6 Twin …	streamer-216-c	
+lure-predator-l20s	猎饵追猎者L20S	Lure Predator L20S	河船	常规	standard	none	0		none		0	0	0/0/0/0/0		lure-predator-l20s	
+lure-predator-l35p	猎饵追猎者L35P	Lure Predator L35P	动力艇	常规	standard	none	0		none		0	0	0/0/0/0/0	Contender 25T and Contender 24S…	lure-predator-l35p	
+dodo	巨象嘟嘟鸟	Mammoth Dodo	飞机	常规	standard	none	0		none	RWD	0	0	0/0/0/0/0	De Havilland Canada DHC-2 Beaver	dodo	
+sea-sparrow	长崎海雀	Nagasaki Sea Sparrow	直升机	常规	standard	none	0		none		0	0	0/0/0/0/0	Sikorsky S-300 (formerly Hughes…	sea-sparrow	同底盘已标点:沼蜻蛉海雀(bogskimmer-sea-sparrow)
+tao	长崎小淘	Nagasaki Tao	动力艇	常规	standard	none	0		none		0	0	0/0/0/0/0	Crownline 275 SS	tao	
+cretacean	拉格尔白垩	Rugger Cretacean	作业船	常规	standard	none	0		none		0	0	0/0/0/0/0	Shrimp 82 IQF	cretacean	
+fortune	拉格尔好运	Rugger Fortune	作业船	常规	standard	none	0		none		0	0	0/0/0/0/0		fortune	
+hemming	拉格尔赫名	Rugger Hemming	动力艇	常规	standard	none	0		none		0	0	0/0/0/0/0	Steiger Craft 31 Miami	hemming	
+rhode	拉格尔罗德	Rugger Rhode	动力艇	常规	standard	standard	0		none		0	0	0/0/0/0/0	Contender 39ST	rhode	同底盘已标点:亨肖罗德(henshaw-rhode)
+azure	小海鲨湛蓝	Seashark Azure	水上摩托	常规	standard	none	0		none		0	0	0/0/0/0/0	Sea-Doo Spark	azure	同底盘已标点:革命湛蓝(revolutionary-azure),西向湛蓝(westbound-azure)
+hydroblast	小海鲨疾浪	Seashark Hydroblast	水上摩托	常规	standard	none	0		none		0	0	0/0/0/0/0	Sea Doo RXT	yy6zba05	
+sedna	小海鲨赛德娜	Seashark Sedna	水上摩托	常规	standard	none	0		none		0	0	0/0/0/0/0	Sea-Doo RXT-X 300	sedna	
+speeder-700-gt	飙速700GT	Speeder 700 GT	快艇	常规	standard	none	0		none		0	0	0/0/0/0/0	Frauscher 1017 GT	speeder-700-gt	
+bmx	坚石BMX	Tuff BMX	自行车	常规	standard	none	0		none	RWD	0	0	0/0/0/0/0	BMX bike	bmx	
+guardian-tx2	威皮守护者TX2	Vapid Guardian TX2	卡车	常规	standard	standard	0		none		0	0	2.6/2.1/2.6/3.4/3		guardian-tx2	
+cruiser	沃尔特巡航者	Walter Cruiser	自行车	常规	standard	none	0		none	RWD	0	0	0/0/0/0/0	Beach Cruiser bike style, which…	cruiser	同底盘已标点:幽灵巡航者(ghost-cruiser)
+crusher	沃尔特破路	Walter Crusher	自行车	常规	standard	none	0		none		0	0	0/0/0/0/0		crusher	
+lombike	沃尔特隆班单车	Walter Lombike	自行车	常规	standard	none	0		none		0	0	0/0/0/0/0	CitiBike Miami E-Bikes		【街头/海滨刷新】民用自行车，在海滩步道、居民区与公园周边常见，社区暂未收录固定标点。
+ambergris-torlan	龙涎香托兰	Calder Ambergris Torlan	动力艇	特色	standard	unknown	0		none		0	0	0/0/0/0/0	Azimut Atlantis 45	ztbdw9k3	同底盘已标点:惊涛托兰(torlan)
+atlantic-volatus	大西洋弗拉图斯	Buckingham Atlantic Volatus	直升机	特色	standard	unknown	0		none		0	0	0/0/0/0/0	Airbus Helicopters H160	q1j9e9x5	同底盘已标点:白金汉弗拉图斯(volatus)
+avalanche-supervolito	雪崩超级沃利托	Buckingham Avalanche Supervolito	直升机	特色	standard	unknown	0		none		0	0	0/0/0/0/0	Eurocopter EC145		【楼顶停机坪】位于特科斯塔（Tequesta）Neo Paloma 公寓楼顶停机坪，从大堂乘电梯上楼顶即可驾驶（飞行器需停放自有停机坪保存）。
+big-game-airboat	大猎物风扇艇	Airgator Big Game Airboat	河船	特色	standard	unknown	0		none		0	0	0/0/0/0/0	Diamondback Hunting & Fishing A…	qvkpsk0y	
+black-dragon-mallard	黑龙野鸭	Lapwing Black Dragon Mallard	飞机	特色	standard	unknown	0		none	RWD	0	0	0/0/0/0/0	Extra EA-300	gb_standout-vehicle-177	同底盘已标点:麦鸡野鸭(mallard)
+black-dragon-maverick	黑龙小蛮牛	Buckingham Black Dragon Maverick	直升机	特色	standard	unknown	0		none		0	0	0/0/0/0/0	Bell 206L Longranger	gb_standout-vehicle-176	同底盘已标点:白金汉小蛮牛(maverick)
+blazing-mallard	炽烈野鸭	Lapwing Blazing Mallard	飞机	特色	standard	unknown	0		none	RWD	0	0	0/0/0/0/0	Extra EA-300	at10f09k	同底盘已标点:麦鸡野鸭(mallard)
+bogskimmer-sea-sparrow	沼蜻蛉海雀	Nagasaki Bogskimmer Sea Sparrow	直升机	特色	standard	unknown	0		none		0	0	0/0/0/0/0	Sikorsky S-300 (formerly Hughes…	cxwnetaj	同底盘已标点:长崎海雀(sea-sparrow)
+booty-bang-nimbus	顶尻灵气	Lapwing Booty Bang Nimbus	喷气机	特色	standard	unknown	0		none	RWD	0	0	0/0/0/0/0	Cessna Citation X	rzv6tfne	同底盘已标点:麦鸡灵气(nimbus)
+brimstone-golfer	地狱烈火高小夫	Vapid Brimstone Golfer	工程车	特色	standard	none	0		none		0	0	0/0/0/0/0		c5zgs0qy	
+candyman-scorcher	糖人先驱者	Del Perro Candyman Scorcher	自行车	特色	standard	unknown	0		none	RWD	0	0	0/0/0/0/0	Saracen Zen, Rockshox Domain 18…	c6rm5xk3	
+cellerica-shamal	塞勒丽卡夏玛尔	Buckingham Cellerica Shamal	喷气机	特色	standard	unknown	0		none	RWD	0	0	0/0/0/0/0	Learjet 45	cs77rqm2	同底盘已标点:白金汉夏玛尔(shamal)
+cold-case-l35p	悬案L35P	Lure Predator Cold Case L35P	动力艇	特色	standard	unknown	0		none		0	0	0/0/0/0/0	Contender 25T and Contender 24S…	s4923ca9	
+dot-matrix-dibnah	点阵狄普娜	Calder Dot Matrix Dibnah	游艇	特色	standard	unknown	0		advanced		0	0	0/0/0/0/0	Azimut 85	n8qrkh2n	同底盘已标点:惊涛狄普娜(dibnah)
+dr-sheehans-airboat	希恩博士的风扇艇	Airgator Dr Sheehan's Airboat	河船	特色	standard	none	0		none		0	0	0/0/0/0/0	Diamondback Hunting & Fishing A…	xtvwzqvn	
+dragonfly-volatus	蜻蜓弗拉图斯	Buckingham Dragonfly Volatus	直升机	特色	standard	unknown	0		none		0	0	0/0/0/0/0	Airbus Helicopters H160	gzejn8qw	同底盘已标点:白金汉弗拉图斯(volatus)
+ghost-cruiser	幽灵巡航者	Walter Ghost Cruiser	自行车	特色	standard	none	0		none	RWD	0	0	0/0/0/0/0	Beach Cruiser bike style, which…	c90t43sa	同底盘已标点:沃尔特巡航者(cruiser)
+glacier-erode	冰川易骑得	Del Perro Glacier Erode	自行车	特色	standard	unknown	0		none		0	0	0/0/0/0/0	Crestline RS 75/50 EEB	pn8r81mg	
+henshaw-rhode	亨肖罗德	Rugger Henshaw Rhode	动力艇	特色	standard	unknown	0		none		0	0	0/0/0/0/0	Contender 39ST	b1jnhkvf	同底盘已标点:拉格尔罗德(rhode)
+immortal-bmx	不朽BMX	Tuff Immortal BMX	自行车	特色	standard	none	0		none	RWD	0	0	0/0/0/0/0	BMX bike	m51a88fq	
+kowaachobee-airboat	科瓦乔比风扇艇	Airgator Kowaachobee Airboat	河船	特色	standard	unknown	0		none		0	0	0/0/0/0/0	Diamondback Hunting & Fishing A…	fhnhnzvx	
+kyles-mallard	凯尔的野鸭	Lapwing Kyle's Mallard	飞机	特色	standard	unknown	0		none	RWD	0	0	0/0/0/0/0	Extra EA-300	y0nwfzyd	同底盘已标点:麦鸡野鸭(mallard)
+lacewing-maverick	草蛉小蛮牛	Buckingham Lacewing Maverick	直升机	特色	standard	unknown	0		none		0	0	0/0/0/0/0	Bell 206L Longranger		同底盘已标点:白金汉小蛮牛(maverick)
+love-fist-shamal	爱之拳夏玛尔	Buckingham Love Fist Shamal	喷气机	特色	standard	unknown	0		none	RWD	0	0	0/0/0/0/0	Learjet 45	y9psrr6q	同底盘已标点:白金汉夏玛尔(shamal)
+meteor-duster	流星洒药机	Bottcher Meteor Duster	飞机	特色	standard	unknown	0		none	RWD	0	0	0/0/0/0/0	Stearman Model 75	cjwfnpxe	同底盘已标点:博彻洒药机(duster)
+midsummer-erode	盛夏易骑得	Del Perro Midsummer Erode	自行车	特色	standard	none	0		none		0	0	0/0/0/0/0	Crestline RS 75/50 EEB	nc4ajvs1	
+millionaire-bmx	百万富翁BMX	Tuff Millionaire BMX	自行车	特色	standard	unknown	0		none	RWD	0	0	0/0/0/0/0	BMX bike	q9pb9xxf	
+mosaic-dibnah	马赛克狄普娜	Calder Mosaic Dibnah	游艇	特色	standard	unknown	0		advanced		0	0	0/0/0/0/0	Azimut 85	pgee54dh	同底盘已标点:惊涛狄普娜(dibnah)
+naughty-boy-airboat	调皮男孩风扇艇	Airgator Naughty Boy Airboat	河船	特色	standard	none	0		none		0	0	0/0/0/0/0	Diamondback Hunting & Fishing A…	rzg0xkqz	
+ocean-pearl-cb69	大洋珍珠CB69	Calder Ocean Pearl CB69	游艇	特色	standard	unknown	0		advanced		0	0	0/0/0/0/0	Horizon Power Catamarans PC60	f5m9653k	同底盘已标点:惊涛CB69(calder-cb69)
+pussycat-mammatus	小淫猫天行巨兽	Lapwing Pussycat Mammatus	飞机	特色	standard	unknown	0		none	RWD	0	0	0/0/0/0/0	Cessna 172 Skyhawk	whxby8cp	同底盘已标点:麦鸡天行巨兽(mammatus)
+rainbow-ripple-l20s	彩虹涟漪L20S	Lure Predator Rainbow Ripple L20S	河船	特色	standard	none	0		none		0	0	0/0/0/0/0		q4d1ca3k	
+revolutionary-azure	革命湛蓝	Seashark Revolutionary Azure	水上摩托	特色	standard	unknown	0		none		0	0	0/0/0/0/0	Sea-Doo Spark	aq9mhfrj	同底盘已标点:小海鲨湛蓝(azure)
+rudolph-tao	鲁道夫小淘	Nagasaki Rudolph Tao	动力艇	特色	standard	none	0		none		0	0	0/0/0/0/0	Crownline 275 SS	d6zg3swh	
+shining-sea-squalo	闪耀大海思快乐	Shitzu Shining Sea Squalo	动力艇	特色	standard	unknown	0		none		0	0	0/0/0/0/0	Chris-Craft Stinger 390x	evr1rt84	同底盘已标点:诗津思快乐(squalo)
+silver-bullet-mallard	银色子弹野鸭	Lapwing Silver Bullet Mallard	飞机	特色	standard	unknown	0		none	RWD	0	0	0/0/0/0/0	Extra EA-300	d7hxr5cv	同底盘已标点:麦鸡野鸭(mallard)
+stolen-valor-300-h	沽名钓誉300-H	Lapwing Stolen Valor 300-H	飞机	特色	standard	none	0		none	RWD	0	0	0/0/0/0/0		j9aytbmr	
+street-art-squalo	街头艺术思快乐	Shitzu Street Art Squalo	动力艇	特色	standard	unknown	0		none		0	0	0/0/0/0/0	Chris-Craft Stinger 390x	e68k6rs4	同底盘已标点:诗津思快乐(squalo)
+westbound-azure	西向湛蓝	Seashark Westbound Azure	水上摩托	特色	standard	none	0		none		0	0	0/0/0/0/0	Sea-Doo Spark	vnn3vpm1	同底盘已标点:小海鲨湛蓝(azure)
+will-o-the-wisp-airboat	鬼火风扇艇	Airgator Will O' The Wisp Airboat	河船	特色	standard	unknown	0		none		0	0	0/0/0/0/0	Diamondback Hunting & Fishing A…	tr9xec3a	
+endurance-mamba-gt	耐力曼巴GT	Declasse Endurance Mamba GT	跑车	特色	ultimate	advanced	1		advanced	RWD	723	198	7.8/7.7/6.3/3.2/3	Shelby Daytona Coupe	gb_standout-vehicle-261	
+mamba-gt-64	绝致曼巴GT '64	Declasse Mamba GT '64	跑车	常规	ultimate	advanced	1	29500	none	RWD	683	199	6.9/7.2/6.3/3.2/3	Shelby Daytona Coupe		【终极版独占】仅限终极版/豪华版玩家（怀曼废车场拼装项目），普通版无法获取。
+revival-kit-car	翻新组装车	Reynolds Revival Kit Car	跑车	特色	ultimate	none	1		none	RWD	663	286	7/7.4/5.5/3.8/3	Kellison J4	gb_standout-vehicle-262	
+cheetah-95	古罗帝猎豹 '95	Grotti Cheetah '95	超级跑车	常规	ultimate	advanced	1	32750	none	RWD	633	350	6.6/5.9/6.5/4.4/3	Ferrari Testarossa, 512 BB		【终极版独占】基础 95 款为终极版相关；普通版玩家可通过拍摄 5 幅「1010壁画」免费获取特色版「1010猎豹」。
+preziosa-cheetah	珍贵的猎豹	Grotti Preziosa Cheetah	超级跑车	特色	ultimate	advanced	1	32750	advanced	RWD	633	350	6.6/5.9/6.5/4.4/3	Ferrari Testarossa, 512 BB	gb_standout-vehicle-268	
+enduro-72	丁卡恩斗罗 '72	Dinka Enduro '72	越野摩托	常规	ultimate	none	1	2400	none	RWD	519	706	3.9/5.7/5.2/7.6/4	Honda XL350, XR500 & CB Series	enduro-72	
+dominator-buggy-67	威皮公路霸者巴吉版 '67	Vapid Dominator Buggy '67	越野车	常规	ultimate	unknown	1	11000	none	RWD	493	672	5/6.1/3.5/6.7/3	Ford Mustang (1st Gen), with li…		【终极版独占】仅限终极版/豪华版玩家（怀曼废车场拼装项目），普通版无法获取。
+wymans-67-dominator-buggy	怀曼的'67公路霸者巴吉版	Vapid Wyman's '67 Dominator Buggy	越野车	特色	ultimate	unknown	1		none	RWD	480	732	4.9/6/3.3/7.3/3	Ford Mustang (1st Gen), with li…	gb_standout-vehicle-276	同底盘已标点:威皮公路霸者(dominator)
+born-free-deviant	本真异类	Schyster Born Free Deviant	肌肉车	特色	ultimate	unknown	1		none	RWD	476	330	5.1/5.3/3.8/4.5/3	1972 AMC Javelin	gb_standout-vehicle-260	
+axanthic-transgressor	色亏不羁	Sirius Axanthic Transgressor	肌肉车	特色	ultimate	none	1	21500	none		472	336	5.1/5.8/3.3/4.5/3	1970 Mercury Cougar	gb_standout-vehicle-259	
+deviant-72	赛乐斯特异类 '72	Schyster Deviant '72	肌肉车	常规	ultimate	none	1	7400	none	RWD	468	323	5.1/5.2/3.7/4.5/3	1972 AMC Javelin		【终极版独占】仅限终极版/豪华版玩家（怀曼废车场拼装项目），普通版无法获取。
+transgressor-67	天狼星不羁 '67	Sirius Transgressor '67	肌肉车	常规	ultimate	none	1	21500	none		429	299	4.5/5.1/3.3/3.1/3	1970 Mercury Cougar		【终极版独占】仅限终极版/豪华版玩家（怀曼废车场拼装项目），普通版无法获取。
+survivor-riata	幸存者利雅塔	Vapid Survivor Riata	SUV	特色	ultimate	unknown	1		none	AWD	362	617	3.3/4.2/3/7.2/3	First-generation Ford Bronco	gb_standout-vehicle-263	
+riata-70	威皮利雅塔 '70	Vapid Riata '70	SUV	常规	ultimate	standard	1	20000	none	AWD	294	453	2.8/2.6/3.2/6.6/3	First-generation Ford Bronco		【终极版独占】仅限终极版/豪华版玩家（怀曼废车场拼装项目），普通版无法获取。
+stanier-55	威皮史塔尼亚 '55	Vapid Stanier '55	肌肉车	常规	preorder	none	1	14500	none	RWD	0	0	3.9/3.7/3.2/3.7/3	1956 Ford Fairlane Club Sedan; …		【预购奖励版独占】仅限预购版玩家获取，普通版无法常规获得。
+kayak	浪尖皮划艇	Crest Kayak	水上载具	常规	ultimate	none	0		none		0	0	0/0/0/0/0	Crescent Kayak, in several vari…	kayak	
+squalo	诗津思快乐	Shitzu Squalo	动力艇	常规	ultimate	none	0		none		0	0	0/0/0/0/0	Chris-Craft Stinger 390x	squalo	同底盘已标点:闪耀大海思快乐(shining-sea-squalo),街头艺术思快乐(street-art-squalo)
+typhoon-squalo	台风思快乐	Shitzu Typhoon Squalo	动力艇	特色	ultimate	unknown	0		none		0	0	0/0/0/0/0	Chris-Craft Stinger 390x	gb_standout-vehicle-212	同底盘已标点:诗津思快乐(squalo)
