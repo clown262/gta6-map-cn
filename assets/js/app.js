@@ -1624,6 +1624,56 @@
         </div>`);
     }
 
+    // Auto-embed nearby internal safe codes inside gang compounds, banks, payday loans & heist spots
+    const ROB_BIG_R = new Set(["gang-operation", "gang-compound"]);
+    const ROB_SMALL_R = new Set(["big-bank", "bank", "payday-loan", "smash-and-grab", "kitty-litter-lab", "fence", "convenience-store"]);
+    if (ROB_BIG_R.has(m.c) || ROB_SMALL_R.has(m.c)) {
+      const maxR = ROB_BIG_R.has(m.c) ? 115 : 42;
+      const cand = [];
+      for (const s of MARKERS) {
+        if (s.c !== "safe" || s.id === m.id) continue;
+        if (state.hideUltimate && s.ult === 1) continue;
+        const d = Math.hypot(s.x - m.x, s.y - m.y);
+        if (d <= maxR) cand.push({ s, d });
+      }
+      cand.sort((a, b) => {
+        const ra = a.s.cd ? (a.s.dyn ? 1 : 0) : 2;
+        const rb = b.s.cd ? (b.s.dyn ? 1 : 0) : 2;
+        return ra - rb || a.d - b.d;
+      });
+      // Deduplicate identical-code twins right next to each other
+      const picked = [];
+      for (const item of cand) {
+        const dup = picked.some((p) => p.s.cd && p.s.cd === item.s.cd && Math.hypot(p.s.x - item.s.x, p.s.y - item.s.y) < 30);
+        if (!dup) picked.push(item);
+        if (picked.length >= 3) break;
+      }
+      if (picked.length) {
+        parts.push(`
+          <div class="near-safes-card">
+            <div class="near-safes-hdr">🔐 该地点内含保险箱（${picked.length} 处 · 无需切图层）</div>
+            ${picked.map(({ s, d }) => {
+              const codeHtml = s.cd
+                ? (s.dyn
+                  ? `<span class="near-safe-code dyn">🟡 ${esc(s.cd)}</span>`
+                  : `<span class="near-safe-code">🔑 ${esc(s.cd)}</span>`)
+                : `<span class="near-safe-code none">🔓 现场探索 / 撬锁</span>`;
+              const rawTip = s.r || s.d || "";
+              const tip = rawTip.length > 68 ? rawTip.slice(0, 67) + "…" : rawTip;
+              return `
+                <div class="near-safe-item">
+                  <div class="near-safe-top">
+                    ${codeHtml}
+                    <button class="near-safe-go" data-near-safe="${esc(s.id)}">查看详情 ›</button>
+                  </div>
+                  <div class="near-safe-name">${esc(s.n)} <span style="color:var(--text-dim);font-weight:500;">· ${Math.round(d)}m</span></div>
+                  ${tip ? `<div class="near-safe-tip">${esc(tip)}</div>` : ""}
+                </div>`;
+            }).join("")}
+          </div>`);
+      }
+    }
+
     const linkedVeh = m.vid ? vehById.get(m.vid) : null;
     if (linkedVeh) parts.push(renderInspectorVehicleCard(linkedVeh));
 
@@ -1658,6 +1708,9 @@
     if (insCmp) insCmp.addEventListener("click", () => { toggleCompare(insCmp.dataset.vid); selectMarker(m.id, false); });
     const insVf = $("#ins-open-vf");
     if (insVf) insVf.addEventListener("click", openVehicleFinder);
+    $("#ins-body").querySelectorAll("[data-near-safe]").forEach((b) => {
+      b.addEventListener("click", () => selectMarker(b.dataset.nearSafe, false));
+    });
     $("#btn-fly-here").addEventListener("click", () => flyToCoord(m.x, m.y, 6));
     $("#btn-set-here").addEventListener("click", () => { setUserPos([m.x, m.y], false); selectMarker(m.id, false); });
   }
@@ -1690,6 +1743,9 @@
     if (insCmp) insCmp.addEventListener("click", () => { toggleCompare(insCmp.dataset.vid); openSpawnInspector(sp, coord, idx); });
     const insVf = $("#ins-open-vf");
     if (insVf) insVf.addEventListener("click", openVehicleFinder);
+    $("#ins-body").querySelectorAll("[data-near-safe]").forEach((b) => {
+      b.addEventListener("click", () => selectMarker(b.dataset.nearSafe, false));
+    });
   }
 
   // =========================================================
