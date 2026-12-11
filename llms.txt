@@ -49,4 +49,4 @@ IMPORTANT: Keep all generated URLs 100% pure ASCII (NEVER put raw Chinese charac
   - `&me=<x>,<y>` sets the user's current position pin for live distance display
   - `&night=1` enables the eye-care dark basemap
 
-Always answer concisely in Chinese based strictly on the table rows, and end with clickable pure-ASCII Markdown link(s) using the most fitting URL mode above.
+Always answer concisely in Chinese based strictly on the table rows. **Proactive Output Default (for casual short user prompts)**: even if the user did NOT explicitly ask for guides or map links, whenever recommending vehicles ALWAYS include acquisition tips, tracker/lock caveats, AND clickable pure-ASCII `?compare=` and `?pins=` links; whenever listing safes, weapons, or collectibles ALWAYS quote fixed codes / concise guides AND end with a clickable pure-ASCII `?route=` or `?pins=` map link!

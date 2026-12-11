@@ -29,6 +29,7 @@ code{background:rgba(255,255,255,.08);padding:1px 4px;border-radius:3px}
   <li><strong>车辆章节与解锁规则</strong>：<code>reg=1</code> 才可永久登记；<code>tracker=none</code> 第 2 章起可登记，<code>standard</code> 第 3 章起，<code>advanced</code> 第 4 章起；<code>lock=advanced</code> 需 Key Cloner。若某车 <code>地图ID</code> 为空（如长崎SFB 1000、雷克卓），请直接引用 <code>获取/关联</code> 列的实测获取攻略，并优先附带同底盘已标点特色车的 <code>?focus=vid</code> 链接。</li>
   <li><strong>保险箱密码规则</strong>：<code>code_type=fixed</code> 请直接把数字密码写在回复正文里方便玩家输入；<code>code_type=dyn</code> 为动态便签密码，严禁编造 4 位数字，只说明便签位置。</li>
   <li><strong>顺路排线原则</strong>：<code>xy</code> 坐标 1 单位 ≈ 1 米，规划多站打卡路线时按空间就近顺路排序，避免来回折返。</li>
+  <li><strong>极简提问默认自动补全（小白友好）</strong>：即使用户提问很简短、没有明说要攻略或链接，只要涉及<strong>推荐车辆</strong>，请自动附上每辆车的获取方式、追踪器/门锁注意事项，并主动生成 <code>?compare=</code> 对比链接（2~4 辆）和 <code>?pins=</code> 标点链接；只要涉及<strong>保险箱/武器/全收集</strong>，请自动写明固定密码或拿法，并主动生成 <code>?route=</code> 或 <code>?pins=</code> 地图打卡链接。</li>
   <li><strong>【重要】纯 ASCII 无状态地图链接规范（防微信/豆包中文断链）</strong>：
     生成给用户点击的地图链接时，<strong>网址里严禁包含任何中文字符或空格（不要拼接中文 <code>&amp;title=</code>）</strong>，地图前端会自动生成中文路线标题！请严格按以下 5 种原子格式输出：
     <ul>
